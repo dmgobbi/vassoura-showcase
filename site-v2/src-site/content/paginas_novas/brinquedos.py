@@ -1,0 +1,51 @@
+"""Brinquedos: física e 3D que você mexe (static/js/jogos/{equilibrio,em-pe,vassoura-3d,clinica}.js), e a clínica das reclamações.
+
+Fontes das reclamações e das dicas: /workspace/vassoura-wow/pesquisa.md (seção B).
+"""
+from content.paginas_novas.jogos import frag, js
+
+J = ('Jogos', '/jogos')
+PAGES = [
+    dict(path='/jogos/equilibre-a-vassoura', parent=J, crumb='Equilibre a vassoura', img='j5-piacava', order=20, toc=False, meta='Jogo de física',
+         title='Equilibre a vassoura na mão: jogo de física', h1='Equilibre a vassoura',
+         desc='Jogo de física: equilibre uma vassoura na palma da mão, com as cerdas para cima ou para baixo, e compare com um lápis. Tem modo fácil, com tempo mais lento.',
+         lead='A vassoura cai como um pêndulo invertido de verdade, e a mão anda para os lados e para cima e para baixo. O modo fácil, ligado de início, deixa o tempo mais lento e freia o balanço; desligue para a física pura.',
+         html=frag('equilibre-a-vassoura'), scripts=js('equilibrio'),
+         fontes=[('Institute of Physics: Wobbly Stick', 'https://www.iop.org/explore-physics/at-home/episode-5-wobbly-stick'),
+                 ('WIRED: Balancing sticks, choose a longer stick', 'https://www.wired.com/2009/05/balancing-sticks-choose-a-longer-stick/'),
+                 ('Wikipedia: Inverted pendulum', 'https://en.wikipedia.org/wiki/Inverted_pendulum')]),
+    dict(path='/jogos/vassoura-em-pe', parent=J, crumb='A vassoura em pé', img='vassoura-de-piacava', order=21, toc=False, meta='Simulação',
+         title='A vassoura fica em pé sozinha? O #BroomChallenge, simulado', h1='A vassoura em pé',
+         desc='O boato da NASA e da vassoura que só fica em pé num dia do ano, desmontado numa simulação: abra as cerdas, incline o cabo e veja o centro de massa.',
+         lead='Arraste o cabo, abra as cerdas, troque o dia. A vassoura não liga para o calendário.',
+         html=frag('vassoura-em-pe'), scripts=js('em-pe'),
+         fontes=[('CNN: Standing broom trick, what really causes your broom to stand upright', 'https://www.cnn.com/2020/02/10/us/nasa-broom-standing-upright-meme-trnd'),
+                 ('BBC: #Broomchallenge, eggs, equinox and misinformation', 'https://www.bbc.com/news/blogs-trending-51444916'),
+                 ('Snopes: Does gravitational pull allow brooms to stand on end on certain days?', 'https://www.snopes.com/fact-check/broom-standing-gravitational-pull/'),
+                 ('AP: NASA takes on the #Broomstick Challenge', 'https://apnews.com/article/8453730948')]),
+    dict(path='/jogos/vassoura-3d', parent=J, crumb='Vassoura 3D', img='macro-nylon-flag', order=22, toc=False, meta='3D',
+         title='Vassoura em 3D: gire, aproxime e aperte contra o chão', h1='Vassoura 3D',
+         desc='Uma vassoura em 3D no navegador, cerda por cerda: piaçava, palha e náilon de ponta aberta. Gire, aproxime e aperte contra o chão para ver as cerdas dobrarem.',
+         lead='Cerda por cerda, no navegador. Gire com o dedo e aperte contra o chão.',
+         html=frag('vassoura-3d'), scripts=js('vassoura-3d')),
+    dict(path='/guias/clinica-da-vassoura', crumb='Clínica da vassoura', kind='guide', parent=('Guias', '/guias'), img='cerdas-tortas', order=23, toc=False, meta='Guia visual',
+         guide_card=('Clínica da vassoura', 'Cerdas soltando, vassoura torta, cabelo enrolado, a linha de poeira na pá: o conserto de cada uma.', 'cerdas-tortas'),
+         title='Clínica da vassoura: cerdas soltando, vassoura torta, cabelo enrolado e mais', h1='Clínica da vassoura',
+         desc='As reclamações mais comuns sobre vassoura e o conserto de cada uma: cerdas que soltam, vassoura torta, cabelo enrolado, linha de poeira na pá, poeira no ar e cabo que quebra.',
+         lead='Seis problemas, seis consertos, quase nenhum texto.',
+         html=frag('clinica-da-vassoura'), scripts=js('clinica'), foot='Guias',
+         faq=[('Como desentortar as cerdas da vassoura?', 'Mergulhe as pontas em água quente, não fervendo, por 1 a 2 minutos, prenda com um elástico e deixe secar pendurada.'),
+              ('Como tirar o cabelo enrolado da vassoura?', 'Passe a vassoura no pente de uma pá com pente; em piso seco, cobrir a cabeça com saco plástico evita que o cabelo enrole.'),
+              ('Por que sempre sobra uma linha de poeira na pá?', 'Porque a borda da pá não encosta direito no chão. Pressione a pá, use passadas curtas de ângulos diferentes e recue a pá a cada passada.')],
+         fontes=[('Reclame Aqui: cerdas que se soltam', 'https://www.reclameaqui.com.br/bettanin-industrial/minha-vassoura-betanin-nao-dura-nada-e-as-cerdas-se-soltam_LWocBLmneQ3CcVcA/'),
+                 ('Reclame Aqui: cabo de vassoura que quebra', 'https://www.reclameaqui.com.br/bettanin-industrial/cabo-de-vassoura-feito-pra-quebrar_nnqu1QC6QpMiMd-C/'),
+                 ('Bristol Broomworks: broom care guide', 'https://bristolbroomworks.com/pages/broom-care'),
+                 ('Engineer Fix: how to fix broom bristles', 'https://engineerfix.com/how-to-fix-broom-bristles-and-make-them-like-new/'),
+                 ('House Digest: o elástico na vassoura', 'https://www.housedigest.com/1376706/rubber-band-hack-extend-broom-life/'),
+                 ('SURBIBLE: ほうきの使い方と手入れ', 'https://surbible.com/articles/houki/'),
+                 ('O Globo: saco plástico na vassoura', 'https://oglobo.globo.com/saude/noticia/2026/11/20/por-que-especialistas-em-limpeza-recomendam-colocar-um-saco-plastico-na-vassoura-antes-de-varrer.ghtml'),
+                 ('京东: 不粘头发清洁工具怎么选', 'https://dir.jd.com/guide/jd-geo-guide-bu-zhan-tou-fa-shen-qi-v1'),
+                 ('Lifehacks Stack Exchange: the last line of dust', 'https://lifehacks.stackexchange.com/questions/14477/how-do-i-get-the-last-lines-of-dust-into-the-dustpan'),
+                 ('The Kitchn: is there a secret to using a dustpan?', 'https://www.thekitchn.com/is-there-a-secret-to-using-a-dust-pan-246651'),
+                 ('Melhor com Saúde: truques para varrer', 'https://melhorcomsaude.com.br/colocar-uma-sacola-na-vassoura-e-outros-truques-para-varrer-a-casa/')]),
+]

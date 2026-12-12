@@ -1,0 +1,24 @@
+{
+ "fonte": "Google Autocompletar (suggestqueries.google.com, hl=pt-BR, gl=br)",
+ "coletado_em": "2026-11-29",
+ "metodo": "Consultas \"vassoura\", \"vassoura de\" e \"vassoura para\" seguidas de cada letra de a a z. Contamos quantas sugestões únicas citam cada tipo. Mede variedade de sugestões, não volume de busca. A lista bruta não é publicada porque contém nomes de marcas.",
+ "sugestoes_unicas": 659,
+ "contagem_por_tipo": {
+  "pelo": 8,
+  "nylon": 13,
+  "piaçava": 11,
+  "palha": 3,
+  "elétrica": 3,
+  "mágica": 3,
+  "emborrachada / borracha / silicone": 4,
+  "mop": 7,
+  "vassourão / gari": 9,
+  "de teto": 21,
+  "de bruxa / mágica de filme": 30,
+  "de vaso sanitário": 7,
+  "robô": 5,
+  "de bambu": 0,
+  "de grama/jardim": 37
+ },
+ "nota": "\"de bruxa\" inclui a vassoura-de-bruxa, nome de doenças de plantas como a do cacau e a da mandioca."
+}

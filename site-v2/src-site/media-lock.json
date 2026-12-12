@@ -1,0 +1,4200 @@
+{
+"img": {
+"anatomia": {
+"w": 1232,
+"h": 816,
+"widths": [
+480,
+960,
+1232
+]
+},
+"atras-da-porta": {
+"w": 896,
+"h": 1120,
+"widths": [
+480,
+896
+]
+},
+"besom": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"bruxa-lua": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"cerdas-tortas": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"chi-dot": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"close-cerdas-pelo": {
+"w": 1232,
+"h": 816,
+"widths": [
+480,
+960,
+1232
+]
+},
+"close-nylon": {
+"w": 1232,
+"h": 816,
+"widths": [
+480,
+960,
+1232
+]
+},
+"close-piacava": {
+"w": 1232,
+"h": 816,
+"widths": [
+480,
+960,
+1232
+]
+},
+"close-rosca": {
+"w": 1232,
+"h": 816,
+"widths": [
+480,
+960,
+1232
+]
+},
+"edo-hoki": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"fabrica-amarrando": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"fabrica-bases": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"fabrica-cabos": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"fabrica-cerdas-pet": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"fabrica-costura": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"fabrica-piacava-feixes": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"feira-vassouras": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"guardar-pendurada": {
+"w": 896,
+"h": 1120,
+"widths": [
+480,
+896
+]
+},
+"hero": {
+"w": 1888,
+"h": 1072,
+"widths": [
+480,
+960,
+1600
+]
+},
+"kit-vassoura-pa-rodo": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"lavar-vassoura": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"lineup": {
+"w": 1888,
+"h": 1072,
+"widths": [
+480,
+960,
+1600
+]
+},
+"pa-e-vassoura-poeira": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"pente-cerdas": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"piacava-palmeira": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"porcelanato-close": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"rodo": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"scopa-di-saggina": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"secando-sol": {
+"w": 896,
+"h": 1120,
+"widths": [
+480,
+896
+]
+},
+"sorgo-campo": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"sorgo-feixes": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-banheiro": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-calcada": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-cozinha": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-garagem": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-pet": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-porcelanato": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-quintal": {
+"w": 1344,
+"h": 752,
+"widths": [
+480,
+960,
+1344
+]
+},
+"uso-teto": {
+"w": 896,
+"h": 1120,
+"widths": [
+480,
+896
+]
+},
+"vassoura-das-pradarias": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-bruxa": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-gari": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-nylon": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-palha": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-pelo": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-piacava": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-de-teto": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-emborrachada": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassoura-magica": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassourao": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"vassouras-penduradas": {
+"w": 896,
+"h": 1120,
+"widths": [
+480,
+896
+]
+},
+"vassourinha-de-mao": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"walis-tambo": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"walis-tingting": {
+"w": 1168,
+"h": 880,
+"widths": [
+480,
+960,
+1168
+]
+},
+"africa-vassoura-curta": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"andes-ichu": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"bambu-parque": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"besom-voando-generico": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cabos-materiais": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"calcada-portuguesa": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat-bambu-cn": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-bitjaru": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-escoba-raiz": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-igbale": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-palma-ma": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-phool-jhaadu": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-shaker": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-shuro": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-take-boki": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cat-venik": {
+"w": 1184,
+"h": 880,
+"widths": [
+480,
+960,
+1184
+]
+},
+"cinema-generico": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"coreia-bitjaru": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cottage-europeu": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cozinha-brasileira": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"curling-gelo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"edo-hoki-loja": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"evolucao-vassouras": {
+"w": 1568,
+"h": 672,
+"widths": [
+480,
+960,
+1568
+]
+},
+"fabrica-pet-fio": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"fabrica-tufagem": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"feira-livre": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"gari-brasil": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"india-jhaadu": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-amostras": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-balanca": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-corte-base": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-flexao": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-luz-poeira": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-microscopio": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"lab-poeira": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-borracha": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-coco": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-madeira-cabo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-nylon-flag": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-nylon-pontas": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-pelo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-rosca": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"macro-sorgo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"marrocos-palma": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"mexico-escoba": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"micro-nylon": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"micro-piacava": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"micro-poeira": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"micro-sorgo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"museu-vassoura-antiga": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"oficina-sec19": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"patio-chines": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"piacava-colheita": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"pular-vassoura": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"quintal-mangueira": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"shaker-oficina": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"sorgo-colheita": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"suecia-kvast": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"templo-japones": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vassoura-bebe": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vassoura-curta-longa": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vassoura-noite-janela": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vassoura-sal-porta": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vietna-bicicleta": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"bb-bigbang": {
+"w": 1360,
+"h": 768,
+"widths": [
+480,
+960,
+1360
+]
+},
+"bb-celulose": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"bb-estromatolitos": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"bb-feixe-galhos": {
+"w": 1360,
+"h": 768,
+"widths": [
+480,
+960,
+1360
+]
+},
+"bb-gigante-vermelha": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"bb-madeira-corte": {
+"w": 1600,
+"h": 900,
+"widths": [
+480,
+960,
+1600
+]
+},
+"bb-pedra-lascada": {
+"w": 1376,
+"h": 768,
+"widths": [
+480,
+960,
+1376
+]
+},
+"bb-primeiras-plantas": {
+"w": 1360,
+"h": 768,
+"widths": [
+480,
+960,
+1360
+]
+},
+"bb-supernova": {
+"w": 1360,
+"h": 768,
+"widths": [
+480,
+960,
+1360
+]
+},
+"bb-terra-jovem": {
+"w": 1600,
+"h": 900,
+"widths": [
+480,
+960,
+1600
+]
+},
+"bb-vassoura-estrelas": {
+"w": 1600,
+"h": 900,
+"widths": [
+480,
+960,
+1600
+]
+},
+"br-neon": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"cal-calorimetro": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cal-cupins": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cal-prato": {
+"w": 1152,
+"h": 864,
+"widths": [
+480,
+960,
+1152
+]
+},
+"cal-vaca": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"cat2-bambu-cn": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"cat2-besom": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat2-bitjaru": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat2-choi-dot": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat2-edo-hoki": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cat2-escoba-raiz": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"cat2-galhos": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"cat2-igbale": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"cat2-palma-ma": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cat2-phool-jhaadu": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"cat2-pradarias": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"cat2-scopa": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cat2-shaker": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cat2-shuro-hoki": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"cat2-take-boki": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat2-venik": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"cat2-walis-tambo": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cat2-walis-tingting": {
+"w": 1600,
+"h": 854,
+"widths": [
+480,
+960,
+1600
+]
+},
+"causa-estadio": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"causa-gramado": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"causa-praia": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"causa-rua-india": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"cn-plastico": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"conc-aspirador": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"conc-mop": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"conc-ringue": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"conc-robo": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"conc-rodo": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"conc-soprador": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"de-besen": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"des-vassoura-danca": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"fab-aparar": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"fab-estoque": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"fab-flocos-pet": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"fab-injecao": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"fab-montagem": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"fab-torno": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"futuro-vassoura": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"hq-bruxa": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"in-jhaadu": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"it-saggina": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"liv-estante": {
+"w": 1264,
+"h": 848,
+"widths": [
+480,
+960,
+1264
+]
+},
+"ma-doum": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"mapa-globo": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"muralha-varrendo": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"muralha-vassoura": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"patente-desenho": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"pc-cerdas-gastas": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"pc-silencio": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"ph-tingting": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"pop-gondola": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"quadribol": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"rec-bruxas": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"rec-varricao": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"rec-vassoura-gigante": {
+"w": 1600,
+"h": 1067,
+"widths": [
+480,
+960,
+1600
+]
+},
+"ru-banya": {
+"w": 1536,
+"h": 1024,
+"widths": [
+480,
+960,
+1536
+]
+},
+"se-kvast": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"vn-long-ga": {
+"w": 1248,
+"h": 832,
+"widths": [
+480,
+960,
+1248
+]
+},
+"voo-ceu": {
+"w": 1360,
+"h": 768,
+"widths": [
+480,
+960,
+1360
+]
+},
+"j5-besom": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-edo-hoki": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-igbale": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-palha": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-phool-jhaadu": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-piacava": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-take-boki": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"j5-walis-tingting": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-bernie": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-bolsonaro": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-casimiro": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-elon": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-lula": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-markrober": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-messi": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-mrbeast": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-neymar": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-ronaldo": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-trump": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"famosos-zuckerberg": {
+"w": 1024,
+"h": 1024,
+"widths": [
+480,
+960,
+1024
+]
+},
+"hero-cine-m": {
+"w": 720,
+"h": 1280,
+"widths": [
+480,
+720
+]
+},
+"hero-cine": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"r6-smoking-maos": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"r6-smoking-outro": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"r6-smoking": {
+"w": 1280,
+"h": 720,
+"widths": [
+480,
+960,
+1280
+]
+},
+"zoom-poster-m": {
+"w": 430,
+"h": 859,
+"widths": [
+430
+]
+},
+"zoom-poster": {
+"w": 1600,
+"h": 829,
+"widths": [
+480,
+960,
+1600
+]
+}
+},
+"vid": {
+"close-piacava": {
+"w": 1280,
+"h": 848,
+"mp4": 861344,
+"webm": 742415
+},
+"fabrica-amarrando": {
+"w": 1280,
+"h": 716,
+"mp4": 842761,
+"webm": 884056
+},
+"fabrica-piacava-feixes": {
+"w": 1280,
+"h": 716,
+"mp4": 521397,
+"webm": 389566
+},
+"hero": {
+"w": 1280,
+"h": 726,
+"mp4": 249690,
+"webm": 150810
+},
+"lineup": {
+"w": 1280,
+"h": 726,
+"mp4": 295896,
+"webm": 174933
+},
+"uso-pet": {
+"w": 1280,
+"h": 716,
+"mp4": 1095759,
+"webm": 1241118
+},
+"uso-porcelanato": {
+"w": 1280,
+"h": 716,
+"mp4": 574151,
+"webm": 560061
+},
+"uso-quintal": {
+"w": 1280,
+"h": 716,
+"mp4": 878719,
+"webm": 796674
+},
+"africa-vassoura-curta": {
+"w": 1280,
+"h": 854,
+"mp4": 841200,
+"webm": 744073
+},
+"calcada-portuguesa": {
+"w": 1280,
+"h": 854,
+"mp4": 782644,
+"webm": 776487
+},
+"cottage-europeu": {
+"w": 1280,
+"h": 854,
+"mp4": 1063722,
+"webm": 996154
+},
+"cozinha-brasileira": {
+"w": 1280,
+"h": 854,
+"mp4": 396278,
+"webm": 289766
+},
+"edo-hoki-loja": {
+"w": 1280,
+"h": 854,
+"mp4": 980157,
+"webm": 1069952
+},
+"feira-livre": {
+"w": 1280,
+"h": 854,
+"mp4": 939297,
+"webm": 1078204
+},
+"lab-flexao": {
+"w": 1280,
+"h": 854,
+"mp4": 245640,
+"webm": 206590
+},
+"lab-luz-poeira": {
+"w": 1280,
+"h": 854,
+"mp4": 232667,
+"webm": 112120
+},
+"lab-poeira": {
+"w": 1280,
+"h": 854,
+"mp4": 290806,
+"webm": 180503
+},
+"macro-nylon-pontas": {
+"w": 1280,
+"h": 854,
+"mp4": 1096185,
+"webm": 1529085
+},
+"macro-sorgo": {
+"w": 1280,
+"h": 854,
+"mp4": 732266,
+"webm": 540619
+},
+"patio-chines": {
+"w": 1280,
+"h": 854,
+"mp4": 760468,
+"webm": 726197
+},
+"sorgo-colheita": {
+"w": 1280,
+"h": 854,
+"mp4": 1269643,
+"webm": 1543407
+},
+"templo-japones": {
+"w": 1280,
+"h": 854,
+"mp4": 1001506,
+"webm": 907548
+},
+"bb-bigbang": {
+"w": 1280,
+"h": 730,
+"mp4": 1564826,
+"webm": 1814266
+},
+"bb-primeiras-plantas": {
+"w": 1280,
+"h": 730,
+"mp4": 1988190,
+"webm": 2796662
+},
+"bb-supernova": {
+"w": 1280,
+"h": 730,
+"mp4": 1680613,
+"webm": 1839400
+},
+"br-neon": {
+"w": 1280,
+"h": 842,
+"mp4": 595002,
+"webm": 663607
+},
+"cal-cupins": {
+"w": 1280,
+"h": 860,
+"mp4": 1460612,
+"webm": 1576831
+},
+"causa-praia": {
+"w": 1280,
+"h": 842,
+"mp4": 2465714,
+"webm": 2069358
+},
+"conc-robo": {
+"w": 1280,
+"h": 842,
+"mp4": 343256,
+"webm": 256884
+},
+"conc-soprador": {
+"w": 1280,
+"h": 842,
+"mp4": 1705958,
+"webm": 1850889
+},
+"fab-injecao": {
+"w": 1280,
+"h": 842,
+"mp4": 946380,
+"webm": 1150816
+},
+"fab-torno": {
+"w": 1280,
+"h": 842,
+"mp4": 1170777,
+"webm": 1503981
+},
+"muralha-varrendo": {
+"w": 1280,
+"h": 720,
+"mp4": 1493400,
+"webm": 1894975
+},
+"ph-tingting": {
+"w": 1280,
+"h": 842,
+"mp4": 1879207,
+"webm": 2234911
+},
+"ru-banya": {
+"w": 1280,
+"h": 842,
+"mp4": 900019,
+"webm": 821421
+},
+"voo-ceu": {
+"w": 1280,
+"h": 730,
+"mp4": 722826,
+"webm": 812589
+},
+"era-1920s": {
+"w": 1280,
+"h": 720,
+"mp4": 1885084,
+"webm": 1972980
+},
+"era-1950s": {
+"w": 1280,
+"h": 720,
+"mp4": 695522,
+"webm": 754971
+},
+"era-1990s": {
+"w": 1280,
+"h": 720,
+"mp4": 809952,
+"webm": 809083
+},
+"era-hoje": {
+"w": 1280,
+"h": 720,
+"mp4": 577693,
+"webm": 565054
+},
+"tut-fundo-porta": {
+"w": 1280,
+"h": 720,
+"mp4": 383389,
+"webm": 322784
+},
+"tut-pa": {
+"w": 1280,
+"h": 720,
+"mp4": 790356,
+"webm": 815078
+},
+"tut-passadas-curtas": {
+"w": 1280,
+"h": 720,
+"mp4": 815952,
+"webm": 906870
+},
+"tut-teto": {
+"w": 1280,
+"h": 720,
+"mp4": 485335,
+"webm": 322680
+},
+"varrer-apartamento-chique": {
+"w": 1280,
+"h": 720,
+"mp4": 755870,
+"webm": 810908
+},
+"varrer-escritorio": {
+"w": 1280,
+"h": 720,
+"mp4": 1015690,
+"webm": 1073186
+},
+"varrer-gari-rua": {
+"w": 960,
+"h": 540,
+"mp4": 703014,
+"webm": 810369
+},
+"varrer-laje-favela": {
+"w": 1280,
+"h": 720,
+"mp4": 1181930,
+"webm": 1268958
+},
+"varrer-republica-dormitorio": {
+"w": 1280,
+"h": 720,
+"mp4": 1123463,
+"webm": 1325704
+},
+"varrer-sitio-fazenda": {
+"w": 960,
+"h": 540,
+"mp4": 1138667,
+"webm": 1632030
+},
+"varrer-traje-mansao": {
+"w": 1280,
+"h": 720,
+"mp4": 1303650,
+"webm": 1570731
+},
+"varrer-varanda-idosa": {
+"w": 1280,
+"h": 720,
+"mp4": 1275902,
+"webm": 1566075
+}
+},
+"audio": {
+"vassoura-com-br": {
+"url": "/audio/musicas/vassoura-com-br.mp3",
+"dur": 115.032,
+"kb": 1348
+},
+"hino-da-vassoura": {
+"url": "/audio/musicas/hino-da-vassoura.mp3",
+"dur": 100.032,
+"kb": 1172
+},
+"forro-da-vassoura": {
+"url": "/audio/musicas/forro-da-vassoura.mp3",
+"dur": 100.032,
+"kb": 1172
+},
+"varrendo-a-casa": {
+"url": "/audio/musicas/varrendo-a-casa.mp3",
+"dur": 100.032,
+"kb": 1172
+},
+"jingle-vassoura-com-br": {
+"url": "/audio/musicas/jingle-vassoura-com-br.mp3",
+"dur": 25.032,
+"kb": 293
+},
+"01-atras-da-porta": {
+"url": "/audio/voz/01-atras-da-porta.mp3",
+"dur": 37.799184,
+"kb": 221
+},
+"02-robo-aspirador": {
+"url": "/audio/voz/02-robo-aspirador.mp3",
+"dur": 41.717551,
+"kb": 244
+},
+"03-historia-da-piacava": {
+"url": "/audio/voz/03-historia-da-piacava.mp3",
+"dur": 40.359184,
+"kb": 236
+},
+"04-sermao-das-supersticoes": {
+"url": "/audio/voz/04-sermao-das-supersticoes.mp3",
+"dur": 31.555918,
+"kb": 185
+},
+"05-conselho-de-quem-varre": {
+"url": "/audio/voz/05-conselho-de-quem-varre.mp3",
+"dur": 37.067755,
+"kb": 217
+},
+"06-o-cabo-de-madeira": {
+"url": "/audio/voz/06-o-cabo-de-madeira.mp3",
+"dur": 31.712653,
+"kb": 186
+},
+"07-fantasia-de-bruxa": {
+"url": "/audio/voz/07-fantasia-de-bruxa.mp3",
+"dur": 33.306122,
+"kb": 195
+},
+"08-o-prego-na-parede": {
+"url": "/audio/voz/08-o-prego-na-parede.mp3",
+"dur": 26.906122,
+"kb": 157
+}
+},
+"reels": {
+"robo-aspirador": {
+"mp4": "/vid/reels/robo-aspirador.mp4",
+"poster": "/vid/reels/robo-aspirador.webp",
+"w": 720,
+"h": 1280,
+"dur": 27.2,
+"kb": 2007
+},
+"piacava-vs-nylon": {
+"mp4": "/vid/reels/piacava-vs-nylon.mp4",
+"poster": "/vid/reels/piacava-vs-nylon.webp",
+"w": 720,
+"h": 1280,
+"dur": 28.5,
+"kb": 2018
+},
+"entrevista": {
+"mp4": "/vid/reels/entrevista.mp4",
+"poster": "/vid/reels/entrevista.webp",
+"w": 720,
+"h": 1280,
+"dur": 22.4,
+"kb": 1575
+},
+"primeiro-dia": {
+"mp4": "/vid/reels/primeiro-dia.mp4",
+"poster": "/vid/reels/primeiro-dia.webp",
+"w": 720,
+"h": 1280,
+"dur": 27.9,
+"kb": 2029
+},
+"vassoura-vs-mop": {
+"mp4": "/vid/reels/vassoura-vs-mop.mp4",
+"poster": "/vid/reels/vassoura-vs-mop.webp",
+"w": 720,
+"h": 1280,
+"dur": 23.3,
+"kb": 1580
+},
+"zoom-atomo": {
+"mp4": "/vid/reels/zoom-atomo.mp4",
+"poster": "/vid/reels/zoom-atomo.webp",
+"w": 720,
+"h": 1280,
+"dur": 27.8,
+"kb": 1555
+},
+"varrer-nas-eras": {
+"mp4": "/vid/reels/varrer-nas-eras.mp4",
+"poster": "/vid/reels/varrer-nas-eras.webp",
+"w": 720,
+"h": 1280,
+"dur": 30.3,
+"kb": 2193
+}
+},
+"og": {
+"home": "e0298b0454761a77",
+"guias--tipos-de-vassoura": "d2c32bc7d964e1eb",
+"guias--como-escolher-vassoura": "15533d54d6cc7fc9",
+"guias--como-limpar-vassoura": "4d0a03bdf47340f0",
+"guias--cabo-de-vassoura": "e4ee70e1886b59e8",
+"guias--vassoura-boa-e-vassoura-ruim": "6bffc8d894470a4f",
+"guias--vassoura-emborrachada": "9ff1683889e8a284",
+"guias--vassoura-para-pelo-de-pet": "b6f80f092d6eece5",
+"guias--vassoura-que-nao-levanta-poeira": "f3703769e09b6cf3",
+"guias--como-recuperar-cerdas": "c238c19a59990a08",
+"guias--vassoura-atras-da-porta": "deb304fbabf52e48",
+"anatomia-da-vassoura": "1cf487709da40e30",
+"como-a-vassoura-e-feita": "c49fd9e58831f6a7",
+"glossario": "788b1adc736bae3f",
+"perguntas": "b5d8afad502f407b",
+"privacidade": "17078cfd28f8f653",
+"para-marcas": "08a97dac596bbcd8",
+"guias--vassoura-de-piacava": "8f9064af29494ef7",
+"guias--vassoura-de-pelo-ou-nylon": "5556cd977eb95eb3",
+"guias--vassoura-para-porcelanato": "33d3e8ec272711f7",
+"guias--como-varrer-a-casa": "54cb3a503c9bb9c4",
+"guias--kit-vassoura-pa-e-rodo": "dbda22843729fb49",
+"guias--quanto-custa-uma-vassoura": "0603e12f83beda7d",
+"guias--vassoura-de-bruxa": "1e2957bede3e079d",
+"guias--vassoura-magica": "fe6622e41413ac45",
+"guias--vassoura-mop-rodo-ou-robo": "726c4512ed18b597",
+"guias--vassoura-para-placa-solar": "1f73693d3a42241c",
+"guias--vassoura-de-cabo-curto-ou-longo": "3cc709526c47c450",
+"guias--como-guardar-vassoura": "0bef2b6a505b5f74",
+"guias--vassoura-de-palha-de-sorgo": "f1e8e8ef1a8e1651",
+"guias--vassoura-de-curling": "534c0f8fdbaea5ad",
+"o-que-o-brasil-pesquisa": "7eb31dde8d370bb7",
+"laboratorio": "8834c2a529a4f1e9",
+"dados": "da27639f2f5dc9b5",
+"sobre": "100c1026b1990a88",
+"vassoura-na-cultura": "a295189003954072",
+"historia-da-vassoura": "74491e2aaa9e3a50",
+"vassouras-no-cinema": "e5cf501c9cd5ffe3",
+"supersticoes-com-vassoura": "de0bbe329c75fd5b",
+"o-que-o-mundo-pergunta": "d810cd36a4a6a3f8",
+"brasil-e-o-mundo": "2102bd1f6e02af1d",
+"catalogo": "4362f24ac88f3394",
+"catalogo--vassoura-de-pelo": "0aa49fac08dcc449",
+"catalogo--vassoura-de-nylon": "91dfdc5c90c5d079",
+"catalogo--vassoura-de-piacava": "9da6d97bbb6e8057",
+"catalogo--vassoura-de-palha": "e2b9f0c71b29407f",
+"catalogo--vassourao": "22ce8d4fd77eeb18",
+"catalogo--vassoura-emborrachada": "9e87f9ff76292910",
+"catalogo--mop-spray": "4dd5ae154fc8b736",
+"catalogo--rodo": "f0738c71a4e7e3a5",
+"catalogo--vassoura-de-teto": "87d7bb23f59f9c76",
+"catalogo--vassoura-de-galhos": "cce7b277f64731bd",
+"catalogo--kit-vassoura-pa-e-rodo": "76d07418df6c0ef7",
+"catalogo--vassoura-de-gari": "3c926a85f566de5b",
+"catalogo--vassourinha-de-mao": "57e121ab8df0b921",
+"catalogo--walis-tingting": "f2d86b3650959a2c",
+"catalogo--walis-tambo": "b4b5c8e3954c0d00",
+"catalogo--edo-hoki": "6316465a19d9eae6",
+"catalogo--choi-dot": "a960797d10f54a49",
+"catalogo--scopa-di-saggina": "90b0faa600acf96b",
+"catalogo--besom": "c643904506b08479",
+"catalogo--vassoura-das-pradarias": "0d68b78a34d526c2",
+"catalogo--vassoura-shaker": "b3488c943a30570b",
+"catalogo--escoba-de-raiz": "00dc9e8b26f075a1",
+"catalogo--shuro-hoki": "f12590b34197f6c9",
+"catalogo--take-boki": "8d539f8528ad17f1",
+"catalogo--vassoura-de-bambu": "048eba96b9c6b5aa",
+"catalogo--bitjaru": "0e9695ea7e9fda43",
+"catalogo--phool-jhaadu": "b9bb2b35fa2722da",
+"catalogo--igbale": "bee1cb6536a5f3df",
+"catalogo--vassoura-de-palma": "90ea28d87ae82f48",
+"catalogo--venik": "a4b6a2952d1748f2",
+"guias": "0101e6f889f6f4b1",
+"mundo--brasil": "81176ba699f418db",
+"mundo--estados-unidos": "9f07ac82dc0f37de",
+"mundo--mexico": "22d7eeb27adda001",
+"mundo--reino-unido": "e9d933a218e69a32",
+"mundo--alemanha": "8ff6ef08f5f342a9",
+"mundo--italia": "e5e022e99b589a8b",
+"mundo--suecia": "1382bcd781617858",
+"mundo--russia": "266eba550c44ae8b",
+"mundo--japao": "174473896d0eb4f7",
+"mundo--china": "cbf060b4630e727e",
+"mundo--coreia-do-sul": "dcb7f32d13043814",
+"mundo--vietna": "6b255f80f4af355b",
+"mundo--filipinas": "fb67e985598f8d92",
+"mundo--india": "42ea57d17c022b15",
+"mundo--nigeria": "07edb74a6c211b89",
+"mundo--marrocos": "6c2d2b9220ac02f6",
+"vassouras-do-mundo": "39f36cff2f5616f5",
+"do-big-bang-a-vassoura": "3c314ba8150c872e",
+"vassoura-passo-a-passo": "74f0a9af8eff8bfd",
+"quantas-calorias-tem-uma-vassoura": "51e9bdd51410c263",
+"recordes-de-vassoura": "9d18cc32596212ce",
+"vassoura-e-boas-causas": "0d01239e90f45f3c",
+"pros-e-contras-da-vassoura": "06370a9bb5608508",
+"concorrentes-da-vassoura": "b793e076e22da55d",
+"vassouras-nos-livros": "579817a92caccb04",
+"vassouras-nos-quadrinhos": "85127e0331750f07",
+"vassouras-nos-desenhos-animados": "25604186aa5fe73f",
+"vassouras-voadoras": "2ef279e3da00f8d5",
+"vassouras-mais-populares": "48b38cb34da4f144",
+"vassoura-em-outros-idiomas": "825f1d1ad36467de",
+"quantas-vassouras-existem": "4227d8a29e9215c7",
+"patentes-de-vassoura": "5c812175d1887bdc",
+"mercado-de-vassouras": "72a1377ec037cb0f",
+"mapa-das-vassouras": "b408284e695bc582",
+"futuro-da-vassoura": "56be761baa056c07",
+"quem-varre-a-grande-muralha": "b26cc0927bae0613",
+"galeria": "7d3ae469ca3de2ad",
+"jogos": "b033d88a89408ff0",
+"jogos--qual-vassoura-voce-seria": "659548f992d3d025",
+"jogos--vassoura-ideal": "28d37ac219715ce6",
+"jogos--varre-poeira": "89efcdbc6528caba",
+"jogos--memoria": "f81353418061b6b9",
+"jogos--de-onde-e-essa-vassoura": "c6e5d499cf16b287",
+"guias--como-usar-uma-vassoura": "3c43584728a32f60",
+"vassouras-online": "af6b9c52511a3b3a",
+"musicas-sobre-vassouras": "5b9313b4c1efb776",
+"voz-da-vassoura": "3f59dd286e78cf72",
+"listas": "9410e729e86f7064",
+"famosos-e-vassouras": "dce567fba6d5e65b",
+"listas--musicas-com-vassoura": "0f66c8f6db60c650",
+"listas--filmes-com-vassoura": "77a52b69ce4cfa6c",
+"quem-varre": "15a4a300cf9cf1dc",
+"listas--jogos-com-vassoura": "aabb0c5f5c897232",
+"listas--desenhos-com-vassoura": "f71c2454f132e7ea",
+"404": "c6756c02bf6a50fc"
+},
+"files": {
+"/audio/musicas/forro-da-vassoura.mp3": "51fa6b135456f29b357d06d09a872c5ea854abd4",
+"/audio/musicas/hino-da-vassoura.mp3": "63da5621d5f042dbbb08c6092f8617d3dd777d94",
+"/audio/musicas/jingle-vassoura-com-br.mp3": "223b15b067779ea0a2813bb9e9d3f1e00dc9a373",
+"/audio/musicas/varrendo-a-casa.mp3": "40eb71f122e639cd20203b1687af2a5fb4fada42",
+"/audio/musicas/vassoura-com-br.mp3": "defc1e0769c11f2e305a73a8b36e4cef3fa75ad0",
+"/audio/voz/01-atras-da-porta.mp3": "98adce8c8734d6132b2912e38f51d3748452ccb7",
+"/audio/voz/02-robo-aspirador.mp3": "a611c9665afcd8e7fb2af66e2cb58c4f0dba6657",
+"/audio/voz/03-historia-da-piacava.mp3": "95c18137aac77ce846be0ec2225d3a787b1ad595",
+"/audio/voz/04-sermao-das-supersticoes.mp3": "02f73e003a2a2e35bb66557db980ba649e49490e",
+"/audio/voz/05-conselho-de-quem-varre.mp3": "68b0eec32d35e4aba3867de678b69bbb3a3cc3f8",
+"/audio/voz/06-o-cabo-de-madeira.mp3": "fdfdde723fa0e1c1fa05faa9b455dbb9c2b7d094",
+"/audio/voz/07-fantasia-de-bruxa.mp3": "7ad9110d796ec3e13cfe1670a42591f1fb5283dd",
+"/audio/voz/08-o-prego-na-parede.mp3": "f75bb1a18d6f5d85e5e688eba83c4015bd95e374",
+"/img/_meta.json": "424dc734f233dfbe28e4c930764f971526781d83",
+"/img/africa-vassoura-curta-1248.avif": "12b013880f78d4499285bec502451fc52a13cb04",
+"/img/africa-vassoura-curta-1248.webp": "b563eaae7b43e5bc150b067ea272d6330ffbb9e2",
+"/img/africa-vassoura-curta-480.avif": "d7b6fd445c78b95a6d549758400857942a28b730",
+"/img/africa-vassoura-curta-480.webp": "a262b50ac4105ff45eddf3e3a22d492218a924f7",
+"/img/africa-vassoura-curta-960.avif": "79b45d9d09c3bd11b3b7ecb9db50f907765fa2fb",
+"/img/africa-vassoura-curta-960.webp": "4ecab961dc197a44130ea906fcb96e96f98282df",
+"/img/anatomia-1232.avif": "e7bf7ccccb89e938eccd3aaef474990c0ebd6ed4",
+"/img/anatomia-1232.webp": "8ea88dab57a19684cfa6d06b64086a41bbbeb230",
+"/img/anatomia-480.avif": "2a34b683714933453105f793c07051bd4de79e78",
+"/img/anatomia-480.webp": "9e00f21ec8eed3ca1af80dd1e57203beadc4c7c4",
+"/img/anatomia-960.avif": "b60febff2ca032cce424dace965ae06ca5cdfbee",
+"/img/anatomia-960.webp": "89f8e97a4125d0620924f894b0193ea493dc60c8",
+"/img/andes-ichu-1248.avif": "97708f3b4d14122e18625d7b0ccc5fa64be887d5",
+"/img/andes-ichu-1248.webp": "8e4b7e4e1adf07f58c2bcc323872cf564fbc8618",
+"/img/andes-ichu-480.avif": "211ae76ff6b92290f2b50a897594763e1878204a",
+"/img/andes-ichu-480.webp": "10fc1354d06670d66210ab67e8323e0d724a11de",
+"/img/andes-ichu-960.avif": "32ec1ffe067fcf41e2c5e2f2a91875ede998617e",
+"/img/andes-ichu-960.webp": "05f23019f2a13a64b160ec1a9892418aac5ebda2",
+"/img/atras-da-porta-480.avif": "5ce3c4ee42fd39c9b9e8d65bd0b5bea26848ddc1",
+"/img/atras-da-porta-480.webp": "2880f1a4bc6ca78f453555f2ef6380a7ec3425da",
+"/img/atras-da-porta-896.avif": "4a74d73265e3648bc24b1528e1868087301aa140",
+"/img/atras-da-porta-896.webp": "a12e99102bc421650396e76efb1ca4e0b3b2d7ca",
+"/img/bambu-parque-1248.avif": "038fab97967c4791b19bcdfd69bc8e977264cedb",
+"/img/bambu-parque-1248.webp": "1c75d9fe34631f737d4615f8013efa39667c4647",
+"/img/bambu-parque-480.avif": "05dece2add1416dcc9a0b26065be559fea9e8edd",
+"/img/bambu-parque-480.webp": "2ca603ca2904f28926114830fc08786b6e0397d8",
+"/img/bambu-parque-960.avif": "16f8ab4310de63326d1434c27ab69bc75fffd513",
+"/img/bambu-parque-960.webp": "c11fd9990cb2466122a631ba3e884064716aa1d5",
+"/img/bb-bigbang-1360.avif": "b567e215b60d4072caeb9fc41e78a34a08fee9c1",
+"/img/bb-bigbang-1360.webp": "83233c2ba99db5ccfbea728577f155a92a77f337",
+"/img/bb-bigbang-480.avif": "0b54d4630237884e40149fcd0a582657fbb99a7a",
+"/img/bb-bigbang-480.webp": "43e5e4f3aae868cbd476d92564bbae1120fc5fcb",
+"/img/bb-bigbang-960.avif": "bfd07d1d6a7af15603dc398e15aca7381ad98c04",
+"/img/bb-bigbang-960.webp": "0a65778a3ff4272b4abececbb0488cbfb462314c",
+"/img/bb-celulose-1536.avif": "baeb24ef73cdc26212efb23bd1b36066db3ee5e0",
+"/img/bb-celulose-1536.webp": "579e55a895e1f28b7ac8819a00b39b8ebc64954e",
+"/img/bb-celulose-480.avif": "d48030e7c03d46fd2e194066ae7b6a1639803223",
+"/img/bb-celulose-480.webp": "0b53d49974c49d1d3310eef1bc1aff44dcbfc672",
+"/img/bb-celulose-960.avif": "ebe8d95a6536d18d7ffa06e92d04e3c28466b0b9",
+"/img/bb-celulose-960.webp": "1eafe1b481eadad561e947cc33410df0654a4e72",
+"/img/bb-estromatolitos-1280.avif": "1fa390d9f0d5add27ef4cd3f1a23c36b09438d6a",
+"/img/bb-estromatolitos-1280.webp": "eb0dffe39ae85548a05f32f740b9a0d861c3a440",
+"/img/bb-estromatolitos-480.avif": "2bf9cd9a25764ad9aec6225c7afc309adedd1100",
+"/img/bb-estromatolitos-480.webp": "4b84865f3421f86bdb2ba287050502a05cdbd38b",
+"/img/bb-estromatolitos-960.avif": "174b5089b6edf8b948afe962588ae0f1bc4f11b7",
+"/img/bb-estromatolitos-960.webp": "c021146c29cd2ee49b5cbfa9fc4a056d71982559",
+"/img/bb-feixe-galhos-1360.avif": "f0bdd55ecb7b96c67cb20cb21726b37bd3b5dacb",
+"/img/bb-feixe-galhos-1360.webp": "c41dc50d1868f43d100524b2b9159c63b47a450d",
+"/img/bb-feixe-galhos-480.avif": "75a04c828cec5775e999eea818e0be60b80eceda",
+"/img/bb-feixe-galhos-480.webp": "cd014be208b395354261635cd369674b1e7d9d10",
+"/img/bb-feixe-galhos-960.avif": "65ef64e4a1064cfc8f43cef302979c0c9c4bc8b0",
+"/img/bb-feixe-galhos-960.webp": "ac8ac5bd5cc42f19b6f3166bbcfb4dcc7ef4ed21",
+"/img/bb-gigante-vermelha-1536.avif": "7f129145d76dafda1cf7706e7700cbd1484d6e7d",
+"/img/bb-gigante-vermelha-1536.webp": "fdfb6a345d3cd3ea50c8a9a46b8c6d13407d476e",
+"/img/bb-gigante-vermelha-480.avif": "828dc9eb1fa8f3a937be197e3eea2a5f7f6fbee6",
+"/img/bb-gigante-vermelha-480.webp": "e13179d9f534b20baa48ad93b142c478d7bd0536",
+"/img/bb-gigante-vermelha-960.avif": "df1559da2507800470b8f77c9ef7329cb3728bff",
+"/img/bb-gigante-vermelha-960.webp": "8d5ad054b204b3273506d3e184b33ab9ee89cda7",
+"/img/bb-madeira-corte-1600.avif": "1d35b451eb7315650d338e0c07b3de7f20ef9de6",
+"/img/bb-madeira-corte-1600.webp": "9aaad698883942e14a85fe8d124e3db629992cc2",
+"/img/bb-madeira-corte-480.avif": "b58f513ca2511b775d860d3236725ed575f79dcb",
+"/img/bb-madeira-corte-480.webp": "bbf3b56b36a5ce51732496481f9e11096e7d3437",
+"/img/bb-madeira-corte-960.avif": "223a3a32b0662244ac7b7777db59d0a698a8adf3",
+"/img/bb-madeira-corte-960.webp": "33887a0ee70af597dda0d0b0cb93bea0aa5e928d",
+"/img/bb-pedra-lascada-1376.avif": "2bffda275728aa5ada615ab8d1a362bf65537f43",
+"/img/bb-pedra-lascada-1376.webp": "a2e2b9bb2a98f68be1ba91a53f8d8a76e383cdb3",
+"/img/bb-pedra-lascada-480.avif": "09287522a4345b261b757c17844da1009ec71a41",
+"/img/bb-pedra-lascada-480.webp": "f6dd8121495afa3b05ae191f9212e1a94c49191f",
+"/img/bb-pedra-lascada-960.avif": "e81d68b336dd8bd09c94be29f9ca43bbcf62c7a3",
+"/img/bb-pedra-lascada-960.webp": "a28825cd29e055576bde2162ce30cec087c2d5dd",
+"/img/bb-primeiras-plantas-1360.avif": "4f7a7181c88ab3de453285bdd88d27cd82c383f4",
+"/img/bb-primeiras-plantas-1360.webp": "b5df28900602b01e09e5c28cfe94f6cb549f95e0",
+"/img/bb-primeiras-plantas-480.avif": "a6757233b42a2c52f0d09187c6839e78748f2b73",
+"/img/bb-primeiras-plantas-480.webp": "b77f2c2802436251b231d7e8c20d333966e745c7",
+"/img/bb-primeiras-plantas-960.avif": "23446bddb1cf45bf6fbc44be5721f4428325534b",
+"/img/bb-primeiras-plantas-960.webp": "2915205b623ddf51c1e9f15aabde686a23aff0ad",
+"/img/bb-supernova-1360.avif": "1186541fa4f65c6a2c8327f1b854fffd429e9917",
+"/img/bb-supernova-1360.webp": "c2d3439b3822b3fb5bdefe18aab4a1e9939482e1",
+"/img/bb-supernova-480.avif": "c98220187568e6dee314e3cabd2a8b2670da555e",
+"/img/bb-supernova-480.webp": "dbebf9bd771b640afd346da2ea4dcdcbc10f20e5",
+"/img/bb-supernova-960.avif": "8b010c5e6673900c33a0abbc2ce1a27d2aed1c6b",
+"/img/bb-supernova-960.webp": "ecdc49917051c2210bb0e3b57a29aa4b8e59b4e0",
+"/img/bb-terra-jovem-1600.avif": "302e0c267fef128fabcabe5da42f6c77b59d1910",
+"/img/bb-terra-jovem-1600.webp": "529f3817c480bb425b1d643c616cf5b6d55a49cc",
+"/img/bb-terra-jovem-480.avif": "2c8515609ae298699b73ea91852614308d34d226",
+"/img/bb-terra-jovem-480.webp": "7342f8b5fa6590fd943b30361be63c645da0c411",
+"/img/bb-terra-jovem-960.avif": "f9d5cf019ea7e2803f6072ccd851bed24b8e0403",
+"/img/bb-terra-jovem-960.webp": "089d9350a8c2c4b9d956ef3b42ff4e35c0ceec9f",
+"/img/bb-vassoura-estrelas-1600.avif": "51e8f88680449a360303d4bc2934040c49906265",
+"/img/bb-vassoura-estrelas-1600.webp": "55a43541230efe545ca0013324cc5ef21eb76ad5",
+"/img/bb-vassoura-estrelas-480.avif": "b5f3b4b2cdbbdad485b023687291f8bfd716f815",
+"/img/bb-vassoura-estrelas-480.webp": "de5e209fb351bb45fec40e4c14024f9309445926",
+"/img/bb-vassoura-estrelas-960.avif": "881afbf0bcb15acfb1d0e70603550762f2ae0aea",
+"/img/bb-vassoura-estrelas-960.webp": "f981c620d7db2aacb0897d8e05d5de5a6ae703d6",
+"/img/besom-1168.avif": "8490f5303acccd08bf1271ebb02e3fcf0054c433",
+"/img/besom-1168.webp": "a1364f2af85f1b8da2bdf17b2fd0dfd65acd13b3",
+"/img/besom-480.avif": "1fd30ac45960d26400536fdc4bf3c04011af536e",
+"/img/besom-480.webp": "9e0b55891ebe8b222554f431c6ac1ca89cbc34af",
+"/img/besom-960.avif": "f5deb7301859fbd1625096bdaa3e51c5f77aea6b",
+"/img/besom-960.webp": "4212a243ce80bebf0a11d9335f2077aee2de3039",
+"/img/besom-voando-generico-1248.avif": "57d6f0485e805565be0fc68b4535804203f1a1ad",
+"/img/besom-voando-generico-1248.webp": "bc7201816c971f418d1a56b4c24e27db3efde3b9",
+"/img/besom-voando-generico-480.avif": "7741c3168fe79fd2cfbec6169e57dcea9e11d13a",
+"/img/besom-voando-generico-480.webp": "88e91a2e3409625909221c111354d3aa98d7589b",
+"/img/besom-voando-generico-960.avif": "b66610efeb8cde6436f50272eea288109936891f",
+"/img/besom-voando-generico-960.webp": "de5e3c567370936b1e6b825d34caeee45e26d6a2",
+"/img/br-neon-1600.avif": "005b1a116b66c8ec94614a52bc2b91a9b4062acc",
+"/img/br-neon-1600.webp": "56ad0ebfa8a2372627c0ebb592b6164a6a0c6ac9",
+"/img/br-neon-480.avif": "37483f7482b8af375e0c9c44b42b4009e8a27e95",
+"/img/br-neon-480.webp": "4c614b486c26bc18578dca9a299b35b9c170c8e0",
+"/img/br-neon-960.avif": "176e76a7ba3da16acee7bf10c1abc973c694d4e4",
+"/img/br-neon-960.webp": "b962ca47f08ce2a7726089b7de2c749c7c6d0d02",
+"/img/bruxa-lua-1344.avif": "4da42aac1951643e17fa788b0a6860d3e65d436a",
+"/img/bruxa-lua-1344.webp": "7819152caa33a40dad91109eecf83dab195d097a",
+"/img/bruxa-lua-480.avif": "d64d701761cb55aa6beacd71f1e7d5f9a63b0cb7",
+"/img/bruxa-lua-480.webp": "172961b0f5d1885c4ea5246ee4f2c5efd2b07b21",
+"/img/bruxa-lua-960.avif": "77ec715a42083d9c7d1b790bab708874dc107091",
+"/img/bruxa-lua-960.webp": "ba785dc7500d6450439aad8165c36bf1b43fcd8c",
+"/img/cabos-materiais-1248.avif": "1e54fc1aaac19b37a2e663c51ee7fcc38fc8b15d",
+"/img/cabos-materiais-1248.webp": "dee0f7be336783c13a5ed23cc0214489a22d8b5d",
+"/img/cabos-materiais-480.avif": "b4e40e59aea03f11e31d5b7bdd1c42637501d031",
+"/img/cabos-materiais-480.webp": "bd69c0b8d2df14d72b2816cdd0111f61abbec80d",
+"/img/cabos-materiais-960.avif": "d168486339e804d5159fb240b52548629e35b4f2",
+"/img/cabos-materiais-960.webp": "557c390566c4330f4136cbb5408862ed8999504e",
+"/img/cal-calorimetro-1248.avif": "fa65a824a3f80db54a3e9f0444d6f0a8f85d5c88",
+"/img/cal-calorimetro-1248.webp": "84c2989ff397be9ecf0a7c5ce1bcd144075a725f",
+"/img/cal-calorimetro-480.avif": "32a46ece7c98f9891e0127f4211b1cd070eea16c",
+"/img/cal-calorimetro-480.webp": "ad442083f964e9add090c2ee64fa2d3b61c55605",
+"/img/cal-calorimetro-960.avif": "e0149a96fc052b6c18385bc692597aa19cac1994",
+"/img/cal-calorimetro-960.webp": "0381746e4b31423335853b0d90dcc150a2851071",
+"/img/cal-cupins-1264.avif": "82e2782eaf148da41c439c5905750cd1ae3ce6e6",
+"/img/cal-cupins-1264.webp": "b03ed7340f44a6401c16576e8522b53f68185f4e",
+"/img/cal-cupins-480.avif": "024db7faeeddc8d04541c5beb3c1ab106760402b",
+"/img/cal-cupins-480.webp": "98db0a5b20d87d4bad9c14e401938d680cc91db5",
+"/img/cal-cupins-960.avif": "8adf2d49810a12928d529ebe54f485df5798a6a4",
+"/img/cal-cupins-960.webp": "b111d0b664018b51cea292d577a2a9bc7b0dab99",
+"/img/cal-prato-1152.avif": "e34f9158f9bfc20f63c734ce26aa1fb1e741b1c3",
+"/img/cal-prato-1152.webp": "01d2dbe2def8b3b21079332d2ca65ba25609542a",
+"/img/cal-prato-480.avif": "c457e3626757128344ed55b6d1d018982aff654b",
+"/img/cal-prato-480.webp": "bbc2f0a321f9174b3b1c0bd021b56059514e9c44",
+"/img/cal-prato-960.avif": "84a12eeb45440692608cf33969b54629b707e5a3",
+"/img/cal-prato-960.webp": "490f149c194d22b627e180b4bb3d638f38e59468",
+"/img/cal-vaca-1536.avif": "802d3e46152bd270c4278ea0d923ec5b7e27f1a6",
+"/img/cal-vaca-1536.webp": "1a4db37a4b0801b8b47f9c7657ce110a4182d924",
+"/img/cal-vaca-480.avif": "5cfdb3e7795e99f7ff469563124b084057f519d7",
+"/img/cal-vaca-480.webp": "9c0091dd626a0c4385e469f679c7ef1dfb3a34b3",
+"/img/cal-vaca-960.avif": "5fe69132fc8251730fd8f9d12cb70194195b0407",
+"/img/cal-vaca-960.webp": "094c89b024f370b371f80a22056a6b811d0d4dbe",
+"/img/calcada-portuguesa-1248.avif": "e65d9e6701d7238a6c41ebff96ccfb4f2a68478e",
+"/img/calcada-portuguesa-1248.webp": "8ac0757e2df1e447c690b9064c3fc9951d56b83c",
+"/img/calcada-portuguesa-480.avif": "39449636b290b3ae393f586b4a14d47adae1a876",
+"/img/calcada-portuguesa-480.webp": "3e02bb0a396a7cad1402f68d0255e6b8fd100c6d",
+"/img/calcada-portuguesa-960.avif": "09e3180b80b7332648d8728bd5e8ab2a72c33cbf",
+"/img/calcada-portuguesa-960.webp": "dff4a25f246a5267977cdb5cbe6fb3b12cd0b47b",
+"/img/cat-bambu-cn-1184.avif": "bd74a31f43d6ecbe163c6878e28b77f69e2f3d9f",
+"/img/cat-bambu-cn-1184.webp": "504da207ca10d3fbbf9090ebb6df8659ee81faa1",
+"/img/cat-bambu-cn-480.avif": "88784bac3165094653a956f38677ef1a79bf52c2",
+"/img/cat-bambu-cn-480.webp": "7ad45887dc30d7790fd9c3a11483a4a1d4747e17",
+"/img/cat-bambu-cn-960.avif": "226bf1778624e332a99ceba2df0ce08c77977d61",
+"/img/cat-bambu-cn-960.webp": "f508f1e4bcf46ef955726017cea4e73196e81ae8",
+"/img/cat-bitjaru-1184.avif": "712c7ad807d80e1ed57b4eb977c7d835ead048a3",
+"/img/cat-bitjaru-1184.webp": "666d94b8e5b0cb52f9f9afb751b40a6e4b26a1ff",
+"/img/cat-bitjaru-480.avif": "d07f6b80c5406f47b9bbb9eb820180f52c1e54bf",
+"/img/cat-bitjaru-480.webp": "2d4104fede45822cbfcada3fc4d3a14ed4cf8f63",
+"/img/cat-bitjaru-960.avif": "00aa5d92b8a004af3fd55f08a4c9290507e9b7fc",
+"/img/cat-bitjaru-960.webp": "b9d7c2345156405627d594530dcbae2ace8afe9e",
+"/img/cat-escoba-raiz-1184.avif": "99a876c69786ee487a8dbe31e0792ff93721a160",
+"/img/cat-escoba-raiz-1184.webp": "5f56fa7db18f2aa2820e6a5a41ccbb47594ba9fc",
+"/img/cat-escoba-raiz-480.avif": "1fa0af18a9a013a37cf1e5e40965323e0ccb7402",
+"/img/cat-escoba-raiz-480.webp": "4377ad888f47476d6e0dff27997a704f7d2cd5d1",
+"/img/cat-escoba-raiz-960.avif": "3f12312fdd43129a5ef33f23e78727ae33e8b7df",
+"/img/cat-escoba-raiz-960.webp": "285e034538a673013ca7647a0f9820963bb55513",
+"/img/cat-igbale-1184.avif": "ac46636f7929a49ab0c763d6e4de9c3bc08f692b",
+"/img/cat-igbale-1184.webp": "348c1f0bf71c295de79050c2e7e33bf7583596c9",
+"/img/cat-igbale-480.avif": "750e471cb00c776a4d748f231503a84bdc06ee44",
+"/img/cat-igbale-480.webp": "71985b3735a1a980c42172397fe70507eb2f0339",
+"/img/cat-igbale-960.avif": "77bab3b6499029ada5f06af3f1456bb30c570e34",
+"/img/cat-igbale-960.webp": "d9929a161242411e45433fc59061e1c15a0599b9",
+"/img/cat-palma-ma-1184.avif": "4421279915267296429288a7e66e8762f2f33b9a",
+"/img/cat-palma-ma-1184.webp": "5228f5c3eb54343e1e98670d6ee8db1b42821064",
+"/img/cat-palma-ma-480.avif": "2af91f3dbddcc4c3990817e1709d739a949435f0",
+"/img/cat-palma-ma-480.webp": "e50bc22237f41cc433e7002e65a8b9d6e9352bfa",
+"/img/cat-palma-ma-960.avif": "6a93d77e083c1bac56c4a68398b9998231f30b90",
+"/img/cat-palma-ma-960.webp": "90f793f527de23e6a13e73ff1b82a29c21c0b2bb",
+"/img/cat-phool-jhaadu-1184.avif": "ddcc066331119066d20b3de8d5d9c1b95b0412ca",
+"/img/cat-phool-jhaadu-1184.webp": "e94136c195b776223d119d5e2f5cec96f0fc5a7c",
+"/img/cat-phool-jhaadu-480.avif": "8a8a8a842cf53b6bd6e3d5862cb70e176e497064",
+"/img/cat-phool-jhaadu-480.webp": "7de6eea403b33e58bc0e877499a8b99d091983e6",
+"/img/cat-phool-jhaadu-960.avif": "8e4ae188853260b50e4191b468308dad1214146e",
+"/img/cat-phool-jhaadu-960.webp": "cc1ce3a2c4748bde299066666fa0f9a1086b0e12",
+"/img/cat-shaker-1184.avif": "867fc2d1e27fa7ca314af7f8cbac67deb8a995eb",
+"/img/cat-shaker-1184.webp": "c9c7beb378b7eb4d5d209f8a81919261b0fe7e94",
+"/img/cat-shaker-480.avif": "80890f77e06dfe0687b01c7557a3bc47d9914889",
+"/img/cat-shaker-480.webp": "2edf864e4055e07092cbd91dc3d5e0147b9925e5",
+"/img/cat-shaker-960.avif": "eb951a1597785a82ee7a18f37857f8ce1871e79b",
+"/img/cat-shaker-960.webp": "4d9a75a3ea14888c5110eb57b3a3cae36d6fca64",
+"/img/cat-shuro-1184.avif": "4132b48ea87fd8449a1b94101003f12d04613f48",
+"/img/cat-shuro-1184.webp": "e665c9854a432c27a157714a737f529c7c2bf8fc",
+"/img/cat-shuro-480.avif": "3e4aeffdb6befb30241eb3559f4bf510b870b0c6",
+"/img/cat-shuro-480.webp": "9336ea0a1ac568abda27abacb1acd55a598ff901",
+"/img/cat-shuro-960.avif": "0d9c8dbc6d120483e1d8cc58fb68a5956f16d265",
+"/img/cat-shuro-960.webp": "88aad97e4ae85960ed7bf2fce73f8b9a2b1e091f",
+"/img/cat-take-boki-1184.avif": "0a930545f8168e475b59222f21624998e1151c7d",
+"/img/cat-take-boki-1184.webp": "23547db72546d482cbee1f1dc37f86fe8a540021",
+"/img/cat-take-boki-480.avif": "00954969462d5ecedab18b43a90eac11a5673cdf",
+"/img/cat-take-boki-480.webp": "892b124e2d368ca184e38776bbb8f407f03bfd5a",
+"/img/cat-take-boki-960.avif": "34f93ab10841a3f98d057cf5edbf752b92fe72c5",
+"/img/cat-take-boki-960.webp": "31e5e9fae22d37789ce773fc697c24a42b0e5dec",
+"/img/cat-venik-1184.avif": "93e86ec23176f1aacddf3b126779726af77dd61b",
+"/img/cat-venik-1184.webp": "98f323e4e351d8b3093b54895ae52f77056a330f",
+"/img/cat-venik-480.avif": "a1542390fd70ed2b34ec78d5bac00ddbc98f5284",
+"/img/cat-venik-480.webp": "0d52fcafdba106584dc791a4cbd3e26081bbd357",
+"/img/cat-venik-960.avif": "9ca560f231cabb9be668be6c6635ab11a5af10a9",
+"/img/cat-venik-960.webp": "0819f662a47e89c20c1cc3aa92384fb56a329129",
+"/img/cat2-bambu-cn-1600.avif": "1a6dc0e9eb8bae908383f7ba9d38abf1f144a1ee",
+"/img/cat2-bambu-cn-1600.webp": "b1117c231eae2f589d366665c3cd9ded4a4c26fe",
+"/img/cat2-bambu-cn-480.avif": "35a26ddc972155e8f36bd0ac8ba7db23233fc3e9",
+"/img/cat2-bambu-cn-480.webp": "855ec5fb2ce2dc355f08e5c3db81ea443468793d",
+"/img/cat2-bambu-cn-960.avif": "163113f427beef6a49474ccc644e6a890bd952a8",
+"/img/cat2-bambu-cn-960.webp": "a442c8fd4bae3a4a8b6376bfd16ac97d739d9186",
+"/img/cat2-besom-1248.avif": "bd5b20d64b0c10926f8c249e474f059db5d09671",
+"/img/cat2-besom-1248.webp": "af42580927e1de62df138ee778601be426f902e2",
+"/img/cat2-besom-480.avif": "05ac383f1f70aec77a058706a00bb67d44b1ee61",
+"/img/cat2-besom-480.webp": "035f0935d7e6e8b570e9d6bd829e0a7281381abc",
+"/img/cat2-besom-960.avif": "138ee4bb81dfa44adc6ebfd53bf0032b98b3aabf",
+"/img/cat2-besom-960.webp": "bf9633eff9f1905d8573a61b5b537fd1d93e2b7f",
+"/img/cat2-bitjaru-1248.avif": "c90ea1906b9288038bb5a7a6712b55d47e7d1d86",
+"/img/cat2-bitjaru-1248.webp": "478c21f6e7fd5ce5bd31321bf848ed2f4e5b146f",
+"/img/cat2-bitjaru-480.avif": "2140a48357983c5cb3006079ec9af7c385a83b2a",
+"/img/cat2-bitjaru-480.webp": "bec79c2ed23e669c30ece0c638f8360ddb86456b",
+"/img/cat2-bitjaru-960.avif": "252f60caee806098b8b57acdaff45f2323aa575c",
+"/img/cat2-bitjaru-960.webp": "ad88105599d1bdd2cf9be035b0adcc7c5e0213a8",
+"/img/cat2-choi-dot-1248.avif": "e78744102eb7c24270e5b14853e3084ce444c6f3",
+"/img/cat2-choi-dot-1248.webp": "615eb66c145ebec51ec9cb4a40a5ff5fb04e1c2a",
+"/img/cat2-choi-dot-480.avif": "f9dde036a1c91c073fd570252aed057bf9675b90",
+"/img/cat2-choi-dot-480.webp": "cfafe7a45c765a8873fce0e2d7e9661fa4905395",
+"/img/cat2-choi-dot-960.avif": "66dbf296ec6a4f60e59e0001a47522966bc1ac37",
+"/img/cat2-choi-dot-960.webp": "bfa1f3b00727774cc94316045c6dbcfbd4645101",
+"/img/cat2-edo-hoki-1264.avif": "dbe7fd4608080188362b5e0fb4269d648d84bb83",
+"/img/cat2-edo-hoki-1264.webp": "0ff21454f4a8ab69a1632f42bda7bbe7450329d7",
+"/img/cat2-edo-hoki-480.avif": "018ded2f9e2abada6ff843e8c4c64cc5d5fbcbef",
+"/img/cat2-edo-hoki-480.webp": "5b68c85c01e4b8a3df7ca5dd672e809a56294c1c",
+"/img/cat2-edo-hoki-960.avif": "5638d6ce25de7a2186d3e3df827ea29a0625013c",
+"/img/cat2-edo-hoki-960.webp": "df2f2f277b41ab3e788d99e29915fe87506aa31e",
+"/img/cat2-escoba-raiz-1600.avif": "92854ec91644623ce012f0083217bd19fe4d0c73",
+"/img/cat2-escoba-raiz-1600.webp": "6feace65bf8316ae7a6a6a82c6a6cef17dd056d8",
+"/img/cat2-escoba-raiz-480.avif": "e3f8524acd0ef9d8659cffa87c4288e247166ef1",
+"/img/cat2-escoba-raiz-480.webp": "433a514ba786303faa77da5005a60bfa81f8da5c",
+"/img/cat2-escoba-raiz-960.avif": "1e92e52d6292a9a549221a7bf06cf8a88dc4bea9",
+"/img/cat2-escoba-raiz-960.webp": "e288806ca93c8704e84924c2e906d84e32e2f821",
+"/img/cat2-galhos-1536.avif": "f1e309643c563ec71d4e07d5587bc89d9aabe7be",
+"/img/cat2-galhos-1536.webp": "5aac19e8cd86fc2ab0ed775cdaf90096d47460f4",
+"/img/cat2-galhos-480.avif": "3d28509e398e00e2aa5e8703719d45449b25d333",
+"/img/cat2-galhos-480.webp": "83b649cf286541c0a1246875266ff9acb305c597",
+"/img/cat2-galhos-960.avif": "dccc047e41585b78681364ec5579343be8920bb9",
+"/img/cat2-galhos-960.webp": "0ad1fa0d2b3cc47c765292ec9249c339dfd4163e",
+"/img/cat2-igbale-1600.avif": "9ee06dba1850c147866d2cc2397860515740ee1b",
+"/img/cat2-igbale-1600.webp": "6e3bc46019f145d4cb32d54901e617743f03f767",
+"/img/cat2-igbale-480.avif": "e9a2e368310adeac343a469e307ff406bd058bce",
+"/img/cat2-igbale-480.webp": "6a3ce0426d1e22c6b128362097c36698592c4515",
+"/img/cat2-igbale-960.avif": "a41fdfb1d0ef1f160eede545569c917af40e2c9b",
+"/img/cat2-igbale-960.webp": "06cd3450e29ae57332912c0a718365dcafdce02d",
+"/img/cat2-palma-ma-1264.avif": "93e773677f99a811f7ffa3c38f51ee1e0cab5722",
+"/img/cat2-palma-ma-1264.webp": "4ed77ddb458b068b492b0d4b89ed14343636874d",
+"/img/cat2-palma-ma-480.avif": "dd25ef77a22a7b2db018ccc587ef56017228d0d3",
+"/img/cat2-palma-ma-480.webp": "fb051b16999e4d6a7dc1bd7c8dae7d7ecb839349",
+"/img/cat2-palma-ma-960.avif": "b07887b8d6abcb85492776f97c480f70ae773c4f",
+"/img/cat2-palma-ma-960.webp": "b4815b832f90d99bd5e5c39723d1338951332406",
+"/img/cat2-phool-jhaadu-1536.avif": "1393006d8699480dd1a98d519857849696a7eac4",
+"/img/cat2-phool-jhaadu-1536.webp": "b2d75e959e0a04544e0acbc28e9269b5003abcc6",
+"/img/cat2-phool-jhaadu-480.avif": "992be51b70271bf9694dae8269c20e31595159d7",
+"/img/cat2-phool-jhaadu-480.webp": "6c9d3fb8a73fa1c9bd560eb63869ba3d87517198",
+"/img/cat2-phool-jhaadu-960.avif": "c930ffa7842840d67d800482d598833a28a322f7",
+"/img/cat2-phool-jhaadu-960.webp": "8991e29d5fccf8eece3c20840df4408de5d96542",
+"/img/cat2-pradarias-1536.avif": "8a48e3b1d7789ac539a73f7cf68c0b270ed414d4",
+"/img/cat2-pradarias-1536.webp": "7cbf045660ba788173e724a82a7322b05658e351",
+"/img/cat2-pradarias-480.avif": "52abaf4910fb158ed4af85100398181c707d01df",
+"/img/cat2-pradarias-480.webp": "debb60d14873376b2323e5ab2211e8216ea94513",
+"/img/cat2-pradarias-960.avif": "78554ed233d043c6182b14b44a3a80339f08a69f",
+"/img/cat2-pradarias-960.webp": "ee52416dc831d0861c45013c22a2372d4c4eeee1",
+"/img/cat2-scopa-1264.avif": "5e599ec2c31c6482c41538b1d9a8f9e2c59e9348",
+"/img/cat2-scopa-1264.webp": "2ecd0a8993b625cfdd88a706067579c3d9247bfb",
+"/img/cat2-scopa-480.avif": "5bb377917ab60c8836da339b144490a6b00e1f06",
+"/img/cat2-scopa-480.webp": "725becd641898f95fcf240204800b9f758ec92c1",
+"/img/cat2-scopa-960.avif": "12c9044293875ccafc05b381c7126f56637850c0",
+"/img/cat2-scopa-960.webp": "de25f702cbfdc6ce1f82a187d2b2b7175ce23c9c",
+"/img/cat2-shaker-1264.avif": "5006fb6cc97d46da07a6a5d89ee09001070eb28b",
+"/img/cat2-shaker-1264.webp": "3af5b09e5d512f447dc375161994fc4320e1a330",
+"/img/cat2-shaker-480.avif": "efdcffe00de79f7cbe6cf949c2b58fcb4f5f6612",
+"/img/cat2-shaker-480.webp": "8e33980307aa046e6102d69fb2ea91e441a59a39",
+"/img/cat2-shaker-960.avif": "b6d348ee313e42c06d57cbf35684f9610ce4a7f7",
+"/img/cat2-shaker-960.webp": "bc0135c56129ad90aae0728d2b2d22e3e9264066",
+"/img/cat2-shuro-hoki-1536.avif": "ee3c60c662cf34f28e4a37a137b1aeb68a7e0772",
+"/img/cat2-shuro-hoki-1536.webp": "ca8b8634625e844d8ac19ef46da22dfa851b3fd6",
+"/img/cat2-shuro-hoki-480.avif": "cec7ce85aae5512a5c84004cc8853e90cdf61fff",
+"/img/cat2-shuro-hoki-480.webp": "511f8f6a9ab4c15d5c7a85a0da4ec17dde62ce0c",
+"/img/cat2-shuro-hoki-960.avif": "5772d06b4c187509d0d97e1b1dc30e7b7339f520",
+"/img/cat2-shuro-hoki-960.webp": "10b79144f2658e757537595b05172a17ececb9ee",
+"/img/cat2-take-boki-1248.avif": "cb08359bb3be1d798aa69c06874083c33550b78d",
+"/img/cat2-take-boki-1248.webp": "9d41cceb725f60a858f36979f6da1cc3de07c6b0",
+"/img/cat2-take-boki-480.avif": "6a1729138fe652ce019a4bc8ab8316f3b17cb8d8",
+"/img/cat2-take-boki-480.webp": "a9d046aa8c81fef4c29668dea84f56a4b0c498a0",
+"/img/cat2-take-boki-960.avif": "35c38d58ff5734acb3152a302b20d5fdea3d2ab1",
+"/img/cat2-take-boki-960.webp": "a5691b97c095be167ca2b5a4396f270fa19fcb68",
+"/img/cat2-venik-1248.avif": "43bfb7b75e5dd9473382395b78d7a557757651bd",
+"/img/cat2-venik-1248.webp": "002934f1fe9bcf88606ae87cac9379ba6b3d5db2",
+"/img/cat2-venik-480.avif": "abab6bafe70be29558760872b9b936abe55b3a70",
+"/img/cat2-venik-480.webp": "5881367c7ecd27a78204dd7f735724e1a6cb3024",
+"/img/cat2-venik-960.avif": "dc42592be926f3bbfb4a63739cd1b993758789b4",
+"/img/cat2-venik-960.webp": "a3ce0c91fc389e45a8593ed505388aa5a5f5e663",
+"/img/cat2-walis-tambo-1264.avif": "4db515881d273eadc884b09a8803507054fcae2b",
+"/img/cat2-walis-tambo-1264.webp": "1e4967677b93676e6f05314642418723a4269f37",
+"/img/cat2-walis-tambo-480.avif": "7d96d4e05e49308856ffa788d23e2986c1f309a9",
+"/img/cat2-walis-tambo-480.webp": "4c53d55d277eecdd9f730a6a0f2724508071dd06",
+"/img/cat2-walis-tambo-960.avif": "44f0b8564c7baf224e7dcfffbc0354762d56bac9",
+"/img/cat2-walis-tambo-960.webp": "382b8b397996b8e9da64575d8c54e9b8a2e60187",
+"/img/cat2-walis-tingting-1600.avif": "b3269a196806ca38ad2ec1594b2d2f4eb9a8d0a9",
+"/img/cat2-walis-tingting-1600.webp": "8292264834db1b5eec791a8e80edccd14942036a",
+"/img/cat2-walis-tingting-480.avif": "17538c4723d04d13da94bd7419acdd12d2ee93a5",
+"/img/cat2-walis-tingting-480.webp": "c4bd437a497a59f75acd04082b89a57d95428391",
+"/img/cat2-walis-tingting-960.avif": "0909fbcfef3b915c618594f3dbb7edd200c6d554",
+"/img/cat2-walis-tingting-960.webp": "2275897749ce8425b8d4301d47369867d152e7d8",
+"/img/causa-estadio-1536.avif": "0f1a1d7c659b9686598b1d806a1398c15dc554f2",
+"/img/causa-estadio-1536.webp": "f911f91a4640604bcace4c3843aa8651800b8e2c",
+"/img/causa-estadio-480.avif": "28477ddb2c13b332c550517e6a8b9097ff06d3bd",
+"/img/causa-estadio-480.webp": "a1a26f2fe1386972621c06c051147d3f10b4ccfc",
+"/img/causa-estadio-960.avif": "68a885cd9d78788ffb3782113af646267bcf246e",
+"/img/causa-estadio-960.webp": "0055920f730df7be0602862d18393600abffb0cc",
+"/img/causa-gramado-1600.avif": "a4ea31d93e0ce293b14be94afdff4eeed8e35da2",
+"/img/causa-gramado-1600.webp": "0885100db444e73dd4a24cd4a62dfc27b349f47a",
+"/img/causa-gramado-480.avif": "4f6f8490d8e0a0f4a03083e72551878daa3e52a5",
+"/img/causa-gramado-480.webp": "a2ffde989025a53285a669d7a383f21e7939e6bd",
+"/img/causa-gramado-960.avif": "214337f7cd144853baca9c3ffe5c1a99ca350d9a",
+"/img/causa-gramado-960.webp": "bd40894e48b3309159d53513811a2422add52bae",
+"/img/causa-praia-1248.avif": "2c24cae4cca1ad62221d4f5d84597ff9528cf4e0",
+"/img/causa-praia-1248.webp": "9869ecf06a25143e029f6522f4999ab2045aef32",
+"/img/causa-praia-480.avif": "6c59759be8a1c1fa515f78e5cdf4ec4a86539ed3",
+"/img/causa-praia-480.webp": "a2492a7b667e43a6fe57ad89180b4e6bad496c6c",
+"/img/causa-praia-960.avif": "40f691ea0b935ecd23825fba21ec47ac98315403",
+"/img/causa-praia-960.webp": "7d515a469bcc56649ca109caeb2db81f974464df",
+"/img/causa-rua-india-1264.avif": "5b184a1785134c1b85b9478854dda331a657ca55",
+"/img/causa-rua-india-1264.webp": "7d2f3c1ba925f0e91272f807b17f86c14ca7de56",
+"/img/causa-rua-india-480.avif": "67cfbe2f543625c8f1d3844a454f5abf16514094",
+"/img/causa-rua-india-480.webp": "5ab87e1da5cbcf0f35863f5a5a44de358acf3f49",
+"/img/causa-rua-india-960.avif": "3d1774cccaded7661ba25291e4f405c47f324eb1",
+"/img/causa-rua-india-960.webp": "1eb4a08d6e617c507fd80a9fa27ec46fac9ed389",
+"/img/cerdas-tortas-1168.avif": "ba09e5185caa3c174ea70a0e454a369da0664a36",
+"/img/cerdas-tortas-1168.webp": "dc6559d1a4125eb7f0834a35fc41b4b72c59d44e",
+"/img/cerdas-tortas-480.avif": "bbf981868739f7cd8d525d010ae6ed759e1fe015",
+"/img/cerdas-tortas-480.webp": "417ec34c7928ed62b10a88806889f3d3b91b0b62",
+"/img/cerdas-tortas-960.avif": "4e659351ba86666ad8ea79dd8c2ec13d4a226a5b",
+"/img/cerdas-tortas-960.webp": "3749e7803c6864fd68cdc6d0796b2419127ddb33",
+"/img/chi-dot-1168.avif": "cd99d146b8b4dfd40537f024c8171a0b4a08251d",
+"/img/chi-dot-1168.webp": "d3ed97e5172fc5c81733b758849a2074f213ba2b",
+"/img/chi-dot-480.avif": "bceb12d3f41bc1b77b4eeb33a6c36fc932201339",
+"/img/chi-dot-480.webp": "bd597d4e597990b45eeda3bb7a41860bfba5fc38",
+"/img/chi-dot-960.avif": "341eebb1ccd84eaedd2d101ed793b4dbcd030faf",
+"/img/chi-dot-960.webp": "aaebcc9ea0f245e471f72091484d49a9dfd7505a",
+"/img/cinema-generico-1248.avif": "02edbacda91e1faa05acb8cb0cb468f35eb0464a",
+"/img/cinema-generico-1248.webp": "446f29af8ed979c9a9dda1789696249288fea738",
+"/img/cinema-generico-480.avif": "dad67a70dfb4c1b773d4aae24fa45c66ea86800b",
+"/img/cinema-generico-480.webp": "d25a4aed5bc12056638be69681d69a55fab06486",
+"/img/cinema-generico-960.avif": "8899f013b06f5ba768f26fb2e0d8563d42b142a8",
+"/img/cinema-generico-960.webp": "e68022eb681e15717c03edaa28009ea827c4e679",
+"/img/close-cerdas-pelo-1232.avif": "70ca4afcbeea242c3f0aff24825d97589be935c9",
+"/img/close-cerdas-pelo-1232.webp": "8fbd692daaa408ed778f11d56e7bb93614167ede",
+"/img/close-cerdas-pelo-480.avif": "21b8f06f76a5bac64dd5c24d845576850ad67e58",
+"/img/close-cerdas-pelo-480.webp": "2d0cd1203028a8b0e0655d07aefcaf16dd248215",
+"/img/close-cerdas-pelo-960.avif": "e9e947a272741c83b262fac581ce53d3ae9c0c1d",
+"/img/close-cerdas-pelo-960.webp": "106e213f4140f7f2a1cf9dd896d4f234a53a4eda",
+"/img/close-nylon-1232.avif": "7256288f8c04755fb78f2b94c865309c7d449373",
+"/img/close-nylon-1232.webp": "ba7f5778bd1724c6ec71aa7cc0a63ddea5352557",
+"/img/close-nylon-480.avif": "dbebf231a4aac38bafe0d78164e8fdf48b2fac61",
+"/img/close-nylon-480.webp": "a9b97f6e1329623b2e0c12ab97d64e590db6ccfd",
+"/img/close-nylon-960.avif": "ae3d93a8cd1c819355afeee81bced4e749d10252",
+"/img/close-nylon-960.webp": "1678294d629fdce1bc2f4f16e49a3bb898df537d",
+"/img/close-piacava-1232.avif": "340caf634bc857806945afb5b2ca4e330a06568b",
+"/img/close-piacava-1232.webp": "3b5a1b1ab0f30bd72ff2b5d0d60670fbd3a59058",
+"/img/close-piacava-480.avif": "8eceb38b207800a496621faa7561a14c47809824",
+"/img/close-piacava-480.webp": "8729652b41d43949abbd483b547b7c6f8038c69e",
+"/img/close-piacava-960.avif": "86a119422d5429696c0ba6fe1a07f75204477f93",
+"/img/close-piacava-960.webp": "7f05aa708006d944e8047458c16f74782baf539a",
+"/img/close-rosca-1232.avif": "bee076bd121ff1ca2f84043f0006e1ac4ecd6d26",
+"/img/close-rosca-1232.webp": "e9942224b5e5102629c1d326fe8d97f818d1911f",
+"/img/close-rosca-480.avif": "ea52cf1636d58ae02532a2aa53de5e74933e38f2",
+"/img/close-rosca-480.webp": "e3f54126cb8cab826c9b3799854c37ed41b1f896",
+"/img/close-rosca-960.avif": "35d58264195cec554b0054469374fa1962a8ae0f",
+"/img/close-rosca-960.webp": "2c5ac3e7a1bf673292cdfbd07714bbce38abb9cf",
+"/img/cn-plastico-1264.avif": "44bb7977fd9a93cafae82ac7e8d62587417657ea",
+"/img/cn-plastico-1264.webp": "ad8ecd80d004600becb2f3dc6c32e32c4c261405",
+"/img/cn-plastico-480.avif": "d354229c1cf9321542b9788eba8fcea67bad8635",
+"/img/cn-plastico-480.webp": "d9286c2aa0b59ea5eeaddd39ae68ffd87521f373",
+"/img/cn-plastico-960.avif": "f43e4d3c1438737e0a7c2d90b8a8fbcb133615a1",
+"/img/cn-plastico-960.webp": "e7f7010233d666afc8e5d42f2db986de6d6fc4b3",
+"/img/conc-aspirador-1264.avif": "d5518216b48d195a4d121d30269a56850f87b404",
+"/img/conc-aspirador-1264.webp": "bbe0ea3c602841ad0a94fc2ba2e9f6ea57ff6a1e",
+"/img/conc-aspirador-480.avif": "719f9132f7761476db3f3672e738d26458b3d9fa",
+"/img/conc-aspirador-480.webp": "729a0f6c1f51f2edf72be008b68690da45e24735",
+"/img/conc-aspirador-960.avif": "19354a5cf4da570338a48bf345a846c9b4f0d1e2",
+"/img/conc-aspirador-960.webp": "1c425e568369f8126eaa18698680668ee9acdbae",
+"/img/conc-mop-1600.avif": "959bcc483da75cebe43d1d670fb31582052e8814",
+"/img/conc-mop-1600.webp": "1bf7f449d3f8bbaf7c1d8e74f622b0f8d6a141b5",
+"/img/conc-mop-480.avif": "95841290b092963774b10241978a4beab349924d",
+"/img/conc-mop-480.webp": "9f91d079394ab55555184aaede1ae772921793e7",
+"/img/conc-mop-960.avif": "3ba2ab025a2fced5bea4889ef25b43c0b738a305",
+"/img/conc-mop-960.webp": "6fa0d4557a0fd2cdc086aec639740a2cc086f552",
+"/img/conc-ringue-1536.avif": "87854b9a671d6fa630984224cb14b2d66094974c",
+"/img/conc-ringue-1536.webp": "d255abacf3c0c5b1b2a5ca458fefb3d871c61c9f",
+"/img/conc-ringue-480.avif": "0ffebbcc3794f8f65342eae75174a6bbcd4e8b53",
+"/img/conc-ringue-480.webp": "e73a36aa430da75187537bcb521a8d83d1f925e3",
+"/img/conc-ringue-960.avif": "afb00a3be3a162e38fefd73c9a9b1653ee17b445",
+"/img/conc-ringue-960.webp": "3b61d226d1957fbfcf8bb0807476e07fc68dc8cd",
+"/img/conc-robo-1248.avif": "735479e3fd5dac7f8a2e85a8414e021b54d5e86c",
+"/img/conc-robo-1248.webp": "e4921689d8d78c3e7787be88c69c7bf73e0dc4c9",
+"/img/conc-robo-480.avif": "056cf0b84a5f2ed59ee8ce47d55172f67b94dfb4",
+"/img/conc-robo-480.webp": "f6e6cc51c6e9e129f532966fad8f562bf90932f4",
+"/img/conc-robo-960.avif": "ab6445dc0e99864718faf418d70872b58a4f37e5",
+"/img/conc-robo-960.webp": "4cd2eb8d12b75d16095791339a96b7895fbe07a1",
+"/img/conc-rodo-1536.avif": "087db73888a5d31962d9fee04dcdb9d35254eb58",
+"/img/conc-rodo-1536.webp": "c3ec5e883c87b78cd098a60566e5a9d59ade0e4b",
+"/img/conc-rodo-480.avif": "fad2133d2d307b5edc0255e5be0a8cd14bf9d5de",
+"/img/conc-rodo-480.webp": "663044ec77c5cf3de69a1b4fb056d9c81599cd81",
+"/img/conc-rodo-960.avif": "a0117ed440fb8d2e0e98f092fa1d283c3865062b",
+"/img/conc-rodo-960.webp": "81843bced3a995fbbe9fcb4797b80c8374fa03f2",
+"/img/conc-soprador-1600.avif": "041448071867858844d5c1b81732aebe26b79f97",
+"/img/conc-soprador-1600.webp": "4a46b851c5c9560d9e164725114a2d2302bda193",
+"/img/conc-soprador-480.avif": "9fcdc751e1df5ced89573891a8b0f7c32613bb53",
+"/img/conc-soprador-480.webp": "d2f8c7c746be5ed40b8544932cec093cdbd2b9c1",
+"/img/conc-soprador-960.avif": "07a8692f0e141696920a0d0f6337c887c0184e21",
+"/img/conc-soprador-960.webp": "c13ea06a4704a11c71ad34a2d4e146ebf97f06d7",
+"/img/coreia-bitjaru-1248.avif": "8eba8490320605d71ae53f094f9707c1677f84c4",
+"/img/coreia-bitjaru-1248.webp": "7bf325b2e0e7a08ea9eae6924b593e4927db7a86",
+"/img/coreia-bitjaru-480.avif": "6e3f055e55762957e422dcf2ea71965d2e848271",
+"/img/coreia-bitjaru-480.webp": "b699b13e971d867bbedbfef107847de2d5bb71ff",
+"/img/coreia-bitjaru-960.avif": "8b291c27f6d471132deec3d1ba2260c8fab0fe79",
+"/img/coreia-bitjaru-960.webp": "e8d95b4b827083404ea389dc0faeb3965c6f689d",
+"/img/cottage-europeu-1248.avif": "0bb7ada055211ea971545eebfdb865f57e195552",
+"/img/cottage-europeu-1248.webp": "d7e8c406679ea9e9a6b771674e04eee2b65fe024",
+"/img/cottage-europeu-480.avif": "2ed4c4c5b52044b2b920af62239088bd77514f43",
+"/img/cottage-europeu-480.webp": "cefced1de27f1127cde808c7db626f53a9063254",
+"/img/cottage-europeu-960.avif": "542d2b833df95cf5e147693f6cc68993425c28f3",
+"/img/cottage-europeu-960.webp": "5979351c2290759cd8c433f9fbb13a9d8f47cb80",
+"/img/cozinha-brasileira-1248.avif": "769a2fb331e22226a1166978d4367f38b3665edf",
+"/img/cozinha-brasileira-1248.webp": "990a2ddc4fded76f16d4717a3e89cdf942e4026e",
+"/img/cozinha-brasileira-480.avif": "b03338d1de27c0547fdd1880984437db246198e8",
+"/img/cozinha-brasileira-480.webp": "5c390df22f6e0df20f2d329294ab1254884313f8",
+"/img/cozinha-brasileira-960.avif": "c7c5058290d4e4d71e9018a44346f409ca6e89ae",
+"/img/cozinha-brasileira-960.webp": "af61e2659ca132ca3db2c4f5a18795e5a6fd8883",
+"/img/curling-gelo-1248.avif": "a2e41c5ac3618305dddfb3bf5adbcec7e7b43d86",
+"/img/curling-gelo-1248.webp": "6cbac80033ed08d0c6a6cb38cfd5cd657166c7f9",
+"/img/curling-gelo-480.avif": "b1d7e94bb53a3fde3633a5c67eab72e98eb04773",
+"/img/curling-gelo-480.webp": "4b99e96f5845aa8e8973d8ac5f2e5326a5c12b29",
+"/img/curling-gelo-960.avif": "17b12cda53db63e84b7cbb15c3ab290d64209966",
+"/img/curling-gelo-960.webp": "21a3c1b6192a2ad2192230b06aaa41ba54708507",
+"/img/de-besen-1600.avif": "130c27b062cce8764ab40450b1dc1d2f2550066a",
+"/img/de-besen-1600.webp": "c97415b12f8a75548e17b8281f2eb936b6f14a7f",
+"/img/de-besen-480.avif": "7feea10983154816c0cdde81da211d8ae56bcb2f",
+"/img/de-besen-480.webp": "068233b2144f3b65b0a339ff5f5e799b44c0a49e",
+"/img/de-besen-960.avif": "515af9882fb215cf94012a8444ef12d3568307aa",
+"/img/de-besen-960.webp": "fc9c9b6d672345ae85ca5485c359d14033ffa633",
+"/img/des-vassoura-danca-1536.avif": "d456dd4e12391f2008c56023221b770107012aeb",
+"/img/des-vassoura-danca-1536.webp": "a2442245cf347a00fc2ad87a736401ddb80d8bae",
+"/img/des-vassoura-danca-480.avif": "9b4900b4f56af5f82c5ce2c8390cef90e870ce2e",
+"/img/des-vassoura-danca-480.webp": "100ce08e3297fc75832377b08348cae0ab9e4d26",
+"/img/des-vassoura-danca-960.avif": "c15aa740c2e09279d839e20704b546e325591000",
+"/img/des-vassoura-danca-960.webp": "cf6c4546f633fbac075c5bd43f2f6841dadc2b00",
+"/img/edo-hoki-1168.avif": "cd4da32217ca9f25389872f09dd64761aa819d4c",
+"/img/edo-hoki-1168.webp": "4bd1a42b82df3b22f567cd1b2174e2d48cfd5926",
+"/img/edo-hoki-480.avif": "45b09f4ca5066846158822b91a535246c0305984",
+"/img/edo-hoki-480.webp": "ea49db8c11393c858f04bb7724e15305cdd00263",
+"/img/edo-hoki-960.avif": "a78b4081ec17f09481c74dd44501dd90f5106867",
+"/img/edo-hoki-960.webp": "a5a3200936afe08e947e70103684a0155ce41b04",
+"/img/edo-hoki-loja-1248.avif": "960e0eea726156d5d109ede5e72a8eb0b58a9f7e",
+"/img/edo-hoki-loja-1248.webp": "78fd445e332e37e8aad31f9f504d5ef9f0678e30",
+"/img/edo-hoki-loja-480.avif": "771433c2068a5813bbe9913455e3a696b8d69b07",
+"/img/edo-hoki-loja-480.webp": "1847e444fdafcf9ab04ebe09068a2f5b102a3773",
+"/img/edo-hoki-loja-960.avif": "d4959e829a85603279d63735a6befd54648f3269",
+"/img/edo-hoki-loja-960.webp": "815c8fa1c311fa093ad48b6299b5a7b7a5b48fbc",
+"/img/evolucao-vassouras-1568.avif": "4c3a312b280d6ea6f59bcc6a278aa3a415399715",
+"/img/evolucao-vassouras-1568.webp": "303b950636cd853f94e1e093f94aa6727df4c226",
+"/img/evolucao-vassouras-480.avif": "e6507d91d2172a3089b720cecef784dc0b668187",
+"/img/evolucao-vassouras-480.webp": "f390782634c07efcd8cb5d58db9bb522075a7faf",
+"/img/evolucao-vassouras-960.avif": "acb97cc2d1b94f3088dd1b9474f97063d0d50293",
+"/img/evolucao-vassouras-960.webp": "8abfa9bb2f18ceb750b105daeeabe331c6275212",
+"/img/fab-aparar-1264.avif": "daf481ef3e8e933e08e46146e0460540153b7658",
+"/img/fab-aparar-1264.webp": "0aa06d85a1f6ea6b46430051e42b1e93e178cf00",
+"/img/fab-aparar-480.avif": "bae77cf7bdd90753858826d6bf227fc93a71bf7d",
+"/img/fab-aparar-480.webp": "148509049fd04265bc24e386056b861de7e16a85",
+"/img/fab-aparar-960.avif": "2943ed52f35db4d105d20a80d61195e5047813c5",
+"/img/fab-aparar-960.webp": "f0f377f4bfa7865caf12bf46eb1c1a762a32c520",
+"/img/fab-estoque-1536.avif": "097fef3bea30444138172c84d02d429b7f2877a4",
+"/img/fab-estoque-1536.webp": "564d52a248fb01ca8da3ac57bdde7f9e8a355e8b",
+"/img/fab-estoque-480.avif": "db69d682f9821bf2600ed96b4362bcabce46135a",
+"/img/fab-estoque-480.webp": "91c5c8dd3ce7d3a66e197aa591d8221527b4b52f",
+"/img/fab-estoque-960.avif": "9c8632434b8065ecddecc2850a5d2a112ef8af2a",
+"/img/fab-estoque-960.webp": "778c6ff77458bafc174874521c87a9ef08ecd5e2",
+"/img/fab-flocos-pet-1536.avif": "092dab42ec229bb490f10dcf0d08393248a6ebc4",
+"/img/fab-flocos-pet-1536.webp": "ee0f0dd5fd0fa9772b3c4ff19e0f071b7f6cab0e",
+"/img/fab-flocos-pet-480.avif": "20bee0058a5a48da84b55ed556ea87a46017e895",
+"/img/fab-flocos-pet-480.webp": "d83682a86a39047f1294f08c296b5ca9541de4a2",
+"/img/fab-flocos-pet-960.avif": "9889b6d461d97ef6908f6892501845e09bd28756",
+"/img/fab-flocos-pet-960.webp": "f31d315c3375abde99ffd4cd99087a233f5825a5",
+"/img/fab-injecao-1248.avif": "99cabffbf8de8afff80af2d6b7c371900affc8ba",
+"/img/fab-injecao-1248.webp": "913e4251122e2fab76e928364e54b31b3941acb1",
+"/img/fab-injecao-480.avif": "bad6e09c2e1f24eb2d83c52b1562191dee8a84c0",
+"/img/fab-injecao-480.webp": "aef0398250c75adb2ba5b0e6829623e2500d4159",
+"/img/fab-injecao-960.avif": "d1f51c1605ddeaad34c6524c825c03e1a589eefa",
+"/img/fab-injecao-960.webp": "bac8f20baafe965cf085d1038d7445ba611e6d72",
+"/img/fab-montagem-1600.avif": "cc7a1c1841e466be7441edf938e499920fbec4a2",
+"/img/fab-montagem-1600.webp": "4ee719521f8df3523bb2ccbeeb90a67b4564d1ad",
+"/img/fab-montagem-480.avif": "30990b989fead1f14f3a76a68f45353b3e29ae0f",
+"/img/fab-montagem-480.webp": "9bac6f63746bcc9837a902ab5f94cae306427712",
+"/img/fab-montagem-960.avif": "cead8d40c1ce4d97879e06452b4affd7dcdd6a47",
+"/img/fab-montagem-960.webp": "22bf27a9ec790274898d1a9c331e3b193e3052b6",
+"/img/fab-torno-1248.avif": "7625715f04427c8a2d6e380f4faa45a7232bfa03",
+"/img/fab-torno-1248.webp": "86726fc789b121cf178d4b0befb5febe20144798",
+"/img/fab-torno-480.avif": "46800b8afb094f905c76f764d24cee495def5bdb",
+"/img/fab-torno-480.webp": "1528955cd3d2cb28785248bbb7b5b2a675c0d513",
+"/img/fab-torno-960.avif": "7b18cec1921fd5c92422351883b119f5b4329422",
+"/img/fab-torno-960.webp": "39ad612335a23e373481e8be3446d3ad60e5a5d5",
+"/img/fabrica-amarrando-1344.avif": "23cea798d0114b0ce52a7a13fd5d6a16b3dec280",
+"/img/fabrica-amarrando-1344.webp": "3d6ba94f40ec93082507a29e4fab7695a0e4b7d4",
+"/img/fabrica-amarrando-480.avif": "091d181f5bbdefdcb89f3e6a929973e641b91ea4",
+"/img/fabrica-amarrando-480.webp": "ebb3dc57901ba0dc7e0d1b5c1e129cc46dd79d70",
+"/img/fabrica-amarrando-960.avif": "78bf03c1bc8676e3c725c1008cd0d37572a80e57",
+"/img/fabrica-amarrando-960.webp": "bb21466f50b79cf598bf59d34e909188ffe452b9",
+"/img/fabrica-bases-1344.avif": "469664d5c7c9de2515f43ee6c855fb229346c99e",
+"/img/fabrica-bases-1344.webp": "dff6d441b882737a4b7a77d6412caf5f94634ece",
+"/img/fabrica-bases-480.avif": "4e720276c09c2c03f4d400a42a31161e6ed0ff42",
+"/img/fabrica-bases-480.webp": "3bea1f2ed055ac9458d723653f43b3888978564e",
+"/img/fabrica-bases-960.avif": "dd9fa405491bc6ed565974ed1c998fd3a1d946b2",
+"/img/fabrica-bases-960.webp": "96bf0fa0ca1055336afeb96b37c504e4da4db666",
+"/img/fabrica-cabos-1344.avif": "1768e1aabe47be4451e60e8ea98fef8f3ca0dfac",
+"/img/fabrica-cabos-1344.webp": "641b1e56a85a04f60c05fd823aa1d22c81e9d03e",
+"/img/fabrica-cabos-480.avif": "f1d07c2377f0164564d0b40a399b3a7030f04376",
+"/img/fabrica-cabos-480.webp": "442ab5f026d5a52a83af500bfad5d9b311311f20",
+"/img/fabrica-cabos-960.avif": "2b8beaad391645a6caa18fa535503a0b5bec7fc1",
+"/img/fabrica-cabos-960.webp": "1023593873f0b81fb9f792483dc158dbe753855b",
+"/img/fabrica-cerdas-pet-1344.avif": "7f6507e96337c22514697b74117c513d41312c11",
+"/img/fabrica-cerdas-pet-1344.webp": "ee11583b9d01d4b8b92cbca5aa15a755fcefea5b",
+"/img/fabrica-cerdas-pet-480.avif": "702bdccac0fbbb30a0e03aeed6944b8bcdbc7ae2",
+"/img/fabrica-cerdas-pet-480.webp": "90c25c0455cbdb68b80d575d4f8b43b68cb51ac8",
+"/img/fabrica-cerdas-pet-960.avif": "675c3f17700b6755b7731e6069c52bc17e34a6d0",
+"/img/fabrica-cerdas-pet-960.webp": "5d5a36d08a9d1370482d570183435588d9576b19",
+"/img/fabrica-costura-1344.avif": "1651c1b4fe1bc05a61d598459ea1f86fc2676d42",
+"/img/fabrica-costura-1344.webp": "ba958965619f824ddcf6ff5542a8bfbffa9b1589",
+"/img/fabrica-costura-480.avif": "b77a7ea8ff96bb2347d041f96144da5eb64ffc82",
+"/img/fabrica-costura-480.webp": "31e8bb8b7457d51dc47e70df62ae46659be2ab4d",
+"/img/fabrica-costura-960.avif": "3b8f1692f764df899c567fb760df4fd955c47bbb",
+"/img/fabrica-costura-960.webp": "4e9be172025b28545fc94a5aa0499c4b34505ef9",
+"/img/fabrica-pet-fio-1248.avif": "115db7c71d107f4d4795b9d560d41cbe2aa290c8",
+"/img/fabrica-pet-fio-1248.webp": "c877abce3aac2b5ed3654b0e656f1e7f6faa0fd8",
+"/img/fabrica-pet-fio-480.avif": "6b128563614fd9f5cec5e8200fc80c6d4f625923",
+"/img/fabrica-pet-fio-480.webp": "0a4a438e8379baa2bcf467230056625b8583fe03",
+"/img/fabrica-pet-fio-960.avif": "47f14e7c3f078640cbc846541d016619c19f7acf",
+"/img/fabrica-pet-fio-960.webp": "25d7bea970b87e36648b9ae9d80eefb94d932d40",
+"/img/fabrica-piacava-feixes-1344.avif": "22a5c9948d7bd64aa76f29b10dc6cdff63609675",
+"/img/fabrica-piacava-feixes-1344.webp": "5f88f6eb0d7c5b8aaedad283c9e445f70db5cb41",
+"/img/fabrica-piacava-feixes-480.avif": "4e5fe89347cd1dc62dba6590cde6f05c12a6a4e6",
+"/img/fabrica-piacava-feixes-480.webp": "105770cc95970b04cabfd28bd983951f0f73451f",
+"/img/fabrica-piacava-feixes-960.avif": "0043c779d2698226856b2c34b173a781882eeb7d",
+"/img/fabrica-piacava-feixes-960.webp": "0edcafecdec1484741dd56a0ed161fde9d2f002d",
+"/img/fabrica-tufagem-1248.avif": "3e9686a40ad83b3255a1112346afcc2dc7bf9d25",
+"/img/fabrica-tufagem-1248.webp": "e3398dc6f5390f969558f4331d1e2a625c0b4602",
+"/img/fabrica-tufagem-480.avif": "8f24b6f5775622f0eb8d0a2c93d9b9ca58931f76",
+"/img/fabrica-tufagem-480.webp": "355b67c9afffa84bfff848619b0833a7870bceed",
+"/img/fabrica-tufagem-960.avif": "b5f07d34dc6e17f1b1416dd936a0cb10217977d6",
+"/img/fabrica-tufagem-960.webp": "5718232efcfb66ffdfc7a2839eef1e648c9c7ef0",
+"/img/famosos-bernie-1024.avif": "6359f79c5e4104698643ae3d4e2e0305eed53dc4",
+"/img/famosos-bernie-1024.webp": "9e34991c8fcf4c97bda7cf9628edb4ce6095e436",
+"/img/famosos-bernie-480.avif": "f6e5f0a4078e9286838261b49fbe8d8ba5af1c01",
+"/img/famosos-bernie-480.webp": "696a53b8d476210edf6a13cecc84e1794f05808f",
+"/img/famosos-bernie-960.avif": "ecec91fe5b8e61cb291602f06e1daf208bcfd81d",
+"/img/famosos-bernie-960.webp": "7a5706bbe7e07f24abc4be1c5b5386fe6d0c9a21",
+"/img/famosos-bolsonaro-1024.avif": "00339d1c2118901755a592b58346622ec0c22fb2",
+"/img/famosos-bolsonaro-1024.webp": "338493ec5af6987c9a23b1912f93ecae2c889b75",
+"/img/famosos-bolsonaro-480.avif": "73eac11aed2e80aafa7cda1f10ea2b8074bb6c80",
+"/img/famosos-bolsonaro-480.webp": "7b15fa8883882bdba28db327a160706a7ee69c20",
+"/img/famosos-bolsonaro-960.avif": "8952efc92e3c2121e8359ca90367f765f13d719f",
+"/img/famosos-bolsonaro-960.webp": "07ec381382407709f79c7374cf47033845d5f1d8",
+"/img/famosos-casimiro-1024.avif": "0e688329604beccb35679dfcc51376eeb000c052",
+"/img/famosos-casimiro-1024.webp": "368bbdd477a72a7ccff32052df0ed2f9b05b76d1",
+"/img/famosos-casimiro-480.avif": "ef9969f21a0daead4e07d4554491cd1bfd7a1eb3",
+"/img/famosos-casimiro-480.webp": "97a639296605a0544c7805d0c8354d3e5adeb97d",
+"/img/famosos-casimiro-960.avif": "6d6933a7839de297e79a172f715a92b537eb64a0",
+"/img/famosos-casimiro-960.webp": "097d8011d922b0bf4f69bf93f9852f7d364e38a9",
+"/img/famosos-elon-1024.avif": "80084c9d0c2a24213130e89c07f9f2d985ce3c24",
+"/img/famosos-elon-1024.webp": "4d04298f93a3e431e609b2fee73366b6c0b2b861",
+"/img/famosos-elon-480.avif": "91628cb9d203703359c62d4c2e85af4746b7c65d",
+"/img/famosos-elon-480.webp": "3dc413d2e039c26b9b1275e63f0fc927143932a6",
+"/img/famosos-elon-960.avif": "0421991266cd8c59de714aa17c41ebfea70c0e71",
+"/img/famosos-elon-960.webp": "1c786d60e4e04c13b94199e6e1f94aa255d04b3e",
+"/img/famosos-lula-1024.avif": "edbbccf39ed8c8238966a2e1d5cf5cd3fc0a18ff",
+"/img/famosos-lula-1024.webp": "426f63b57524c4b129e503f95c0810df9dc7406b",
+"/img/famosos-lula-480.avif": "03c00008390b66d6334d4d9600beb5d4882af6ca",
+"/img/famosos-lula-480.webp": "893ae395e0de34a90f6c4f101bc20f878799280c",
+"/img/famosos-lula-960.avif": "c1d612340e1cac03c43ff31392bbe48d22a7029e",
+"/img/famosos-lula-960.webp": "5e28f3e13da536d7dd1bee2536bbb3252f04aea5",
+"/img/famosos-markrober-1024.avif": "55ccb046a3b837f83001ca177f2c9a282596b062",
+"/img/famosos-markrober-1024.webp": "20fb6ef5738f0ab3b9e3400500cbb464f34725da",
+"/img/famosos-markrober-480.avif": "5ae609e9f5c46fd28a782eaf497c12b9565cb480",
+"/img/famosos-markrober-480.webp": "704e161c5d94ceb6d1f22a8498fe397707ffd7b7",
+"/img/famosos-markrober-960.avif": "4b9602e4c796a44f6cd170245d03232fd2219d7f",
+"/img/famosos-markrober-960.webp": "719dd25bf2f29403fa524621732c7d32c62e20d6",
+"/img/famosos-messi-1024.avif": "87183cff10a5707c02410497215df8d80ff456f9",
+"/img/famosos-messi-1024.webp": "b6d169bfd3c3cbdee44bb94cfca1e180a6e4c1c4",
+"/img/famosos-messi-480.avif": "bcb5abc25132b974565b790216335e31e7dbc06e",
+"/img/famosos-messi-480.webp": "a1d80b02df9138b9ba19ef0a6986b3a6f41c1f79",
+"/img/famosos-messi-960.avif": "bbc04f3967af8ba31644d4dd59f039579379fc03",
+"/img/famosos-messi-960.webp": "67acfabdb143e3db6eddc39bc4a5f48b1b3a5a28",
+"/img/famosos-mrbeast-1024.avif": "16af3e52f5fccbfb2d1952a9a085254360b8a2f1",
+"/img/famosos-mrbeast-1024.webp": "b8e47894ebbad8c6110fb9ddbc894c71d1d4f2f1",
+"/img/famosos-mrbeast-480.avif": "ab8d294945dc8a336581f11242b777b6ba4d7dd1",
+"/img/famosos-mrbeast-480.webp": "8a6523c3d8a32822750323805a3b63ee224f9029",
+"/img/famosos-mrbeast-960.avif": "be5fe8d050c1b0fab39ca9621e75119ae9d397e3",
+"/img/famosos-mrbeast-960.webp": "abb18c438d2a49e3f72277c7edef0c1510c5dd79",
+"/img/famosos-neymar-1024.avif": "63d491aa8d349f9d8634e55a4191298c553cb6d2",
+"/img/famosos-neymar-1024.webp": "dca8cd52c5618730cd371922a6bf4eac54dab184",
+"/img/famosos-neymar-480.avif": "918d179343b964d470e42e237c3879f3261ec3f9",
+"/img/famosos-neymar-480.webp": "b16bbcf9d5f9fa3df97126dfad260b94bf47377c",
+"/img/famosos-neymar-960.avif": "19cc3afa1f11086a4df20ec0394bbdfd84124a9a",
+"/img/famosos-neymar-960.webp": "1c9470d63d096f806bee1727f4a1a69d6dd16b5e",
+"/img/famosos-ronaldo-1024.avif": "a1adf5866dbf55338e7c2a39e3d77afb24a23ac8",
+"/img/famosos-ronaldo-1024.webp": "94157629b3e6c3975969e82d7ab450b8d6edcadc",
+"/img/famosos-ronaldo-480.avif": "6b1ba77e07749c8092a8908a0219bf7ff84b1409",
+"/img/famosos-ronaldo-480.webp": "03f0ab798240a88c55a51958452e2675eb10e707",
+"/img/famosos-ronaldo-960.avif": "d34064ee4e253f40f763b00e7b4815a03d833a72",
+"/img/famosos-ronaldo-960.webp": "64b6e501c938f336c3b925420eb31993a3b2c600",
+"/img/famosos-trump-1024.avif": "89cd695de9042d095eed967ba05e7ce547fa89f4",
+"/img/famosos-trump-1024.webp": "0946a4541ed9faee116783f13ca0cfbec611bea7",
+"/img/famosos-trump-480.avif": "fb8c04190bb7daebb80d2cf48a7fb7e873e16da9",
+"/img/famosos-trump-480.webp": "c398fe0c9e7345ed9826a964a3c6f4c145267b70",
+"/img/famosos-trump-960.avif": "13bbc7ec415aa947a9238e098396faaff5ebec1f",
+"/img/famosos-trump-960.webp": "af46129fda9b065169a4afb09a1d59d76b9bf48a",
+"/img/famosos-zuckerberg-1024.avif": "0ab96982aff0ecb4072b6f801fd721b5bafa3b88",
+"/img/famosos-zuckerberg-1024.webp": "7a3ce909ffbd6ee55a4f10fe5fddb04dd707536b",
+"/img/famosos-zuckerberg-480.avif": "cdf77a8c25b1406fe1e37dac1d18b5ea5b16ccbc",
+"/img/famosos-zuckerberg-480.webp": "e941a50a262b6d2b167f9876c639542efe58a7d4",
+"/img/famosos-zuckerberg-960.avif": "18e9cd2ca747f59755e8cf98097329ec47ee1f0f",
+"/img/famosos-zuckerberg-960.webp": "2941cb4d6c250e89bbbd3725ce3c0001ce1ad06b",
+"/img/feira-livre-1248.avif": "bbb46a09f0e37932c2f34548a2178635237b6100",
+"/img/feira-livre-1248.webp": "2151fdb582db75f0dd3e67772d225a086f9ff45e",
+"/img/feira-livre-480.avif": "87a9c7d61cd05a34524d81ffd2133d4235f82241",
+"/img/feira-livre-480.webp": "24d1d7e160e098bdc8d99434a8e0eaf0591d86cd",
+"/img/feira-livre-960.avif": "d4a13356c58285788d8475531e030f0527a19042",
+"/img/feira-livre-960.webp": "66d543b342a1467d198ffee2ac67990d8179fa72",
+"/img/feira-vassouras-1344.avif": "cfc0450ae2342e621a85b016619461303fbea656",
+"/img/feira-vassouras-1344.webp": "e3231acdf699983181c10afd3bb91c6f72707a0b",
+"/img/feira-vassouras-480.avif": "dbdb64961674e49256e0e3647c933118c1924fa0",
+"/img/feira-vassouras-480.webp": "b153fd1c614d6beb5d7c6d9fa8d182f253bd2148",
+"/img/feira-vassouras-960.avif": "fff09d32e10e5ff03957262a822f4b1c7307aa4f",
+"/img/feira-vassouras-960.webp": "c05d6dc775fbbca47c9654eb52d54f69333e6e2b",
+"/img/futuro-vassoura-1536.avif": "be929a4dbbcbda6dedd3c3a62876aa5f51688978",
+"/img/futuro-vassoura-1536.webp": "8a95efe837fc4895c9788b9e599f621ca5d7ad9a",
+"/img/futuro-vassoura-480.avif": "219dae1f541c9d8ff1b37067f5800a69bb5dab75",
+"/img/futuro-vassoura-480.webp": "ee76041bb9e2b91f6048fd706093398f83b0a6de",
+"/img/futuro-vassoura-960.avif": "bd5033a7799df7b4cce4c6d04cc1315586c99bc8",
+"/img/futuro-vassoura-960.webp": "078a1f2cca0c23ea7533611c2da660d5c3eeff79",
+"/img/gari-brasil-1248.avif": "718d1e5a664099ad44329841207f6e6e38838db0",
+"/img/gari-brasil-1248.webp": "46a38610459297bb6e047e542e2bba704757866f",
+"/img/gari-brasil-480.avif": "db78fcbb6fec6a14ebf02db2c6dbdd9a8eabeddd",
+"/img/gari-brasil-480.webp": "9423782ef4b56b3c6224de54e1a089567c5b8e6f",
+"/img/gari-brasil-960.avif": "12cea46844b05c104b9319d727b21ae3f8888406",
+"/img/gari-brasil-960.webp": "c2185a771afae86fc00cd7f6b34dd10f272c01b3",
+"/img/guardar-pendurada-480.avif": "c45279ad51e48246eef263d11adf6b24ed967b74",
+"/img/guardar-pendurada-480.webp": "07d6c2a78ea17e83e2764d9e89fa1476788937ce",
+"/img/guardar-pendurada-896.avif": "cfdb7890060a4c0942e5965432388061fd20bf35",
+"/img/guardar-pendurada-896.webp": "9dfa2d861b8307c3572ad8f0e8d5c6bb17affed7",
+"/img/hero-1600.avif": "46f5768a33032127305f45274df2a224ad34f422",
+"/img/hero-1600.webp": "e06b855d64583e536aa5d58458c1a02238004be9",
+"/img/hero-480.avif": "b3eaa1a6e0fe66069ec07ef7a432cb3db15dd1e2",
+"/img/hero-480.webp": "c520a9def29728c2e4357747aa14d6446ca12291",
+"/img/hero-960.avif": "d880fc4db8d5e1ffb83a467b9d5d39a0ef769589",
+"/img/hero-960.webp": "709ca476feccc5cf997ba78ce2bc672edd26a203",
+"/img/hero-cine-1280.avif": "ed7f9f19b854c836b87ea57cac1158a5c536ed2d",
+"/img/hero-cine-1280.webp": "24e8a6705e2217f9c41096ec4cf7e7bb4017ebe6",
+"/img/hero-cine-480.avif": "73ba4e7de44c2ad18579d151bc507bcad56309e9",
+"/img/hero-cine-480.webp": "f2894307c4627c98a2d693cfdb29b40af765eb08",
+"/img/hero-cine-960.avif": "7b54b28a0cae28ae376a93cace9025caee86ddb4",
+"/img/hero-cine-960.webp": "4fabefbef21b9a7881b42a602eabb2e9a65ce2c7",
+"/img/hero-cine-m-480.avif": "121037bdc84fddec342fba0e30d8dab6845101dc",
+"/img/hero-cine-m-480.webp": "59f48d36e9d820436fa353cfed86a89f357bdc4b",
+"/img/hero-cine-m-720.avif": "092c12f4129f1e1c7b2ef05840c7052003006e29",
+"/img/hero-cine-m-720.webp": "c12e5bfe2cbb00cfe6fcfab58158bef58b30f07c",
+"/img/hq-bruxa-1536.avif": "e3ce12417c1389bb33a262ddbe68461df2f5718b",
+"/img/hq-bruxa-1536.webp": "da190d9639870ffbdb442ca46d709491edcecfd1",
+"/img/hq-bruxa-480.avif": "5ca67729271583023457e96104c6c3b83aa33be8",
+"/img/hq-bruxa-480.webp": "ae528471eff2c9d4b88fefa1359fd58735a7ec04",
+"/img/hq-bruxa-960.avif": "92d35beecd47fbb48e3150804d52e19d6d607e00",
+"/img/hq-bruxa-960.webp": "e50d84d3e58ee1544ba89a0d9008e29c0cba71ff",
+"/img/in-jhaadu-1536.avif": "311002c4576fbdc9f1140815173f2e95e9434947",
+"/img/in-jhaadu-1536.webp": "49f76ec1ee1dd4ed0831c26f0c7c13200e496181",
+"/img/in-jhaadu-480.avif": "3f84b2b8014b6a7cce01ec287c0c96aa4ed9e85b",
+"/img/in-jhaadu-480.webp": "1ab6113937327663e12cf917619d69b7c4e2d4b6",
+"/img/in-jhaadu-960.avif": "8e073481631b5561e465e0dd4651d2ac5d3dd77b",
+"/img/in-jhaadu-960.webp": "d9214ae7539f9213abff50e42db29823300a5138",
+"/img/india-jhaadu-1248.avif": "4b58a44a495b5e90bb4e8ec24eac1365cd5e40d3",
+"/img/india-jhaadu-1248.webp": "d98a379e2ccda0595aa60de8fc93ab162c4ec8b3",
+"/img/india-jhaadu-480.avif": "f0825d2ad9edbbe0ac77f1946b2a197a918034b3",
+"/img/india-jhaadu-480.webp": "61ad60c3dbec5c10fa6ee3491afdcd5965eccd2a",
+"/img/india-jhaadu-960.avif": "f7a61376c333ea855001de92a30b3f3a6700e4ff",
+"/img/india-jhaadu-960.webp": "028cafd9cf663e9d05136df50e5159c4e3afcab3",
+"/img/it-saggina-1264.avif": "674861b0e03206b3d59f6b5645450094e10aa7e9",
+"/img/it-saggina-1264.webp": "ccd2596037fec6bb99f44d11547d66ff691ad20d",
+"/img/it-saggina-480.avif": "cb3a017c969c1eca46a636fe6b9fb87698c9ec40",
+"/img/it-saggina-480.webp": "ba584476322794a8ed5d788d16e4e4fed863b003",
+"/img/it-saggina-960.avif": "345157fb71d996f58b247bc1380d6e86e6e8720b",
+"/img/it-saggina-960.webp": "9c63a1b969fee8ddab9d63c13516d3fe644087f9",
+"/img/j5-besom-1024.avif": "535e4dd9f1a3f661724d0a51a7eee3a37fe70263",
+"/img/j5-besom-1024.webp": "2882238f5004dfe5de854c174483f8b1ce40046e",
+"/img/j5-besom-480.avif": "043afc3b2c209cc82d0067d2d7fd2e4f68d5d889",
+"/img/j5-besom-480.webp": "a3608533566ba3824b295c90c8adb6ee5bb15704",
+"/img/j5-besom-960.avif": "04accd479e9e5dc02018f6015dd96f95a0b15f5b",
+"/img/j5-besom-960.webp": "a5b9cc89f6457a81381ef52d12c72f3bdb8fdf92",
+"/img/j5-edo-hoki-1024.avif": "25d547ec9111ae900b9458c74cf031ee0398afb1",
+"/img/j5-edo-hoki-1024.webp": "1198b6e752ef9ebed6faf5d06dbf6883fd5cbcb0",
+"/img/j5-edo-hoki-480.avif": "4fa87e997b653d6da981dd680385ffeab2308e3b",
+"/img/j5-edo-hoki-480.webp": "8620eb1800a46a0d89d233f26ed714ba4791a765",
+"/img/j5-edo-hoki-960.avif": "9d41f9fa5a04940753550515cd27f6d3c1ff070b",
+"/img/j5-edo-hoki-960.webp": "049d3249571af17b4e5b71a17b0df9b0077e246e",
+"/img/j5-igbale-1024.avif": "32a9f8acc238785a977a2baeacd928f602cdb08b",
+"/img/j5-igbale-1024.webp": "c95032724898766c400ebb3430a97ac1fca1f70b",
+"/img/j5-igbale-480.avif": "900bae1ceaa037c3b0925dd943bdd74f0c4d716e",
+"/img/j5-igbale-480.webp": "4355cc881973a9596e2c7eb1403b5b9666ee9c28",
+"/img/j5-igbale-960.avif": "0aefb57c1862f20b25157680305dd176c61f2e42",
+"/img/j5-igbale-960.webp": "8ef9db8cc116702527a70ed6f404aff943dead4e",
+"/img/j5-palha-1024.avif": "c93b6994abab39f43d0df99c47755447b8341fb2",
+"/img/j5-palha-1024.webp": "10072ab8b5c6117792116ef881af9b21b4df8be7",
+"/img/j5-palha-480.avif": "26844294591021f381951ae4465305af821b6022",
+"/img/j5-palha-480.webp": "ff1af875230354a61226a6587c064dfa977e4dd2",
+"/img/j5-palha-960.avif": "9a009c871e53c3b222549e7ee70112a23171c9c2",
+"/img/j5-palha-960.webp": "d225f1d1679effb6a001da92f85ad2f9af7b6354",
+"/img/j5-phool-jhaadu-1024.avif": "917d99c8334756fc1cbf9b05bd5c437b9ce5a726",
+"/img/j5-phool-jhaadu-1024.webp": "e0a87c2d46a3b97820cadb340638a197d5db0bc1",
+"/img/j5-phool-jhaadu-480.avif": "2310a9f4b2dcd700dde6fb3a9b3fdcb7d06bfcd7",
+"/img/j5-phool-jhaadu-480.webp": "45449d0df0b7119185d5f97944fc68e0531d8768",
+"/img/j5-phool-jhaadu-960.avif": "cfc3725df13912d281695023bbf4c9f635302e42",
+"/img/j5-phool-jhaadu-960.webp": "06f8b5302680ec07839889c9b4d5e567b801afd0",
+"/img/j5-piacava-1024.avif": "f083e1f7bcc5871d8798127b1509a08f9deb4b62",
+"/img/j5-piacava-1024.webp": "50556dc18e7f10b23b7e209f9d9623e7feb8f20d",
+"/img/j5-piacava-480.avif": "fffb49f587d5d37175ce6e2a6f5a99607bf1a3a4",
+"/img/j5-piacava-480.webp": "2629c0501528e36a532cfe06b9cdf05f81d9fd99",
+"/img/j5-piacava-960.avif": "73d3477af418591d23cd8ff347412187d2d6fcdf",
+"/img/j5-piacava-960.webp": "013ebd5f1ba2a5593ae032b4dc43fcb984d5830b",
+"/img/j5-take-boki-1024.avif": "dc055482e6b96db5e4aa9ec1f8b85dd1218335f9",
+"/img/j5-take-boki-1024.webp": "2f0f04c13f01ff811d645c0edfff86c17e85c40a",
+"/img/j5-take-boki-480.avif": "cfe8f6748a95a279e4873cb58318c2a1bb40cf6e",
+"/img/j5-take-boki-480.webp": "b7d343ec330d07ed67a31aef5f6877369dc7e523",
+"/img/j5-take-boki-960.avif": "654aca5e27ee9f90ea1b3b6256211769974808c9",
+"/img/j5-take-boki-960.webp": "c08c492bd64c47aa6a3cdb7a192050015264b0f3",
+"/img/j5-walis-tingting-1024.avif": "50b7007b51e2260dab2328cac7c1760162b38a5c",
+"/img/j5-walis-tingting-1024.webp": "2240fe4fdf6d53512fd7d50a07119d0a7732f65b",
+"/img/j5-walis-tingting-480.avif": "296fdeaa29efad6cf297727c3918084b5853d205",
+"/img/j5-walis-tingting-480.webp": "132a3630b800044b7915735cbae20a3dc84f1d9f",
+"/img/j5-walis-tingting-960.avif": "e12bfbec116afa3ba87951394ba0d5466a4cbbc7",
+"/img/j5-walis-tingting-960.webp": "89eea95636f34e9f95a084244fdc364ac3c72e97",
+"/img/kit-vassoura-pa-rodo-1168.avif": "d4e0a25825472a7aad1ab612acfa220d4d2313b3",
+"/img/kit-vassoura-pa-rodo-1168.webp": "b4dfc828008890a77332b8576d961ebfa2fa4b8a",
+"/img/kit-vassoura-pa-rodo-480.avif": "9aa849949a649e8f5465dce3a34d0bb620417710",
+"/img/kit-vassoura-pa-rodo-480.webp": "cf2481e52591a1a3e70366dc95b5b3dba324cef5",
+"/img/kit-vassoura-pa-rodo-960.avif": "c2a95c106dca532cec1253c91cded7344c5fd0a2",
+"/img/kit-vassoura-pa-rodo-960.webp": "60375b2b2d14c2b31674964c32e097b6edd78a43",
+"/img/lab-amostras-1248.avif": "b96c18f608a16bcec8f08d68834e150eb89cdecf",
+"/img/lab-amostras-1248.webp": "473e18bea25c7fac769f21009ccbfd7242759601",
+"/img/lab-amostras-480.avif": "09c320ad316f7a1c6221495da06ee31b70c2cc69",
+"/img/lab-amostras-480.webp": "0a0e0325d78dccd0723caf68e4985e88c7800c7a",
+"/img/lab-amostras-960.avif": "15ff00ab3ab69862bfa013bc10e70d8f5ea03133",
+"/img/lab-amostras-960.webp": "ab62cf388fe2d26ef7a5c0a3c17c9d636a22190e",
+"/img/lab-balanca-1248.avif": "33985f457c3bdc40702198f7fe1a9a5b89dd328f",
+"/img/lab-balanca-1248.webp": "a1db1ba1d6afbf9a18ea9c58550a25b305dc3eb0",
+"/img/lab-balanca-480.avif": "f40fb362b2b44b3f70fad937724be5a77463fa74",
+"/img/lab-balanca-480.webp": "7fee9c2b5278396d4babb10a527a6dd497890a6e",
+"/img/lab-balanca-960.avif": "c89a6588010f7a176217a1751d656ede532f7cda",
+"/img/lab-balanca-960.webp": "481ca71a12c4a01a47d44616dcd46956c1f51c7e",
+"/img/lab-corte-base-1248.avif": "3fb4e443b86a19a5e6c0a0ac701316df1de0f165",
+"/img/lab-corte-base-1248.webp": "c2e9008e1c9d569dcd6f572bfff9479d081c8824",
+"/img/lab-corte-base-480.avif": "5550c3bcd9dc9e4b8ed78ca0d07b91ca0af9a3e5",
+"/img/lab-corte-base-480.webp": "83f8d820596e468e76e20c3a99a7442266b9f6dc",
+"/img/lab-corte-base-960.avif": "66d3eb20afd050d473ee7ef2d54a810fe7833689",
+"/img/lab-corte-base-960.webp": "7e3c2de62915629d1f4d8417f4b62042e3a8641f",
+"/img/lab-flexao-1248.avif": "f28057f2e31f4bf4ced4d82dddeb839f48635e6a",
+"/img/lab-flexao-1248.webp": "2075f5515f5c8248520828ca624a565649db943b",
+"/img/lab-flexao-480.avif": "4c204a32c1a91f15a7ae11db0a1123c5522bae1c",
+"/img/lab-flexao-480.webp": "0497c5d786b2391ac74180e30a81376bcb449cdf",
+"/img/lab-flexao-960.avif": "7ea6927a0b9ed65ceb21b25ec0dee660ed077083",
+"/img/lab-flexao-960.webp": "fc02327890f033b2694383b3e5d9d99625eca77d",
+"/img/lab-luz-poeira-1248.avif": "3c7205df801805619df395ad85eb235a7e661a56",
+"/img/lab-luz-poeira-1248.webp": "5c27ef19ce2dd2380c4f5f6e8d1d060214c4e120",
+"/img/lab-luz-poeira-480.avif": "ece0dc8091c5039a2e3c5072f57a19d26b1bacf7",
+"/img/lab-luz-poeira-480.webp": "769f52b6c174d9d76d471511679c4cc9ad197b10",
+"/img/lab-luz-poeira-960.avif": "5e461725a0f9e6aa0e74f3fcaf8eccd46786a575",
+"/img/lab-luz-poeira-960.webp": "aea78af2db4934df266aeb1473c14bdae03bbb87",
+"/img/lab-microscopio-1248.avif": "fb22c725d76bc069d52e134060a63cf6ca6d2753",
+"/img/lab-microscopio-1248.webp": "4acabaa4b0ab9c3c6fb29b822a0f30cf032c465d",
+"/img/lab-microscopio-480.avif": "15f7878d5a614f74f4679e8f5d09c7cf61c3ab79",
+"/img/lab-microscopio-480.webp": "c8963d53647d6c7a37ed63355d3b364838dfa681",
+"/img/lab-microscopio-960.avif": "2cae8ab0fff41df6c0e169790d3b0cf48c632d0a",
+"/img/lab-microscopio-960.webp": "730f28d73ee75d8f2f723cef2b9f82a51382a912",
+"/img/lab-poeira-1248.avif": "bd06ac77730ce588ee4d6ed42545c39aed5e18fd",
+"/img/lab-poeira-1248.webp": "95d716096c3eb212795655a7e08170a5ec9d10cd",
+"/img/lab-poeira-480.avif": "22db4719cb6a3c00b7431c29ebe3426440947355",
+"/img/lab-poeira-480.webp": "27881b10e918623b4296b18ca62904c67cbff268",
+"/img/lab-poeira-960.avif": "eae8533ad9e0b15b52ad65a05ef005bb1694721f",
+"/img/lab-poeira-960.webp": "4505fe49aedb4c77d64a09149095aef2282d1f63",
+"/img/lavar-vassoura-1168.avif": "2d24279d4636a4344ee1ee14ddf5aa3a23ede894",
+"/img/lavar-vassoura-1168.webp": "2277299d8f80ba5278bfe37cd4d4354af29373f2",
+"/img/lavar-vassoura-480.avif": "3acc50fc27c121b096d1fdd4f9557a5f8d8fa2cd",
+"/img/lavar-vassoura-480.webp": "9c2eb233a28aa8ec5cfbc321b62c1eb7182647ae",
+"/img/lavar-vassoura-960.avif": "33e82345cae435f24eacfd5a4b61887aad6fa1b3",
+"/img/lavar-vassoura-960.webp": "083726322038ca45f5ebaaebd1b1063c2fa51b68",
+"/img/lineup-1600.avif": "17d4dd53026c3857015c8cda2c1383a2e368d099",
+"/img/lineup-1600.webp": "a35c9238c3970c64e978ea235653639ae69b8331",
+"/img/lineup-480.avif": "8f1eb010e311fa4982e6bc506f75a71025adc4c9",
+"/img/lineup-480.webp": "3a977c326b9135955d232e6d9ee62eb76f95d066",
+"/img/lineup-960.avif": "67c646c35f86923fca112c2a34ce366a7a82e046",
+"/img/lineup-960.webp": "408d4749cbb2a5fd15c7e82d65d4fa042278f9a5",
+"/img/liv-estante-1264.avif": "c462ba86562b6ef1fdd719332bdb63736a9c8c78",
+"/img/liv-estante-1264.webp": "5de7de6b373fcfc0cb1a93253955dd3f8c6f02d1",
+"/img/liv-estante-480.avif": "74acddd3cc35a0309ed3f626c65e340c4a8f2092",
+"/img/liv-estante-480.webp": "1120ccc23b16b141c0d5b10e7d287df2bac2258b",
+"/img/liv-estante-960.avif": "ff5f0b9bc1aa5c4bdf1462c58cab337504b7de54",
+"/img/liv-estante-960.webp": "c27605738c0b07eee57fb67253a958d2e1cb1847",
+"/img/loja/cabos.webp": "399f3ac926cce73e3253f92de328df12806b07a9",
+"/img/loja/espanador-extensivel.webp": "cc6156a267596c4b252ba69fe8525255d59089c7",
+"/img/loja/espanador-penas.webp": "597274d703f973f941609887d192eb878da6141c",
+"/img/loja/kit.webp": "261b90d4c9d2c90eb8d48d5b9a9f25190f246fe7",
+"/img/loja/mop-esponja.webp": "8158227aef2337a314dc324b1206a1495cf6bb73",
+"/img/loja/mop-giratorio.webp": "4e9801d9d547a4cfa2a08740be261811d692435a",
+"/img/loja/mop-spray.webp": "a1f5df16a0c43a1c9b86c30bb27bb661da2bacda",
+"/img/loja/pa-cabo.webp": "5bbc84414cb2dfadb38766c80d3b84bc8a0ebf87",
+"/img/loja/pa-escova.webp": "c664420e688a6b3ff0a5f9e8a590c188ccd93e82",
+"/img/loja/refil-microfibra.webp": "a9c3a1b72ee4b730e84910b9a65b0c047201830c",
+"/img/loja/refil-mop.webp": "c466c800df6e788ef57a1c80989baf00aedcf390",
+"/img/loja/rodo-pia.webp": "dff14d85b78d2984edcae069855f648deae3f226",
+"/img/loja/rodo.webp": "132ac974dcc0f101fc69511129a2c667f7a9e44b",
+"/img/loja/suporte.webp": "e950ddc32679e0381e6fd22e89b85654c9068502",
+"/img/loja/varredora.webp": "eb1b8edf8441156d0c652b875f42c63ab3ace08e",
+"/img/loja/vassoura-borracha.webp": "63a89ee8156b94418af5d5400b205acead85c178",
+"/img/loja/vassoura-cantoneira.webp": "7307ff8c41f536dec40e66cd49bc6f4fe4d9d64b",
+"/img/loja/vassoura-gari.webp": "6c02e648a4764f3f2e04ba4a0e40c7d311dc1629",
+"/img/loja/vassoura-nylon.webp": "e83527a9f11c0b6cba6d199b150b5a201ccc3ac9",
+"/img/loja/vassoura-pelo.webp": "57320dc601df4242f7a67eb630c05d44361b79dd",
+"/img/loja/vassoura-piacava.webp": "984d01c9a932836c4fb30a45a212e96ea27edc0d",
+"/img/loja/vassoura-sem-cabo.webp": "8889f5de08a66801587c65b5c4302fa45249f20b",
+"/img/ma-doum-1600.avif": "076c292bf6ddf6615213af9dbee76942b6e7f085",
+"/img/ma-doum-1600.webp": "7c661de3e6b5759507e37e9d7d2075d0d64dfdef",
+"/img/ma-doum-480.avif": "57a29fd8573586212a9cc4c295fbc42c316b1ba2",
+"/img/ma-doum-480.webp": "0654769464c4a8afc7ce621696142439a4f6e60d",
+"/img/ma-doum-960.avif": "a8e2072c1cd69ecf23d6efe345b3e913f1cabb77",
+"/img/ma-doum-960.webp": "056feee9f74236d14b38881e4770e1244ccc147e",
+"/img/macro-borracha-1248.avif": "5824b6d6a1ed1ee6e137edbef4a6f1008cfe4888",
+"/img/macro-borracha-1248.webp": "4e9cd20d288a11dcac5e09abd936719692e91cf7",
+"/img/macro-borracha-480.avif": "d54cb11802e30cac5c5735ef48311ac08d3551a0",
+"/img/macro-borracha-480.webp": "55e7f779cd097e130fddd22fbf7b0517a1befb95",
+"/img/macro-borracha-960.avif": "2df1bcf9bb6d999d54c6338686feee57344c0a08",
+"/img/macro-borracha-960.webp": "400fe3e158e66c15cec30b77f57e7267db89c91f",
+"/img/macro-coco-1248.avif": "db5a4ff310a379cc2452e197b4c2c3ad73d3be12",
+"/img/macro-coco-1248.webp": "61967d29cad62e3005c57163a890c99f08bbae9f",
+"/img/macro-coco-480.avif": "db2bce01bf918830d8370abef049e1f74a0c1c06",
+"/img/macro-coco-480.webp": "5c0758775fd1d7c8d785e95f004d37db8a014751",
+"/img/macro-coco-960.avif": "2709c77c817566b11e1e70b966107e738235779b",
+"/img/macro-coco-960.webp": "a358725fbb7ac88331b39c56fac3d6735209468a",
+"/img/macro-madeira-cabo-1248.avif": "a6b83318a2d69ce563413b8450dac29474b7611e",
+"/img/macro-madeira-cabo-1248.webp": "58cc2924d90565bf5fed8e019a6f0db7c4e5f311",
+"/img/macro-madeira-cabo-480.avif": "ac2ec2c250f1ad58364413ba064fad9a582cdc7e",
+"/img/macro-madeira-cabo-480.webp": "4fe8036a4d6a797b900518706f84a8e237f5f78b",
+"/img/macro-madeira-cabo-960.avif": "b344110b92b4c9b56944acb8ab72fbe63b2f2bdc",
+"/img/macro-madeira-cabo-960.webp": "63ebcdd5d2c75d268c552662c24f5506eca8bb20",
+"/img/macro-nylon-flag-1248.avif": "c05bc702a7c68a48319505f0e9de3c7982262ef3",
+"/img/macro-nylon-flag-1248.webp": "ce6e3ea9b5ad3f1ef6f64f6311dcfaf54be2a928",
+"/img/macro-nylon-flag-480.avif": "b35804bf96815ffa06978758447d4043f6e038ab",
+"/img/macro-nylon-flag-480.webp": "27923c123d4875e4c6f92b19237bb5ca7e559374",
+"/img/macro-nylon-flag-960.avif": "9041c67164dd8f660926ad36e03cf06a48b09330",
+"/img/macro-nylon-flag-960.webp": "50db60652d75ed34608255d0ef921007fb16b820",
+"/img/macro-nylon-pontas-1248.avif": "f321103b3635003fc306c9eefea72a7167819b86",
+"/img/macro-nylon-pontas-1248.webp": "96fe24ce2cd225cc6fbcce68c3c689c799d10756",
+"/img/macro-nylon-pontas-480.avif": "5ce31138b042800a666b3cc0a025919db230a400",
+"/img/macro-nylon-pontas-480.webp": "1f2b52850da89f4bcd461a5509c6751f9bdf37c3",
+"/img/macro-nylon-pontas-960.avif": "d08e451acd5821089f8c5082445d5aa8ea1384d1",
+"/img/macro-nylon-pontas-960.webp": "ee976e845cf7794873250f58ac901652fc6869cb",
+"/img/macro-pelo-1248.avif": "d292f7a2a548ae3166a02236a2b2e6ac171bba29",
+"/img/macro-pelo-1248.webp": "9b3a2a455ab13f9b625c0826f45b57027bcd7ac7",
+"/img/macro-pelo-480.avif": "7512040cea8acb53f844cea6908d2385c71e7ce8",
+"/img/macro-pelo-480.webp": "2a8469b88488de4a4a579311e30ea9371a2723ac",
+"/img/macro-pelo-960.avif": "1e8acc6230238bb4e777ba8440fab01985f35a0f",
+"/img/macro-pelo-960.webp": "e51277c78540fc416b5621218ac6309807afba84",
+"/img/macro-rosca-1248.avif": "6ea6f863e150c52dc43dbb9690414eecb905c22a",
+"/img/macro-rosca-1248.webp": "06a9e1cb3e46f51d1df119938aaca954b2c545d7",
+"/img/macro-rosca-480.avif": "2ac111e040e1470c5296140cab0e2d90205a84ae",
+"/img/macro-rosca-480.webp": "eb869441c4a54be8084b08851a7a8c5d74bbc14d",
+"/img/macro-rosca-960.avif": "ca6e520f29c2a9daea4d80dc6ff7f849145b17c7",
+"/img/macro-rosca-960.webp": "978cde8d6cde0ba2f76adf2ac459206258bbd666",
+"/img/macro-sorgo-1248.avif": "18f5da7682319af61b8e248b315a2ee131fa1a7d",
+"/img/macro-sorgo-1248.webp": "e26f719426fa8814721fc637ca41a85b96038e48",
+"/img/macro-sorgo-480.avif": "05a6edbf4141bbde871f164eaf3266c8a2bf0322",
+"/img/macro-sorgo-480.webp": "18f220eb455b622e1cba3ded41d96b015af41834",
+"/img/macro-sorgo-960.avif": "b381b9c6e785d9a5020ee7ab4e4c963f9fccd789",
+"/img/macro-sorgo-960.webp": "7fdb7d4516e50b369ba9a8730abc9ca6067a2399",
+"/img/mapa-globo-1600.avif": "2c8cc50f1ff567d2d35d2ac7f26ca682506993bf",
+"/img/mapa-globo-1600.webp": "ba18b27b931247815ed1fb0aa69656c6aab6da8c",
+"/img/mapa-globo-480.avif": "96cac22f8a1de8182aca14a5711c2dc4ac0d22b0",
+"/img/mapa-globo-480.webp": "d66e19dff9e00cc7b43941ea880fbb9fafbb04d8",
+"/img/mapa-globo-960.avif": "5c1cdb40654b43efa75156f3c82f5429368cd1b7",
+"/img/mapa-globo-960.webp": "455ab75966b02f523ae36a2190a0cc4c3b1086c8",
+"/img/marrocos-palma-1248.avif": "de49e6fccb3357cf8049031e2523899eca80eeea",
+"/img/marrocos-palma-1248.webp": "d8035df1ff6b7ea48e8d0a30287c8f7a825125a0",
+"/img/marrocos-palma-480.avif": "afee4ea820f06c8b2b841d086208e60d7a2f077a",
+"/img/marrocos-palma-480.webp": "42781da1a635a125cd8b7da9052000bd417ef1fc",
+"/img/marrocos-palma-960.avif": "7abe581d86e01883fa084872a279c1028a063811",
+"/img/marrocos-palma-960.webp": "1853c2248b64666136b6b5564de273d541f8c36b",
+"/img/mexico-escoba-1248.avif": "a36e3131f36804705f634ce27a5421a53a41a9d8",
+"/img/mexico-escoba-1248.webp": "3787a6be2a03a200740a3e0f9027a3ac7a4a91bc",
+"/img/mexico-escoba-480.avif": "f9b1c69b84b8257e0e45e81e7cb59e995ef718cc",
+"/img/mexico-escoba-480.webp": "21cccf302951382cd00057707ce493e2573a09fd",
+"/img/mexico-escoba-960.avif": "87d5b70ae941c90272c41a78214c170f94609b05",
+"/img/mexico-escoba-960.webp": "6c1bf2663a0d42ecac667654ad4596f18e69b2a5",
+"/img/micro-nylon-1248.avif": "025f6bd5fb9e49d8658e884353f08f1377519243",
+"/img/micro-nylon-1248.webp": "7b4f93da9ad593c67f12b6a413eb71b58056a247",
+"/img/micro-nylon-480.avif": "56cb24d0b28d62bfa7a7c44fc2ae0244342f4bae",
+"/img/micro-nylon-480.webp": "9d38d0969750ac47f83609a60b9c7d9483834753",
+"/img/micro-nylon-960.avif": "46a1936d81effd06030a31568c6410ad86b29708",
+"/img/micro-nylon-960.webp": "2451519ae854d7739b39d5d54cf0293027e6a76a",
+"/img/micro-piacava-1248.avif": "64be06847d1a0a90fe1f0f1d251ee7ab06f46711",
+"/img/micro-piacava-1248.webp": "9fcbdab80ea75619b7c7eeda2786f6f36ce54cc7",
+"/img/micro-piacava-480.avif": "abc9d8b0032f884f9e6293acbf4beb9b2e67fc7d",
+"/img/micro-piacava-480.webp": "421a465c0bfd4ce24ddb8c3c86822e2907e8a365",
+"/img/micro-piacava-960.avif": "ff0ab34b514466c10d31f7b4513a6de390af9930",
+"/img/micro-piacava-960.webp": "71cfe3ca82517ce6c1c767c3229c4b6aa1c9855f",
+"/img/micro-poeira-1248.avif": "c048d9e1efb59a98f91c2533820235ae173bf03b",
+"/img/micro-poeira-1248.webp": "4de6aeff1f8153a51bf2a9767745dd6c073b09f5",
+"/img/micro-poeira-480.avif": "b771df43e338eab4eb14e251bb33fb514de3d35c",
+"/img/micro-poeira-480.webp": "66f89e5f49f4665c0db504c7b0a350df3f9a8aec",
+"/img/micro-poeira-960.avif": "0bd20e533c9f79210b97c10f141dd7be6ebf3719",
+"/img/micro-poeira-960.webp": "049187c28e9781d98c7d2795de4a113aba35dc0a",
+"/img/micro-sorgo-1248.avif": "05c13dbf8109a74a9fc0777ce1d99d8dd381c5b7",
+"/img/micro-sorgo-1248.webp": "07dce80a68d4b92afdb7295a72cc5d3e5c7b215a",
+"/img/micro-sorgo-480.avif": "a8e15253ba1b1fe9fe913688587b74f87a4acd0f",
+"/img/micro-sorgo-480.webp": "6b7f9f015d50113e30ad1ad0957dfb7a41700e5c",
+"/img/micro-sorgo-960.avif": "eec419b4d74b38cfe4c9ca09e0d693dd1e196f6d",
+"/img/micro-sorgo-960.webp": "d3517c95a819a20ab68fde63d38b92f57f220f9b",
+"/img/muralha-varrendo-1280.avif": "7723546680fbe295c737b1d62df91b6ff9f613d6",
+"/img/muralha-varrendo-1280.webp": "3c4b4dd09c30c2023a0021e391e947ae860160f9",
+"/img/muralha-varrendo-480.avif": "c334a6dd9601a5ab5a2034e3b56befbf766b65c7",
+"/img/muralha-varrendo-480.webp": "bbfdd580283478a3596475f5c9c7de184811e084",
+"/img/muralha-varrendo-960.avif": "f290b61fe92a4ecd50dfdc9d59cad41a13253dd0",
+"/img/muralha-varrendo-960.webp": "01ce9bec0b6885cf85bf55f6294e254b22d10feb",
+"/img/muralha-vassoura-1248.avif": "dbc4829c10cd281f76fe414095ca0e0656454d7a",
+"/img/muralha-vassoura-1248.webp": "6be38d53823f2f63a96f022eb05f6a94305f1b1c",
+"/img/muralha-vassoura-480.avif": "f06f24e0d3f0d085fcb8696e83d045070898e44b",
+"/img/muralha-vassoura-480.webp": "b5dc234357ea1343a5549f1019fd56ce34b0d2ce",
+"/img/muralha-vassoura-960.avif": "c39be6f0b5fe41b3a214e8c18e3755d1e8759821",
+"/img/muralha-vassoura-960.webp": "b45d8e175080f6751c4a3ee3bb28ff70dad7282f",
+"/img/museu-vassoura-antiga-1248.avif": "1cdbd57fd514d7c14dc05714e300f961ee3e7859",
+"/img/museu-vassoura-antiga-1248.webp": "6b3d384a721b408d54da95613c93d024f4793473",
+"/img/museu-vassoura-antiga-480.avif": "adfa02bf8b1d737795d5933c423d393550d58506",
+"/img/museu-vassoura-antiga-480.webp": "39c603306fddee11b723e4ef71cc2080bf23856d",
+"/img/museu-vassoura-antiga-960.avif": "f76df3acfd32539d0d9b1ce117e0d22f823c4ed4",
+"/img/museu-vassoura-antiga-960.webp": "565e42e3ce0ad14fb301945f1e4bec81e8d483cb",
+"/img/oficina-sec19-1248.avif": "7ca2adc3e4f51721e7d5b4edc179c3522301ae6f",
+"/img/oficina-sec19-1248.webp": "f9cff0e4fe5b6900e6b653f1ab758855f540e889",
+"/img/oficina-sec19-480.avif": "91ea5801b3d7a0967ac1a24e76c3bb5dcdc733da",
+"/img/oficina-sec19-480.webp": "85bf0cf72d908853f73ec48e8d135d8d801649a4",
+"/img/oficina-sec19-960.avif": "faf51781491bf7281c69e5f306c4db4766a8583c",
+"/img/oficina-sec19-960.webp": "6eb73d361f991e0d3f87769478c3466e245864bf",
+"/img/pa-e-vassoura-poeira-1344.avif": "388077fc4cf106a7d50addc8c3d2e25cb4384406",
+"/img/pa-e-vassoura-poeira-1344.webp": "96c4f4d947692647a40b16ca5df18058fe72ed97",
+"/img/pa-e-vassoura-poeira-480.avif": "54a5687d05ca920eded20be9b1be8e5bc1869d4f",
+"/img/pa-e-vassoura-poeira-480.webp": "a9deaa7b1398231054fa542ba8a682734525df82",
+"/img/pa-e-vassoura-poeira-960.avif": "f288072bf72a0463d157afc2dbff53ef44cfe6b0",
+"/img/pa-e-vassoura-poeira-960.webp": "1bea1340648c3458571264790ab51a9cc8359128",
+"/img/patente-desenho-1600.avif": "f62c53845983fdc5ccfc53811d9984b965e0ebd5",
+"/img/patente-desenho-1600.webp": "50db5e3c074c7e4450b164a85d4d3dddac9c5a32",
+"/img/patente-desenho-480.avif": "a8dd4ea90e77550ba5427819402464e3dd73179f",
+"/img/patente-desenho-480.webp": "89e03527852cf82226feee7e31f5a995fe1a27e2",
+"/img/patente-desenho-960.avif": "273ccdae05dd63b2bb7c239f73fc29a7441377f2",
+"/img/patente-desenho-960.webp": "61d0910ec86ecbf5bb011f29e03b631c0dafe0fe",
+"/img/patio-chines-1248.avif": "7b51a2ac0f36a32a2427ba053d7a461778256044",
+"/img/patio-chines-1248.webp": "aca3578258777b9428761665202b7a6813c0f1b3",
+"/img/patio-chines-480.avif": "1dc0c7bd0e663576003e97e4b245a0e17d3cc26a",
+"/img/patio-chines-480.webp": "d50381250da886de888a11d09e922ff806a5872c",
+"/img/patio-chines-960.avif": "928afa73832bfafd353f4364862e9dc7f9fd7280",
+"/img/patio-chines-960.webp": "f1d8ca55d018ee93803bf856346a07a8975b67ca",
+"/img/pc-cerdas-gastas-1536.avif": "6c6db7de7563d686a93f1ad1f2c289e26b9e878c",
+"/img/pc-cerdas-gastas-1536.webp": "558494b7a5bd68c7478ca0fba528fb16e14d65d3",
+"/img/pc-cerdas-gastas-480.avif": "b6c260ab397b23ece05d5bc853122c64a5598857",
+"/img/pc-cerdas-gastas-480.webp": "386281cd6da83985e9fcacefd23358b5fc18d1f7",
+"/img/pc-cerdas-gastas-960.avif": "38efb39921fb3000fd453e30a222ff69c8313b3e",
+"/img/pc-cerdas-gastas-960.webp": "851fd969414a11c429f7b811d73bd36c4c2e588a",
+"/img/pc-silencio-1248.avif": "740025169e11ef5bdab1c21dd73f52f3edf878ec",
+"/img/pc-silencio-1248.webp": "c70943049d80fdb1af0745a6db67f62d9b0dffa3",
+"/img/pc-silencio-480.avif": "f0c9f667dca4a56372d5df335e6e4efb1e794808",
+"/img/pc-silencio-480.webp": "92d770091bdee9c8871243b8ad6d3638fcf0d19b",
+"/img/pc-silencio-960.avif": "159e72ed6adeb653e4aa5a5b97ddeac1d5ddeac6",
+"/img/pc-silencio-960.webp": "97595561052fd10de8ea304f14cca505991444a2",
+"/img/pente-cerdas-1168.avif": "223eacd8bd40654c078e40001bbb52c9853f61a2",
+"/img/pente-cerdas-1168.webp": "5670229467f8d7f95776e2a427d3b95e4dc3dcc7",
+"/img/pente-cerdas-480.avif": "ae71dc68ed5bc668fe7f12c05246f06b07fd219b",
+"/img/pente-cerdas-480.webp": "41d4d507491ceceb6bec2cac910704c793443f0a",
+"/img/pente-cerdas-960.avif": "9756a8fc9081aed6992c421d74fc0f1d696136ae",
+"/img/pente-cerdas-960.webp": "adb12ec0fb70204c6307e82d04bb956bba019c2c",
+"/img/ph-tingting-1248.avif": "a07cb3b1dacb1ca270a65fd884999915187c2346",
+"/img/ph-tingting-1248.webp": "c41f26c6b2c1b1934379d2b7b12babde04f96b17",
+"/img/ph-tingting-480.avif": "7474074444e11a997e796e2615a3ded2d34c9740",
+"/img/ph-tingting-480.webp": "8766da3c306344125efa39e2898a8e8cb098b3a1",
+"/img/ph-tingting-960.avif": "0352cec5ae95ffb68be895535a77d85920f744a2",
+"/img/ph-tingting-960.webp": "d9257989bb58cfe49e2c4317cdd4efa58745e440",
+"/img/piacava-colheita-1248.avif": "7595d6d3ee5e51cd7963eea90be3b8b997606ee9",
+"/img/piacava-colheita-1248.webp": "799444c66cd82c0f1506a640ada344da44950d2a",
+"/img/piacava-colheita-480.avif": "c157c8afdd8355a45b630292d5d18d38a44262c7",
+"/img/piacava-colheita-480.webp": "7c43aac604aff91f0f81fcb08125f84eb3e170c3",
+"/img/piacava-colheita-960.avif": "d960a8d47b78ab8f45112563de0a510026c1d28e",
+"/img/piacava-colheita-960.webp": "dc181c3c81495ee0f812d53eb77892224350e22a",
+"/img/piacava-palmeira-1344.avif": "5164b0eec4b263647876be6a3f0464467247af91",
+"/img/piacava-palmeira-1344.webp": "2cb00f701faf47c8998db86da034076dd7363a55",
+"/img/piacava-palmeira-480.avif": "53cf2bb05fc5facdc924fb6d0f5a5dd5c2b2eb97",
+"/img/piacava-palmeira-480.webp": "87efb5113876a7124de136cc03f4dbe87a8e93ef",
+"/img/piacava-palmeira-960.avif": "ffa1c59f3c6cfec9029afd0ee59238054d76dee2",
+"/img/piacava-palmeira-960.webp": "e42c0a26c08d4b702dcc9cacc43b18bd97972b4b",
+"/img/pop-gondola-1536.avif": "c2a246b1f2c3525391303cab4e40b5d8adbbee04",
+"/img/pop-gondola-1536.webp": "703adb2ccb8fb57971fea3cb6ebd15394ecb0c91",
+"/img/pop-gondola-480.avif": "956c152c7dfa31e8e3ad75b32f6c4235cce88147",
+"/img/pop-gondola-480.webp": "376f9d537aed74f0a5e306f210ccf62ce05e94e9",
+"/img/pop-gondola-960.avif": "29710a0cfd334793b17c655b3f3e4cc0188b9898",
+"/img/pop-gondola-960.webp": "f604787b6bb694a45149a6b9c4b5b37497b7d2bc",
+"/img/porcelanato-close-1344.avif": "df3ff01824d16cdcd621a626b7bd2fa8f9f84e85",
+"/img/porcelanato-close-1344.webp": "f527ce9d97303ed45c18acc46ff3e02031f65831",
+"/img/porcelanato-close-480.avif": "d7d7714c6a9bd350877a7cc7b31f3ec52acdb7d2",
+"/img/porcelanato-close-480.webp": "dd69e08a5e8c195ae9af6591d32e915c0a4f4946",
+"/img/porcelanato-close-960.avif": "8804e5ad7417418ac921d0b95e3487f95921cdf2",
+"/img/porcelanato-close-960.webp": "aebe6ea18915a00a3153e36926fb937aea4954f5",
+"/img/pular-vassoura-1248.avif": "5b18f4fca1f7d06e4ea5e2dc755d471f178e5579",
+"/img/pular-vassoura-1248.webp": "7c036fcd792628a9b179ef2f1c121693626e2ed8",
+"/img/pular-vassoura-480.avif": "072e875f1813ece32a70b09e037a9f10a8f26b64",
+"/img/pular-vassoura-480.webp": "54f2fcbd574c5145236c08370ab0548fd16f5b88",
+"/img/pular-vassoura-960.avif": "f73ff26a5c8557a3f3f0fbe72ed11356e4565bb2",
+"/img/pular-vassoura-960.webp": "608f01eff2d746b75d5e34aa1b3291186a461c57",
+"/img/quadribol-1248.avif": "b17eee63f9dc7b919a9234efd199c05fd7332c13",
+"/img/quadribol-1248.webp": "140d9e6ec76f915410e80636b30d00b8ef6610f5",
+"/img/quadribol-480.avif": "e026a7b8dc8942e887ed9a1c0d8af7d12dc97625",
+"/img/quadribol-480.webp": "2b5ef17e0e997fb08ac5abc42c9a0c2277aba211",
+"/img/quadribol-960.avif": "bc93937d151baacdfde9f197445df12d3cdd3cbe",
+"/img/quadribol-960.webp": "4f880a4bbb917fbe8bc21f8564eb610bda3dec33",
+"/img/quintal-mangueira-1248.avif": "a5770fe45d36050df5528c5631466e1a8608b4b3",
+"/img/quintal-mangueira-1248.webp": "3d360985ddaefec5d6e5d6b26ccb6696c997f8ef",
+"/img/quintal-mangueira-480.avif": "1f170df7a2d403a8f96560dac0fb89cd9b048042",
+"/img/quintal-mangueira-480.webp": "fe1ee85e9e2dbe21e02c7cc9654ab9a0a5c6250b",
+"/img/quintal-mangueira-960.avif": "9c5ba1b020dc1113146816bb0c278bed7c44ebb8",
+"/img/quintal-mangueira-960.webp": "b1ada10749037bfd6ac6de3b1b5e71c3f335fd9f",
+"/img/r6-smoking-1280.avif": "938211ea4280bb527d87f16a49a0ff5937aa40ad",
+"/img/r6-smoking-1280.webp": "819927859050f57fe3d7c4f0cc7581752db64a14",
+"/img/r6-smoking-480.avif": "681c4875d1d89fa118a03cc8da16fa335780605d",
+"/img/r6-smoking-480.webp": "bdd11e9c626cf3575a196d3d0fb071ea68429986",
+"/img/r6-smoking-960.avif": "fa4e58fd2464fc5030f8761e9219b6ebacb0197b",
+"/img/r6-smoking-960.webp": "a8e7c946f8be3553c87eb33d3bee4c5b76c8f357",
+"/img/r6-smoking-maos-1280.avif": "bfef55787886f6909c25b4e795f3fac82f10e428",
+"/img/r6-smoking-maos-1280.webp": "a870f009f4788253533edfb9e569614264684f3e",
+"/img/r6-smoking-maos-480.avif": "844829df1ef37382ee09dfdb12d71b25d84e654d",
+"/img/r6-smoking-maos-480.webp": "3e11215a82631456517eef5473ac9ad8031d414b",
+"/img/r6-smoking-maos-960.avif": "49c4f9739ab16b83b2f507b4febe53a6815f2324",
+"/img/r6-smoking-maos-960.webp": "e8d1c3cc58d91f7cd1857b1680d219b10e937931",
+"/img/r6-smoking-outro-1280.avif": "87a008b56fce703752be968c64da943d68c3584a",
+"/img/r6-smoking-outro-1280.webp": "e8c9da34895972edf1ca7e4c16d87154285e0285",
+"/img/r6-smoking-outro-480.avif": "b99bc473c00c9d39dbc628e69ae0317a705b3174",
+"/img/r6-smoking-outro-480.webp": "7d77f2c74a9a9a2adabdd2b99560abf044e8ad43",
+"/img/r6-smoking-outro-960.avif": "c42a15eefab9956f30f84e568a7569d7d2b63047",
+"/img/r6-smoking-outro-960.webp": "2c9e85a36a563e327dcbeb01c1eca8f7179bfd42",
+"/img/rec-bruxas-1248.avif": "206a3f90f58a085fde07f3602e2dd5b528a86892",
+"/img/rec-bruxas-1248.webp": "b877e72b095799d8db2f609cadcf1c792e2bd0d3",
+"/img/rec-bruxas-480.avif": "c2625cbd50dcb55bdeaca984237769849ab697bc",
+"/img/rec-bruxas-480.webp": "c9a817afd2a5b2b9ee330b89677e226421f9b876",
+"/img/rec-bruxas-960.avif": "5ea6af4466b29f305c19bbac46c7e90b8e935b1a",
+"/img/rec-bruxas-960.webp": "113c68ba3b162a706b964e94c7eaeda4d53d6e15",
+"/img/rec-varricao-1280.avif": "033a2e3a36833c86f8a6a1f5d7325967cb0cb9a5",
+"/img/rec-varricao-1280.webp": "5244c39db7fbbebda0339508410ca6c517d7a504",
+"/img/rec-varricao-480.avif": "23a41ef290c1e5f4b222b0789196ca89d30293d1",
+"/img/rec-varricao-480.webp": "7bd6b0a25d2b03cd7ab05a25d4c5ca98cacee5d6",
+"/img/rec-varricao-960.avif": "acc58da675ad2a36663a74ad09e883e4be6fce07",
+"/img/rec-varricao-960.webp": "0ce4500aea7f3e43503be7102221d50242b2c903",
+"/img/rec-vassoura-gigante-1600.avif": "3b7a5d2f1633ffacaff46d532bbd335891a1956b",
+"/img/rec-vassoura-gigante-1600.webp": "96c838e06a89e52455cbd96cb35a0fe4aac017d2",
+"/img/rec-vassoura-gigante-480.avif": "5992732323d4e3ea8316ff6778c051bb45df8a29",
+"/img/rec-vassoura-gigante-480.webp": "c4b79bd1ad3cd98cdb7596f411095ff44b4a6387",
+"/img/rec-vassoura-gigante-960.avif": "63c748a046e47d1c6b4f59cacb7e814eeb50d585",
+"/img/rec-vassoura-gigante-960.webp": "72c9e90ed73c09d3df3fdbab863c28e438bac4d8",
+"/img/rodo-1168.avif": "797c7d02b9f019ef1b44b1d3c91af8a5b567a66b",
+"/img/rodo-1168.webp": "b9e769ef244e7b83d08942b9cd44d4a5e63190ab",
+"/img/rodo-480.avif": "4d7ce3ab9972410857e36b524f518e1b77c12fc5",
+"/img/rodo-480.webp": "f1b7a36efcc10f1786a54ba170000a86ea530e8d",
+"/img/rodo-960.avif": "d977ae9607b0c31fb00ad508c401c4c1b9d81cbf",
+"/img/rodo-960.webp": "1ce91b4f6cafb28adba2c4ef04f5932902e97715",
+"/img/ru-banya-1536.avif": "ad84ef9f6986bf1a71ca42819ff7f3ff39d291f4",
+"/img/ru-banya-1536.webp": "1241995ca529ac945bfafdef6bdd215bd4aa8ec3",
+"/img/ru-banya-480.avif": "e22d25cf82df51f31ac7b5af836d9d9a483f050f",
+"/img/ru-banya-480.webp": "62af6aedb46729db4165a6350c77f156d50388fa",
+"/img/ru-banya-960.avif": "72b60e703422a0e3b91ca7b7568c222a4de0e9d5",
+"/img/ru-banya-960.webp": "4badf0234fcb0a7f53c09afd621b10594da3c49a",
+"/img/scopa-di-saggina-1168.avif": "b1c3b0e372e7bb082fce2426da9c1fbcefd4b583",
+"/img/scopa-di-saggina-1168.webp": "7f1a9739bcf44095746ec5e9bbeb1bc9722a8bbc",
+"/img/scopa-di-saggina-480.avif": "fc10af14d5bfad5ca3053be685af7e62870a3a4b",
+"/img/scopa-di-saggina-480.webp": "6a58a724c173a5242c04eceba83e1f817dd4209a",
+"/img/scopa-di-saggina-960.avif": "b39e1727fa768ca8aae71a81803455aab6987c77",
+"/img/scopa-di-saggina-960.webp": "67440ff43ddb53e8881527ee52c53ec3f01b8f16",
+"/img/se-kvast-1248.avif": "bfb162f65b19580a1dc265a6d1ab814ba1f9754f",
+"/img/se-kvast-1248.webp": "dbb7dcdba2de7d6ce060eb7777357a36341c20ff",
+"/img/se-kvast-480.avif": "020b36cd94c762f7992cb2f25136ef6aa28e0fd0",
+"/img/se-kvast-480.webp": "f87ddedbd8be710b2d939b2bb1b21781c214ca5b",
+"/img/se-kvast-960.avif": "a2c3b9dc64741f3cb867203ef8af129b56d322d5",
+"/img/se-kvast-960.webp": "91e310a995722a6a77b8ce5a203bb60b624e02cd",
+"/img/secando-sol-480.avif": "825ceb836736370a1fde819ad1160a59f678a6a1",
+"/img/secando-sol-480.webp": "a9a2e62b379fe81414f4421dd49890d34653eb2c",
+"/img/secando-sol-896.avif": "a37b1ef1d504906fbc52214dd15474adf4abf292",
+"/img/secando-sol-896.webp": "fdcb3afb9baf28b93486c2b9296d1c31a217e16f",
+"/img/shaker-oficina-1248.avif": "26441cc6924decbe110c985dd6b4436b9debe7f4",
+"/img/shaker-oficina-1248.webp": "f47365a8ebd31e95dc51b9d2cd52431fbdea708d",
+"/img/shaker-oficina-480.avif": "6c9f387c85233985a3e6fa0ab4835c60648c0b02",
+"/img/shaker-oficina-480.webp": "d7f50bcecabbe62037a34a7995f5bc5557c6d7c5",
+"/img/shaker-oficina-960.avif": "172071f7c636f9d44c336bc29893aa8dc5cbc1a4",
+"/img/shaker-oficina-960.webp": "b99ffabd08bfaadacb0b728cf6a8836d8b91eeac",
+"/img/sorgo-campo-1344.avif": "5ec7fb3707e4649804667331ab40d8a867da373b",
+"/img/sorgo-campo-1344.webp": "fe59b970435c951bc4126670897ae3b5a1bbdc7c",
+"/img/sorgo-campo-480.avif": "adb4f29416943583016935def9e80ed0c54d7f35",
+"/img/sorgo-campo-480.webp": "5b80abfce6bf08199bffa807a5d25f655ce64086",
+"/img/sorgo-campo-960.avif": "b55260eaaaf2243b87ecb6ea14c476dc3ae33428",
+"/img/sorgo-campo-960.webp": "6c17cbfdd3a3153aa11c622dcb3529ac7d782534",
+"/img/sorgo-colheita-1248.avif": "3cbe6aaabd9df7ab58f3f0782b83f1d4b248aee5",
+"/img/sorgo-colheita-1248.webp": "1bd7d649ab1826ef955d7d74defa23281f8f8e6d",
+"/img/sorgo-colheita-480.avif": "d37a6dbfd0cb4691f42960010917b839ab6d6b49",
+"/img/sorgo-colheita-480.webp": "30a544aee6f60d1032e8ee08e170a13f0cc83b9b",
+"/img/sorgo-colheita-960.avif": "8c29f4ae518495a39ed5c602bc148a5a9694b292",
+"/img/sorgo-colheita-960.webp": "76a1adba4bd53144b863ec57225b49d7a8ac8d00",
+"/img/sorgo-feixes-1344.avif": "7f692676c846b090791277b5111c30fd9f57e999",
+"/img/sorgo-feixes-1344.webp": "6c6bb69f2b73d3e23c079aaa656e56e9f6920b11",
+"/img/sorgo-feixes-480.avif": "e24b92fb4094739deeffb13543202d1bf1b970c6",
+"/img/sorgo-feixes-480.webp": "f7d4f953eba68df392860c050d2a8065994f6e7f",
+"/img/sorgo-feixes-960.avif": "850961c59c381da13ed81028555e2f40fca5a5fa",
+"/img/sorgo-feixes-960.webp": "3939e871f248e5b0418ee0f57f624b865ff1d3d7",
+"/img/suecia-kvast-1248.avif": "c139384bdf6887bee3b698fd4e833c14aed3099b",
+"/img/suecia-kvast-1248.webp": "e2f9dc1efced7af85e8d43beef4aebdc53df04dd",
+"/img/suecia-kvast-480.avif": "75819aaa800536261f1c241e2f20c9b13cdd8648",
+"/img/suecia-kvast-480.webp": "4c25c0ce93e6337e43c6307760c636980270159d",
+"/img/suecia-kvast-960.avif": "199d3cdb2aa6a23b40ca54f928a8972aea6c863b",
+"/img/suecia-kvast-960.webp": "f3f4020766480b3ca47dd8488066886549e07f09",
+"/img/templo-japones-1248.avif": "32fc2e7f0a1624a07d67cc03cc0fc658526df6b1",
+"/img/templo-japones-1248.webp": "545ce45c326e55fbce82caa4ae7b41b494871155",
+"/img/templo-japones-480.avif": "5498b78a02e447a61081102b49d42a9d2322706b",
+"/img/templo-japones-480.webp": "6365226e35c5a54bbe5f46a516db1cf7f1384e7d",
+"/img/templo-japones-960.avif": "8e405aacfb859c32e32f8d681ef9501a29ac453d",
+"/img/templo-japones-960.webp": "1ecac078163645b65598753e7038f8fb37fedcb1",
+"/img/uso-banheiro-1344.avif": "0f70df5eee561cd5993cc193abe229ba6a9ba0ae",
+"/img/uso-banheiro-1344.webp": "54b067d39fa1dff5c434372ca8e3edf8af9cea8b",
+"/img/uso-banheiro-480.avif": "c850a98574fc1a02539255e86dfde3ecfe3cb591",
+"/img/uso-banheiro-480.webp": "2c5f3e6ec6bd388886e74c8f5174cc0c971783c3",
+"/img/uso-banheiro-960.avif": "0a16efb53cbe3d13541fc7274f45a4c0b9502381",
+"/img/uso-banheiro-960.webp": "ce884f1d2b6ce8e9b1e3edb5bf2277845a75e08d",
+"/img/uso-calcada-1344.avif": "842b0ba3875113c22c8195ad07ca63d8b78e668d",
+"/img/uso-calcada-1344.webp": "61257bef7a851c96ee35fd886005c4e34f54d0c1",
+"/img/uso-calcada-480.avif": "1578eae467f7ce17bfe693c2407ff4e4f20f6bd9",
+"/img/uso-calcada-480.webp": "555ed679579f9b0acf017208f13a8c260e24a927",
+"/img/uso-calcada-960.avif": "60492fadfc3cce1acd875a4054d7af4c5e5ea192",
+"/img/uso-calcada-960.webp": "a4939ba69b87bdbff98c347bccd6c54cf1ea8f04",
+"/img/uso-cozinha-1344.avif": "9f1e97110ed24c9b8e02d5efcc7c06429ef3324a",
+"/img/uso-cozinha-1344.webp": "6dd40e29e7241a8fd97916b749e0bc79d871cccb",
+"/img/uso-cozinha-480.avif": "1c32be04ea83554ed090b6ac9332b094efe687b5",
+"/img/uso-cozinha-480.webp": "c399005552d4acfd8d6815622b9459faa40b85e7",
+"/img/uso-cozinha-960.avif": "fd1e93f690217f50f48e96553e49d14ab449c66f",
+"/img/uso-cozinha-960.webp": "a73a8b715f179146c615ea8439206965398fe603",
+"/img/uso-garagem-1344.avif": "522b747eabee7f366112cf313149da7899b1558b",
+"/img/uso-garagem-1344.webp": "660e496b0dd5f2e4a2015557abdd6126461fe59a",
+"/img/uso-garagem-480.avif": "084d5dc6694cf2cf7dda729bf16711191833845e",
+"/img/uso-garagem-480.webp": "c76bcd875aafb85a5d14a834bb4767571fb75319",
+"/img/uso-garagem-960.avif": "cb28ca30978893a24df9ad7814cf752f4ab91d30",
+"/img/uso-garagem-960.webp": "87c9f813cd8b7ca71f85925b6dd8d7d20ce14470",
+"/img/uso-pet-1344.avif": "61b54ce99d6594b80ee8af8cb857248b8f033bed",
+"/img/uso-pet-1344.webp": "000187c2b86540e62c8b89aa06778295887e1667",
+"/img/uso-pet-480.avif": "390bab64a9cee0509f31c0e84ce48d1334c2aae5",
+"/img/uso-pet-480.webp": "155ed78273c1da6355c7b41eb457e6f3ef5d91dc",
+"/img/uso-pet-960.avif": "ab1854dac9e6b61a92f60728f73f442299db29ab",
+"/img/uso-pet-960.webp": "294dc613576353e0b15fb07dd1d2d704e87952fe",
+"/img/uso-porcelanato-1344.avif": "c77645486714d11bab901dc598d3c71b36a89a4b",
+"/img/uso-porcelanato-1344.webp": "043689b93ac2f34953dfb15ccc5696a1e824e08b",
+"/img/uso-porcelanato-480.avif": "5341205461da7397beca657e7175dff090bd3fa5",
+"/img/uso-porcelanato-480.webp": "91eca650f2f8101cca4b62051377ed92d3444ba3",
+"/img/uso-porcelanato-960.avif": "cb5d0072ed86ff2f611311d7956af74b9867e39d",
+"/img/uso-porcelanato-960.webp": "44352e8619703bbd9675d34d46cc06d90bc3ee43",
+"/img/uso-quintal-1344.avif": "d28ef1cd20f5f91540c0aecf0d056d320ceb8da7",
+"/img/uso-quintal-1344.webp": "fc80b1f7d32ff48c4d41b5b1fb5cfdba0c60bb8a",
+"/img/uso-quintal-480.avif": "9721c34f453afe1f0852d912e5ed8bfbce3e6fc5",
+"/img/uso-quintal-480.webp": "a6c2fe76c664230be5dfc0f1cd46856247083422",
+"/img/uso-quintal-960.avif": "12e7b21ff126f5a3046660622039d0d7d90c748c",
+"/img/uso-quintal-960.webp": "3a9f96289f86f522f3a90e0ed6a6cc902a3ec486",
+"/img/uso-teto-480.avif": "86cba411964c9491b0fc59272540f568bc810b31",
+"/img/uso-teto-480.webp": "d02c40de4aebfd0b319104766177d81853e34453",
+"/img/uso-teto-896.avif": "70c5d1eb2b0a9ec8da079bbeb30af1261f63bc0b",
+"/img/uso-teto-896.webp": "f12babd9268ae103da7a96c29fcb04a34e500679",
+"/img/vassoura-bebe-1248.avif": "81be5a61b49639fb300933529989bef504a30f8d",
+"/img/vassoura-bebe-1248.webp": "7d8b1097401c934149e6079f37a0512401fa991d",
+"/img/vassoura-bebe-480.avif": "f314d38ec9b0bbbdebc5a8599a2c513a4c8ea2ef",
+"/img/vassoura-bebe-480.webp": "43ea30d3b9c8677db131fd33e1fdb8059530bc9b",
+"/img/vassoura-bebe-960.avif": "ee755322f6b65882a0fbffe28f7ce7996cc4d042",
+"/img/vassoura-bebe-960.webp": "66152af328edc0067508a2f5dde2a0f192c65982",
+"/img/vassoura-curta-longa-1248.avif": "dd0833aef797ce19c1b768f3bb5ab75e3d5465d3",
+"/img/vassoura-curta-longa-1248.webp": "a1e8d83e56489abc2bea891feaaac4a218fc5438",
+"/img/vassoura-curta-longa-480.avif": "38df751556a0f3069bb19039f3e89d10bf3c0112",
+"/img/vassoura-curta-longa-480.webp": "42a0b807b2d56f549f623b01abd0fb64e2a09abc",
+"/img/vassoura-curta-longa-960.avif": "8c4eee3394844ce673daa4881a9318cb5f6ebf8a",
+"/img/vassoura-curta-longa-960.webp": "d6a2c0920c57f03c55f22803856cc549cc2683d7",
+"/img/vassoura-das-pradarias-1168.avif": "e12b632b4e037479ec33ce2ef7beb570ab40b9bc",
+"/img/vassoura-das-pradarias-1168.webp": "866e25be85582cc9013ebda09ed3fc43fa66af1a",
+"/img/vassoura-das-pradarias-480.avif": "e2a0e148441b2831b38f2b5d34eded2661d96553",
+"/img/vassoura-das-pradarias-480.webp": "c6f1c3b5c1e02abfb9ae55300aa7bdba332a9c7d",
+"/img/vassoura-das-pradarias-960.avif": "e9bfe7bdfbee4d5cca732a38f493ab8354ca548c",
+"/img/vassoura-das-pradarias-960.webp": "ea0d043b2153c63eb10d75922cf01db0be6430ab",
+"/img/vassoura-de-bruxa-1168.avif": "ee0d9442953019e8e4eea46b1b84008f968565b9",
+"/img/vassoura-de-bruxa-1168.webp": "affa7fa6c346c128bd4d030e91ec9867c097f22e",
+"/img/vassoura-de-bruxa-480.avif": "f4cdb0ed17dbc9c50902c3b7804bbbcb2ba5fd17",
+"/img/vassoura-de-bruxa-480.webp": "7fef3e8a4a7651fbbe2e50f74e24a66aea1483cc",
+"/img/vassoura-de-bruxa-960.avif": "4ca061d6931383259dab1d0990d5f23d486b10da",
+"/img/vassoura-de-bruxa-960.webp": "e6340d5e419627404746fe741e910c3fea4b3d62",
+"/img/vassoura-de-gari-1168.avif": "b221263be58b5f5bba0007bd1e1e25ed37177fb1",
+"/img/vassoura-de-gari-1168.webp": "71f52cdd6018a61b44e83ee43f66f33b10ce0ade",
+"/img/vassoura-de-gari-480.avif": "0de19d97235e55741bb795f0bdfcefa78f2c446d",
+"/img/vassoura-de-gari-480.webp": "fb01c6f048e73e332f757ade7a25a7dc5d30f030",
+"/img/vassoura-de-gari-960.avif": "7bc40e5a94e57157cfbd26f6837a2e9d84c345df",
+"/img/vassoura-de-gari-960.webp": "02ceffc348961db49fb6b56a0848429de4830177",
+"/img/vassoura-de-nylon-1168.avif": "0c01565c435e0833468061757665cc295649e2f4",
+"/img/vassoura-de-nylon-1168.webp": "f41fd1669a6c2e1794fb00d47eaf1db040f3c5fc",
+"/img/vassoura-de-nylon-480.avif": "f2ab35774e7647b5c1c83bbd50e17aaefdea2a67",
+"/img/vassoura-de-nylon-480.webp": "d991c621e0ea832fec966fd88930b6c548bf1435",
+"/img/vassoura-de-nylon-960.avif": "9fa15871d96903803c25ee1bf43522487a6664ff",
+"/img/vassoura-de-nylon-960.webp": "d9eaf920df2db5a1a89d51f299f227a7f5eac39a",
+"/img/vassoura-de-palha-1168.avif": "5e04b0cee71ac43a12b19e58e2ca35e1e11190c2",
+"/img/vassoura-de-palha-1168.webp": "c7a851ea4f7863a19ae0751b86e8005799287363",
+"/img/vassoura-de-palha-480.avif": "52cb037c98382510716bc3f87229dc0ac67dc4a1",
+"/img/vassoura-de-palha-480.webp": "8cf3c8cc146a6cb7e3bbb9e7cea68a134c1a61fb",
+"/img/vassoura-de-palha-960.avif": "420095d648ae740ede8d6af0ad91d3b1405c9cfb",
+"/img/vassoura-de-palha-960.webp": "86cc39805f65cf9ccd74f3e4f0ce8300af9b4b19",
+"/img/vassoura-de-pelo-1168.avif": "98c5edd1ddc66428eb69c01a5583448b26fea8ac",
+"/img/vassoura-de-pelo-1168.webp": "a64442df59126a4bc3ee2ff375716b3ac0a3b82c",
+"/img/vassoura-de-pelo-480.avif": "c691c2e9d8762ba8d80bac93cc52f8a28d848d0a",
+"/img/vassoura-de-pelo-480.webp": "5c42304c4142baad8420a54f584f3cda6a6340e6",
+"/img/vassoura-de-pelo-960.avif": "c35fd477cc1fbd36a006c197e50370ba12869fd0",
+"/img/vassoura-de-pelo-960.webp": "c1b631bba002b806d7d9fe6c0022ba86103d98de",
+"/img/vassoura-de-piacava-1168.avif": "e0f724efcedef584c81b887dd174fe53b2a732e5",
+"/img/vassoura-de-piacava-1168.webp": "398a0e6bfdf61f1a9d52886bd329ca1cbb65d3f4",
+"/img/vassoura-de-piacava-480.avif": "ab40d3a16601aa8b834314eef0c7e75ce4e4d364",
+"/img/vassoura-de-piacava-480.webp": "60699b04d94c24372e1a3f150fe0ee9808403804",
+"/img/vassoura-de-piacava-960.avif": "5b27bbcf45fa8b5a4184cf32ed076a90d9438ee6",
+"/img/vassoura-de-piacava-960.webp": "ea3239027a05fa4b80e2f4b03160a68d6b53c628",
+"/img/vassoura-de-teto-1168.avif": "d287dd896d9a173ca475f1fabdd6aaafc8622e11",
+"/img/vassoura-de-teto-1168.webp": "c43c9ab79a5b55ad175f168d6c027d42044cadca",
+"/img/vassoura-de-teto-480.avif": "a68cb051756649d28363f46b4a97df2c86ddaa85",
+"/img/vassoura-de-teto-480.webp": "afa2987710868baba9f550c32809332f4e2ad6b7",
+"/img/vassoura-de-teto-960.avif": "ac43f27635b0f7b5454885e3cab026f5a7ae5977",
+"/img/vassoura-de-teto-960.webp": "344aeb12f2f8b5876258ce584572350f41603fea",
+"/img/vassoura-emborrachada-1168.avif": "6c8f141b395998834e7d69c5529d200b8ec8cb22",
+"/img/vassoura-emborrachada-1168.webp": "0b0e2c0c6841a7ee6a342896c612e6156af1078d",
+"/img/vassoura-emborrachada-480.avif": "8250c8f0b1b9de33b07851576684e89c8bcff931",
+"/img/vassoura-emborrachada-480.webp": "1f7cc2da7b114b69327a0e60b75666a0beca459a",
+"/img/vassoura-emborrachada-960.avif": "603f56f875edbc92bf12122ceeba519d5e5ca931",
+"/img/vassoura-emborrachada-960.webp": "e8f81f384477b7feeb0fc46820178dd9aac80ff0",
+"/img/vassoura-magica-1168.avif": "49ab6dbd50e3ab0fb6052a32573e891a4ff41fe4",
+"/img/vassoura-magica-1168.webp": "456bd8f10b73a16fc9a5b0335c6c380502ebe022",
+"/img/vassoura-magica-480.avif": "598ee9ef1551c7c9550e58042696e086a45dc7e5",
+"/img/vassoura-magica-480.webp": "e7b9339becfcd025bbcecd1bed4dd46bbbf4739f",
+"/img/vassoura-magica-960.avif": "5c454064e95f45973ba5768d8fe556b83d8ffd6e",
+"/img/vassoura-magica-960.webp": "43de1c61b177d9632d5d801c250084e024cc1f19",
+"/img/vassoura-noite-janela-1248.avif": "99413c5b657dd6b5e7e9104cf5a36bcf535724a7",
+"/img/vassoura-noite-janela-1248.webp": "ac65f2b1ba23b223a66e0161ee776c6fab4cd1da",
+"/img/vassoura-noite-janela-480.avif": "ca43eab910a3de2f12f408f62413dbbe413159c1",
+"/img/vassoura-noite-janela-480.webp": "14dad78a533c8ffe58e2a14c15dc6e9594e944c4",
+"/img/vassoura-noite-janela-960.avif": "3f6d29ddaf7c0481121839b5586d2204e24b3003",
+"/img/vassoura-noite-janela-960.webp": "0cad569bb766f445de4c970aafffaa6a143149a7",
+"/img/vassoura-sal-porta-1248.avif": "29dd12a16941cebffa804a046bf5c50fbf0616af",
+"/img/vassoura-sal-porta-1248.webp": "a770f1622c6ae339c8f56e0cc58c459c29a99adb",
+"/img/vassoura-sal-porta-480.avif": "b6cfe5c3ab551dfd4f4e260da471d113df817fb3",
+"/img/vassoura-sal-porta-480.webp": "93d0701f5665cad91132499ab52bb12a5922a905",
+"/img/vassoura-sal-porta-960.avif": "461aba37f9c023c4ca87d243403c514c5ff4a00c",
+"/img/vassoura-sal-porta-960.webp": "f9379928fd6c1435d95f5b303c5005c354e5974e",
+"/img/vassourao-1168.avif": "f1fbe405596e43e9bf5bb9ecd69698cdf8af5099",
+"/img/vassourao-1168.webp": "728ee2e67db3b95e31a1c904947eb10767bee5bf",
+"/img/vassourao-480.avif": "dfe7181ca19ef33514d24d2f6d6eb37e65fb6e63",
+"/img/vassourao-480.webp": "fc793ed152648adfa933fcd0fddea22db3058180",
+"/img/vassourao-960.avif": "048d51322d18292c8e57480c4e935648c373fbe5",
+"/img/vassourao-960.webp": "7d59aeed495449957bcc8535685e4b799e1c2212",
+"/img/vassouras-penduradas-480.avif": "ca9f81e4212c25729b814944d38a98527b5ceee9",
+"/img/vassouras-penduradas-480.webp": "2ecd54a81c1a83caf4c9084159af1ef547286e14",
+"/img/vassouras-penduradas-896.avif": "3890008df1d6f8dc8ce3b1c25b8aa548d978d1ac",
+"/img/vassouras-penduradas-896.webp": "85b513517d8a4e60b9c0659251b5d54b7e0075e2",
+"/img/vassourinha-de-mao-1168.avif": "8b82cdc9355fa0c2957d4801ae98975b8c7b175d",
+"/img/vassourinha-de-mao-1168.webp": "f30c6eee140797edc3f1a31d8b4f8f5ded6f9911",
+"/img/vassourinha-de-mao-480.avif": "8a9155af66de88a1786fab8111f8f32b45a16e1a",
+"/img/vassourinha-de-mao-480.webp": "78fb412ee93d81cb7299fc6bf6feaea68646986d",
+"/img/vassourinha-de-mao-960.avif": "cbb5b70b07cc05f73813c582a2cc97118fcab8c0",
+"/img/vassourinha-de-mao-960.webp": "09c740f238a32893ec9d53109f6ffffe31ccdee7",
+"/img/vietna-bicicleta-1248.avif": "14267829f3b8adc6dd6c9ec258f4f2a6792b8f25",
+"/img/vietna-bicicleta-1248.webp": "a1be3497e337433367091d5e97a33fb2dc76c57d",
+"/img/vietna-bicicleta-480.avif": "6a961bd2e344f4d79433190e67331c1910b47296",
+"/img/vietna-bicicleta-480.webp": "6aa2d634e138a5867130b8a35e28383c542fc7a7",
+"/img/vietna-bicicleta-960.avif": "076051934f0210ee5882b95857843016aca705a7",
+"/img/vietna-bicicleta-960.webp": "0e9d987c54bebe7328c9f736b42f6f82023a0882",
+"/img/vn-long-ga-1248.avif": "79fd65f21706a0c7240c5f3542c4854d5c5bf4c0",
+"/img/vn-long-ga-1248.webp": "793eb05977df69925ba273c065de8d12b199e6f9",
+"/img/vn-long-ga-480.avif": "119e159ec389318785e35b82fc5784bc076c7e62",
+"/img/vn-long-ga-480.webp": "9ea48c2a0789b23bf1bc0eaac6c4bfe82ae4401b",
+"/img/vn-long-ga-960.avif": "62e12877be0200dd213a74831eb2e43b82960e6b",
+"/img/vn-long-ga-960.webp": "eebd6cf86340168a4b5eb61a5becd01400802944",
+"/img/voo-ceu-1360.avif": "ec13b1a84d85520f0850f154f6f1d10b216f58a9",
+"/img/voo-ceu-1360.webp": "a11bad1f27f45d372d4c2e0126e6127b35aee683",
+"/img/voo-ceu-480.avif": "78a4eb18cee0c5369310947dced7eff78dea3d00",
+"/img/voo-ceu-480.webp": "c08c28cb7c6ac3747b1e43d47dc9777235c6320c",
+"/img/voo-ceu-960.avif": "3e75ab114e468ab325111f3ce4777d0e6d0f23be",
+"/img/voo-ceu-960.webp": "77577fd0d7cce249429c8e14d7856a26799f2fb4",
+"/img/walis-tambo-1168.avif": "768d7f8990618f9b93302f62a4cd1f32554f2494",
+"/img/walis-tambo-1168.webp": "d2876be3aa9baab61dd777d8262382c17e43548c",
+"/img/walis-tambo-480.avif": "4756773c3d8be398d78ce5f6c38a3a706d52bb2c",
+"/img/walis-tambo-480.webp": "54dcf845ddb2f2d7bb471b54df3d56a57d238a10",
+"/img/walis-tambo-960.avif": "cca200e56392bfdc9aa59fd4d83005ce171cce51",
+"/img/walis-tambo-960.webp": "650f580dd1610e29500410319df4404dfae6fae5",
+"/img/walis-tingting-1168.avif": "d751935559c7283be1d3a0c76e9969bfadfd429e",
+"/img/walis-tingting-1168.webp": "857ddf7ef429cb3ee379e8d906d9c8a8d2d5b544",
+"/img/walis-tingting-480.avif": "6c304a634462f5b8ae73117808b9e17892eecb20",
+"/img/walis-tingting-480.webp": "f049e2d5e4dba12432dd375109a049e7ba3bb40e",
+"/img/walis-tingting-960.avif": "ba66825c077944c750d3b011d485e89d110e1418",
+"/img/walis-tingting-960.webp": "0cfc6583f064622280e82e97676068521c8aad16",
+"/img/zoom-poster-1600.avif": "4ebb3c09e60fa37d959dfac1320b7697e2031770",
+"/img/zoom-poster-1600.webp": "d178c424d579b6bb883c5ed4d39c9b040d7cfeca",
+"/img/zoom-poster-480.avif": "3fb02b4008f1597e66e09c1aab206d9d559874ef",
+"/img/zoom-poster-480.webp": "a75efa038a15908860a974bab0e981bd6ff2cc8f",
+"/img/zoom-poster-960.avif": "49343060bd9c5fedefa9689e947bc998c9d1bbd6",
+"/img/zoom-poster-960.webp": "8096591174f9bc4582456ae2eaa435b631e58350",
+"/img/zoom-poster-m-430.avif": "47b5f504aa9784f5de4d7823ae104accb92fa934",
+"/img/zoom-poster-m-430.webp": "115b4a70b9371fc49569c2baabed336a8ccc0934",
+"/og/404.jpg": "db72f67727f18b5ba4fca01f7a4f1c771a7b61ec",
+"/og/anatomia-da-vassoura.jpg": "e2d51088bb95ade531d5796c043c9457f36206c7",
+"/og/brasil-e-o-mundo.jpg": "00e8413d3d5cc32f74cf56dcfa5108f5db22f850",
+"/og/catalogo--besom.jpg": "8c013398734ff553f47ebe38e61079380d6c7dff",
+"/og/catalogo--bitjaru.jpg": "006ffd40ef512af4d58792a2d6cbf38c6e9ae23b",
+"/og/catalogo--choi-dot.jpg": "2843bb1610ac9ae33b4ffec5ffe64fad4082af6d",
+"/og/catalogo--edo-hoki.jpg": "065f01a0fb615ad5115a047fab1db60445201b81",
+"/og/catalogo--escoba-de-raiz.jpg": "cf625b97dcf7ac92371517a1233d26ec8608f00c",
+"/og/catalogo--igbale.jpg": "6927178392dde03fb7ec1d07a438550a73da5dc5",
+"/og/catalogo--kit-vassoura-pa-e-rodo.jpg": "677d6791425eebd48588f0bcd13c79d6b5d5a44f",
+"/og/catalogo--mop-spray.jpg": "a33ca74d31e580a92d0658ee8de47ef9e5c9addc",
+"/og/catalogo--phool-jhaadu.jpg": "448127ae596cc40b1c0bec21ae921777891219ed",
+"/og/catalogo--rodo.jpg": "5712cefe389f97736a8f18f328788aab9f5408e9",
+"/og/catalogo--scopa-di-saggina.jpg": "ee532f3b9bd9df3ad1f07bdab661e5f529fda37f",
+"/og/catalogo--shuro-hoki.jpg": "8cde9fcef1ea5cb929aef9a75e288ab30588dec2",
+"/og/catalogo--take-boki.jpg": "2b6c0c2b2721b1f095d42cf0395dccfbf1225442",
+"/og/catalogo--vassoura-das-pradarias.jpg": "21c94cfde65aa833d41b50ca5f393f6542955908",
+"/og/catalogo--vassoura-de-bambu.jpg": "d57800f31a074eabc078394b2c0664a311d3d629",
+"/og/catalogo--vassoura-de-galhos.jpg": "4e45c49bd6d4499a93ed18f4f36ece4f391445f7",
+"/og/catalogo--vassoura-de-gari.jpg": "4683b2ae455205f99f40fece4430da4eb3acfbe3",
+"/og/catalogo--vassoura-de-nylon.jpg": "f7c743b97916a5c6fec87467120bb7966aa87ed7",
+"/og/catalogo--vassoura-de-palha.jpg": "ba95ea8e82f35ebde01bdf1d0913a9e1a5584a2d",
+"/og/catalogo--vassoura-de-palma.jpg": "949b227279e742d36f3b19d0d7ed92326d90a4c8",
+"/og/catalogo--vassoura-de-pelo.jpg": "9d12ec556b5788715fb9cc3445ea94dc0793c48e",
+"/og/catalogo--vassoura-de-piacava.jpg": "4716c01a22742855492245379e6848d849b89366",
+"/og/catalogo--vassoura-de-teto.jpg": "7083bf177bf70566ee1728a87e2d205d39d0a403",
+"/og/catalogo--vassoura-emborrachada.jpg": "0485e92ebc4278f63fa5b6f8a620b3c0a875c4f8",
+"/og/catalogo--vassoura-shaker.jpg": "e5dedc48a172aca43c5bf5cd9d91b9abf5c2cec9",
+"/og/catalogo--vassourao.jpg": "dbc18871c5a87f24bf340a84d0528e51ca04feed",
+"/og/catalogo--vassourinha-de-mao.jpg": "e0da74a7199fe1e88891abc7cffafff2b60148d5",
+"/og/catalogo--venik.jpg": "6365239c6f936abfa232058a11e08f8c3fe01948",
+"/og/catalogo--walis-tambo.jpg": "510d36ccb8573d1fa460957b9a375365d33d4342",
+"/og/catalogo--walis-tingting.jpg": "7ac8e5565c7e9c5fe567dc436a31a01ee7228a81",
+"/og/catalogo.jpg": "86915919060a3e51968c4e31353b5043b4b2682c",
+"/og/como-a-vassoura-e-feita.jpg": "44f7cfdf5ed1cb88ac5fa2a89bf72b74f70b9076",
+"/og/concorrentes-da-vassoura.jpg": "909a35b1f4f32a9858ab978c16ee3824e4a8c1ce",
+"/og/dados.jpg": "863d11ada85bd8bb1685531d54884a5d7f347437",
+"/og/do-big-bang-a-vassoura.jpg": "8755ef160b048c47d6a5468a0d532013dba71f56",
+"/og/famosos-e-vassouras.jpg": "4f6c28d36bd30578f39d77815735674df1e88fdb",
+"/og/futuro-da-vassoura.jpg": "ff26fd84652a52967858360c0387c8fe2e2f5d5b",
+"/og/galeria.jpg": "6efc249d3153bd76f0bbb7d592fa4b5c6b4c9fd4",
+"/og/glossario.jpg": "d9dc87a1368584d86549dccb1e941eb03696f8ac",
+"/og/guias--cabo-de-vassoura.jpg": "15c859ea8ea6404072e29e2b2e2923690bc0d40b",
+"/og/guias--como-escolher-vassoura.jpg": "d1caf09aa701238e509aaa8cfbbea5b57dcbde96",
+"/og/guias--como-guardar-vassoura.jpg": "63f49c6c31f68d5f9dbb6205b17e26414bdd8712",
+"/og/guias--como-limpar-vassoura.jpg": "6c178ed9051065f825b88aa6554ee8050fd266a7",
+"/og/guias--como-recuperar-cerdas.jpg": "7039e76973f6a678f93d0b360f09006a93f4ffe9",
+"/og/guias--como-usar-uma-vassoura.jpg": "d8e1c05273e4cb1bbee1d13ad92ac05869d082b8",
+"/og/guias--como-varrer-a-casa.jpg": "1e2c8e763886df2e99a50fd4d87ae9a93628583f",
+"/og/guias--kit-vassoura-pa-e-rodo.jpg": "338513ef9609925dee4352dd5aed491ac0ba2400",
+"/og/guias--quanto-custa-uma-vassoura.jpg": "a9f2065e24de887e0e74b4c178bb6ca6fc814d45",
+"/og/guias--tipos-de-vassoura.jpg": "a03f843e0e175a457cf5f30a9ea156d9f332ee05",
+"/og/guias--vassoura-atras-da-porta.jpg": "10eaf4215120ca4c014613d880b941f49e717058",
+"/og/guias--vassoura-boa-e-vassoura-ruim.jpg": "348a15efabbec29cabe006ded9c1f6195f70e2f2",
+"/og/guias--vassoura-de-bruxa.jpg": "93ec7e50af6e750c53193541a5034ad2e0a5eeef",
+"/og/guias--vassoura-de-cabo-curto-ou-longo.jpg": "9a942cae67ba20a1ee54611bffec163f2906bda5",
+"/og/guias--vassoura-de-curling.jpg": "4b7b5b2aeb143156426056f8554017149db31997",
+"/og/guias--vassoura-de-palha-de-sorgo.jpg": "52883f0008134f1583ea338445e80c2c49b88159",
+"/og/guias--vassoura-de-pelo-ou-nylon.jpg": "3fadcb1ecc6302579e318b80b6bfeea51bd1a2e8",
+"/og/guias--vassoura-de-piacava.jpg": "1a6319bcaf016774efc33947a321fd778aae6fb6",
+"/og/guias--vassoura-emborrachada.jpg": "ca89ee7633647f4525635a6231627347a110c898",
+"/og/guias--vassoura-magica.jpg": "9d73a82e35c8effd7a43026e395c30e602658584",
+"/og/guias--vassoura-mop-rodo-ou-robo.jpg": "6df6f50f87020c1327625da9e6b3692f5e2d5281",
+"/og/guias--vassoura-para-pelo-de-pet.jpg": "bf03989e33498d05d492d78821b3f389286e06ab",
+"/og/guias--vassoura-para-placa-solar.jpg": "c45c752d64e41d23b48558943893555ed1e5509a",
+"/og/guias--vassoura-para-porcelanato.jpg": "963feb96296d035d96e36fbb98c2ee800108b87a",
+"/og/guias--vassoura-que-nao-levanta-poeira.jpg": "30ad1b73331f8c39c4c856d18671ea1ce57dae9e",
+"/og/guias.jpg": "8f21de60df9c39d6649f0d7f2d8d4a366913ac1f",
+"/og/historia-da-vassoura.jpg": "655212358a29abe29d5a57181ae718d00b7d9015",
+"/og/jogos--de-onde-e-essa-vassoura.jpg": "c05f6532c82e7112ce0ffa9c31a716473aa48ea4",
+"/og/jogos--memoria.jpg": "97d5cbcff06a47a5a25d30518591c0dbabf4d4a6",
+"/og/jogos--qual-vassoura-voce-seria.jpg": "4bd5188657e39fc361bca8e8d5758b9baaa743b2",
+"/og/jogos--varre-poeira.jpg": "bbd9742b6fda9def83ef2a11ff9419509d190c07",
+"/og/jogos--vassoura-ideal.jpg": "2d33fc4c67d1249660dc06640c1b28b382b55fd9",
+"/og/jogos.jpg": "558b0249c812f5c4dba70ba764a6a38605233483",
+"/og/laboratorio.jpg": "5746fc1144d51e872088d55fb07e2a4e3650bf94",
+"/og/listas--desenhos-com-vassoura.jpg": "09cb814af45e12db9d4c0117f65edc43d7ea9b11",
+"/og/listas--filmes-com-vassoura.jpg": "41b73d4124a77868d5a41aed28ba7517e18c3b48",
+"/og/listas--jogos-com-vassoura.jpg": "39f249fdb16535f04f4cdf4b400435932163161f",
+"/og/listas--musicas-com-vassoura.jpg": "e6fcd9f04fc43a398ad64ffc5b141fe7853d97ab",
+"/og/listas.jpg": "dc34a1a4e9ad445dcedf83abef52b1ae389d0b3f",
+"/og/mais-vendidas.jpg": "f34aa67632fb37b3f1230a70bca10899d103370c",
+"/og/mapa-das-vassouras.jpg": "f8efcf15f456c8f74f8149c890458099172c012f",
+"/og/mercado-de-vassouras.jpg": "e74fa7fc9e111d3c4132e7dade89e3e3f52acb59",
+"/og/mundo--alemanha.jpg": "1e28dd2404907dcc137837f0ae2cbd8bd499b83f",
+"/og/mundo--brasil.jpg": "3aa71d36ca32220296301b62d1a33cf7eb668ac3",
+"/og/mundo--china.jpg": "6df402f0f9958ab6ec8c94202fd6b6f201c3dd17",
+"/og/mundo--coreia-do-sul.jpg": "9b60dd6a68a8360f50080a041edd19b004190a93",
+"/og/mundo--estados-unidos.jpg": "e7c94aa142850c21998b67827bf8454136911ea6",
+"/og/mundo--filipinas.jpg": "21fac0cb316496a5d3ccbf26d08a20ab4c07656d",
+"/og/mundo--india.jpg": "c1bb2ede12256ad5e9253b50337e05b29048d002",
+"/og/mundo--italia.jpg": "a7ce8b8cd8f59c52da8f47bd041d4000af6d32cf",
+"/og/mundo--japao.jpg": "ab7731964e0298ac173ace2bd1c586525011ae35",
+"/og/mundo--marrocos.jpg": "653338af1c0b63bf0c9b9bc90132a40f3780aee8",
+"/og/mundo--mexico.jpg": "52755feccb44f5ce47b8e91adf6d22c8b10d6b2a",
+"/og/mundo--nigeria.jpg": "9eb7b32f6cdb7f1e94edd9e53f7742eb166804e5",
+"/og/mundo--reino-unido.jpg": "bcd7d4be053b5eda4d6abd172107de9b7bd07921",
+"/og/mundo--russia.jpg": "f00a50c9af26ae8406f986a87a2d69f3389426c5",
+"/og/mundo--suecia.jpg": "be2588a3f4f160a6628048734c5e99e02eff9938",
+"/og/mundo--vietna.jpg": "d2d87456554bebc0c2123b76e5ae7d7c8a51cfaa",
+"/og/musicas-sobre-vassouras.jpg": "6949b354b498736a98c57fcdeb2d7c47bd3306a0",
+"/og/o-que-o-brasil-pesquisa.jpg": "3b118cd6a4e9009c445fdfe21d4374be59e654b8",
+"/og/o-que-o-mundo-pergunta.jpg": "e196a0d1cbd944983de1b9035a73c71a5e004db7",
+"/og/para-marcas.jpg": "b2a8366cedc59e433b630e187ff58fa22c7185d0",
+"/og/patentes-de-vassoura.jpg": "62778f298b3b013572990e74dcd12641ff83ebc5",
+"/og/perguntas.jpg": "2f840ce5302b9b34aa1984cb3a16650428ee19de",
+"/og/privacidade.jpg": "8496fa9dc93369932b88e0186c3092631989ea3c",
+"/og/pros-e-contras-da-vassoura.jpg": "977c471d9b65dcadf2633c831f8666e6882373a1",
+"/og/quantas-calorias-tem-uma-vassoura.jpg": "50a258989f6fea59d7a20d282a14274e1b7cc800",
+"/og/quantas-vassouras-existem.jpg": "2451e24d8c82df55df8e6cc68ce4857486f59336",
+"/og/quem-varre-a-grande-muralha.jpg": "383bd49b6e10620273cdef48677b067ae995a2f4",
+"/og/quem-varre.jpg": "a69067c2c67b848628e46c8f80c654261e7a2526",
+"/og/recordes-de-vassoura.jpg": "90224974f979f804a5b5deff32d203318853b383",
+"/og/sobre.jpg": "77a21723830ba1e0b74727fc0ce8fd38ec3c939d",
+"/og/supersticoes-com-vassoura.jpg": "203a6f87387faea321cded7d4ffd7c6f1c66c8e8",
+"/og/vassoura-e-boas-causas.jpg": "d384b736e4150a1b6f4ff7cd9487093878166a1c",
+"/og/vassoura-em-outros-idiomas.jpg": "6fa10b9e77d37fd261f06ee2f5408a5cea36b4dd",
+"/og/vassoura-na-cultura.jpg": "53b36b4b3906eae1b1952163c1ccd2c0c2374d09",
+"/og/vassoura-passo-a-passo.jpg": "f097d19cff60a79583c0acc88cc2cf07538a52cb",
+"/og/vassouras-do-mundo.jpg": "8c58b0918bd937fc5f673f7c393d1dc6cbf477b1",
+"/og/vassouras-mais-populares.jpg": "21394b3a42b8f6ada068deaec05c176ca10d3437",
+"/og/vassouras-no-cinema.jpg": "7988dfaeeff80c3cff017adbd577a49e24f3f14b",
+"/og/vassouras-nos-desenhos-animados.jpg": "2e9df9cc30de3cd9722ad72b16b6a1c20cf92060",
+"/og/vassouras-nos-livros.jpg": "01f1c0e0af4e40be11b737912fc57607fc004d6b",
+"/og/vassouras-nos-quadrinhos.jpg": "e0fbc31781841da024ea78fbfd528aeae7687a12",
+"/og/vassouras-online.jpg": "12813a64e6514255e64700d61aa949e976da4bcd",
+"/og/vassouras-voadoras.jpg": "96b7f141b622b9163f5bb0c9e5e84301e0ab6c4a",
+"/og/voz-da-vassoura.jpg": "62c328a6e131852bb9b8d859b5b188a690ad9abc",
+"/vid/africa-vassoura-curta.mp4": "6644d1c95e649131ca70788a5a8332783e4de6b8",
+"/vid/africa-vassoura-curta.webm": "4eb5048185fca1dfb7ed47c8046e7587b999f71c",
+"/vid/africa-vassoura-curta.webp": "3d05206a2775cb921e50a27925a808847683ed92",
+"/vid/bb-bigbang.mp4": "46099b62a742a980fa0f67155cf55eb4667e55a2",
+"/vid/bb-bigbang.webm": "4fbec35c235befa50809c9fb3cd169aa99aa2469",
+"/vid/bb-bigbang.webp": "0f86b171cd558b083fd071a800476b573a9c9678",
+"/vid/bb-primeiras-plantas.mp4": "98be9ef065f7a2abdafdae61f54a78681f72ca8c",
+"/vid/bb-primeiras-plantas.webm": "c888239b5e33e8d2b9873d3aeca15fd1f4c4755c",
+"/vid/bb-primeiras-plantas.webp": "3153625c84d33ac97fa43d1cbbdf9a4c33440fe1",
+"/vid/bb-supernova.mp4": "0e90a4e1fe43eebbf3799415fa5ab2c4cbb5c8f1",
+"/vid/bb-supernova.webm": "c9f7de6a771cc16d871529f96710ad0e13a75e11",
+"/vid/bb-supernova.webp": "8edf627a9e7bfc5e22c45c246b485abc67dbecac",
+"/vid/br-neon.mp4": "db14166a531894986005e1075773ca2afc922fc1",
+"/vid/br-neon.webm": "be2d7995d12c947609199b7a90452fdbd70b8baf",
+"/vid/br-neon.webp": "2a0abac04420e9241c2b54c18cce6ac9b544bb27",
+"/vid/cal-cupins.mp4": "26e3ea2a986fa7986850bf43644c96a2bd870e15",
+"/vid/cal-cupins.webm": "69577ad6750417f2e2313ad353f45f4b3228678b",
+"/vid/cal-cupins.webp": "33fcee4ecec9d401caa0c439ad551adcec627e84",
+"/vid/calcada-portuguesa.mp4": "428fe7ca87ef7e62c8dba1f3678254afe390aa87",
+"/vid/calcada-portuguesa.webm": "509c6834283ef2621d9ce68114682e68c9d54ffa",
+"/vid/calcada-portuguesa.webp": "a29ae557121f1b134edc47852af9dbafcc50e55d",
+"/vid/causa-praia.mp4": "ff05a14f18d8b4d58655d7d648478367c2ca8dc2",
+"/vid/causa-praia.webm": "2e66aa2177fc76b19f86455ee35dd4d9aff069ea",
+"/vid/causa-praia.webp": "5e82cb0989a72883454ecbdad8f73b32ef8b50a4",
+"/vid/close-piacava.mp4": "a12eb4b3c827f3e73e0ba779bcdccb5b2c64675a",
+"/vid/close-piacava.webm": "a144ef9f3142549260df3b4ea43abf8a665b682f",
+"/vid/close-piacava.webp": "941ad4fbd5de9a037ad18bf1ba05feeb491c7169",
+"/vid/conc-robo.mp4": "e9220e91770bc5cfbb293cbc497b2e7822db8d7e",
+"/vid/conc-robo.webm": "c89530f68e1b0ac6b7c7a1d96e17d152723b623a",
+"/vid/conc-robo.webp": "7847ac2997f6ea95407c7c19232ea66eebf0b059",
+"/vid/conc-soprador.mp4": "a150ec32db5b081d96d0eb4ba63d12a4f0100a2b",
+"/vid/conc-soprador.webm": "b1f1e4c64bc588056df95d1c65b775100164f062",
+"/vid/conc-soprador.webp": "052bc8766ced50f4ce52b78263cd49525027e461",
+"/vid/cottage-europeu.mp4": "aa70da04882b0f00e669eed6546f7b842f1549cd",
+"/vid/cottage-europeu.webm": "c69592d71b71d1d9c897d18df3d6c2350ba7733e",
+"/vid/cottage-europeu.webp": "4d6e92ae2fd47ae27a777d6ddc696a730ad3f4db",
+"/vid/cozinha-brasileira.mp4": "cfe912ca460779f03d33401b0d7418204032107e",
+"/vid/cozinha-brasileira.webm": "9aaa4d085adc926b6f5c94966e3c6886b023b643",
+"/vid/cozinha-brasileira.webp": "8b2853f673ce185c93f276140c6f7c997d4cdd43",
+"/vid/edo-hoki-loja.mp4": "2b460b3879bc18975e9ea109045a9db3023b7463",
+"/vid/edo-hoki-loja.webm": "d536641c20cf8fc0a2fe9faed887177b80c05eac",
+"/vid/edo-hoki-loja.webp": "8677c13fff1ff817d7e15ff69cc4dc85b80a01fb",
+"/vid/era-1920s.mp4": "bf9bce75f24d9ab1b0be77f975fcca03f58bd0d1",
+"/vid/era-1920s.webm": "90f1086a2a0e16a99747c87003cbe93058afe2ea",
+"/vid/era-1920s.webp": "a21fbb3e64acb8ad9b326bd541bfe6047c1055b5",
+"/vid/era-1950s.mp4": "9623d936a2a68ef8bc762e2e7d32fb86e0afdcfe",
+"/vid/era-1950s.webm": "b4d19f9c5a4dd67e1d1f16453af96bc52cd3cfd4",
+"/vid/era-1950s.webp": "f461b4553dc7d306f9325300aceed9ef424f4f78",
+"/vid/era-1990s.mp4": "f9322d26464f4a310b229f57cd89f3898c616fef",
+"/vid/era-1990s.webm": "3fa6f83e2c8015866cabfd901b6f31d448d4eca9",
+"/vid/era-1990s.webp": "d2c4b537b8d7362cb5fac1099c38419c25de61e0",
+"/vid/era-hoje.mp4": "05a50cef4023dfe12c226a6f9f6f1fc4329b0fe6",
+"/vid/era-hoje.webm": "bd417330515b86ab33803c1accd2ec7ad114b266",
+"/vid/era-hoje.webp": "daa9ffb111b39c9d79f793f024eb1b6830346227",
+"/vid/fab-injecao.mp4": "a9e18ff077efc4375e39abc034507e0dd6396cbc",
+"/vid/fab-injecao.webm": "3ab02f9e7457fbdf4a4662c4a1a561e926acc2ba",
+"/vid/fab-injecao.webp": "d47922e2d14cc12eee74fa2f1c6a79621ddc6069",
+"/vid/fab-torno.mp4": "34e5d452940c0722aa267fc2584358a07d86a85f",
+"/vid/fab-torno.webm": "3f3b3c493fec9d14b1dfcd7d056e71e4039d0218",
+"/vid/fab-torno.webp": "b77484659987b575c233568d4ab7a2f1cd85eedc",
+"/vid/fabrica-amarrando.mp4": "422f0fa62a57d6807050f17c34ec962e6da20546",
+"/vid/fabrica-amarrando.webm": "698553638e313d6f5e1326a0fcdb1b85ec21965c",
+"/vid/fabrica-amarrando.webp": "05b716bc6cf179e272ad5351aaa352a6ef7d5c60",
+"/vid/fabrica-piacava-feixes.mp4": "71899126c446d463be2507069fd3e7f73e0f27bb",
+"/vid/fabrica-piacava-feixes.webm": "06908ba5cd6dfa4dadc4448ad7d1e08277aa532d",
+"/vid/fabrica-piacava-feixes.webp": "37bd20af34c166370f16560eefbd9c66b0de8003",
+"/vid/feira-livre.mp4": "c08daa03082003dd172abe419c86541a227b4858",
+"/vid/feira-livre.webm": "a6d6b159bb30825f408aa173d53a44cd97ca16e4",
+"/vid/feira-livre.webp": "7a8298ccf672db41619fece0bfc542fe6a11c2cd",
+"/vid/hero.mp4": "aa96ea5c3f3001a021835717bc92c53cb6f2eb32",
+"/vid/hero.webm": "a8d0d1c2abcc0e9f2e745d9ca477e2d2a9cb7f03",
+"/vid/hero.webp": "2c987b9828f4c58fd667d1fac608b066ffd99a73",
+"/vid/lab-flexao.mp4": "65e194ed41a7acac4529fe43a6e308b9940d0830",
+"/vid/lab-flexao.webm": "06e48d7b6be8a97bc9b63b7f19077c6cfb37cad5",
+"/vid/lab-flexao.webp": "3c60b4c938ad04f9627a34989433e2e43220cf23",
+"/vid/lab-luz-poeira.mp4": "e3149909b2963bf4fce0d1e41aa09d86d314c510",
+"/vid/lab-luz-poeira.webm": "f3b20a7b09dbc90b0ca4a9425bc4e931218c8c8e",
+"/vid/lab-luz-poeira.webp": "ad93d1c021ebb33c8c1b5c96cae4d3497cffed95",
+"/vid/lab-poeira.mp4": "31b214b320992af5f802cec2d8f6aee2a3a453da",
+"/vid/lab-poeira.webm": "d687e8e3d27ca97d71d267e6a85206d2c6d031d0",
+"/vid/lab-poeira.webp": "20f1238a11a88357c3d7085e471574a7124a98d2",
+"/vid/lineup.mp4": "a02157b371744b79462d4a70d834c53c9dde9ef1",
+"/vid/lineup.webm": "d3b664461ba675b58097bc99c1b5e29c39a75546",
+"/vid/lineup.webp": "643d0f3f41c7e40b8df33d37c21fa5650866055b",
+"/vid/macro-nylon-pontas.mp4": "1efdc768ac82e3153c74959da659476fe2701184",
+"/vid/macro-nylon-pontas.webm": "73a651a5054db3ff430a16aba19c04515e49b40d",
+"/vid/macro-nylon-pontas.webp": "7d7e5e05e17423899e872d209bdcd8334785b9d5",
+"/vid/macro-sorgo.mp4": "1b013d0fc141a14ec8c2f4d2ddd67c3bc96e04c9",
+"/vid/macro-sorgo.webm": "a8d745888143668bdbb4783d81e8e5197f566661",
+"/vid/macro-sorgo.webp": "95ea91a01eba199959525b5680e3f7dde68d92f4",
+"/vid/muralha-varrendo.mp4": "5684bd5fa4d5cbdd9c0b7c0bbd2985391a0e593a",
+"/vid/muralha-varrendo.webm": "260ac36c1f157f61a3f859bed0b9e23ac586b20f",
+"/vid/muralha-varrendo.webp": "9b4962ed45e9678bde5128d55622bc3fb6181665",
+"/vid/patio-chines.mp4": "a3e8137954b311ad34911e66778b4038cbb778d5",
+"/vid/patio-chines.webm": "6f66852dc5db2e3acbde4f53b79f5abd315ca2e2",
+"/vid/patio-chines.webp": "9ca5a0490e4a73815061658211fed110b928794b",
+"/vid/ph-tingting.mp4": "b275c92442f734d2bb2cefcb5063c1b527aec316",
+"/vid/ph-tingting.webm": "f61c2528f8ac910639e0df762d507eef2c44c7f1",
+"/vid/ph-tingting.webp": "acde4aded5b5e28f7509ea639e32b5555de79a4d",
+"/vid/reels/entrevista.mp4": "96364ec8dc7035721759124f223520e07adb86b6",
+"/vid/reels/entrevista.webp": "640b035400d0239886fcd5b356c7a4eac12e4091",
+"/vid/reels/piacava-vs-nylon.mp4": "75f78f780844ab824d36ada97a36875529b76cce",
+"/vid/reels/piacava-vs-nylon.webp": "3647a37bfc3d6538a1d49c5c13a523fc52c10e5d",
+"/vid/reels/primeiro-dia.mp4": "b2d9b2a0a3f804235d565e006d95d566da03ae8e",
+"/vid/reels/primeiro-dia.webp": "cabeeb63d06a8c03889c951665eece6cf94bbc18",
+"/vid/reels/robo-aspirador.mp4": "14619c151633a04d5c6a5bd24f6c4b11a63a14f2",
+"/vid/reels/robo-aspirador.webp": "862f7f62cbc1561fa851ea6682593eadac03755f",
+"/vid/reels/varrer-nas-eras.mp4": "d5f9512de5c18093a0f37ea3b1a832774bbcceaa",
+"/vid/reels/varrer-nas-eras.webp": "4970cfd5bab5f331a0c44fe2ce097e69d98c6fde",
+"/vid/reels/vassoura-vs-mop.mp4": "5fd3a033ad93d27610c6b11cfb9a8b8d8e416aa9",
+"/vid/reels/vassoura-vs-mop.webp": "88cf7e17d7171613f70fea06905c89086ff14c07",
+"/vid/reels/zoom-atomo.mp4": "506e0888d58399edd32e2ccc509694976c665b79",
+"/vid/reels/zoom-atomo.webp": "08d0eec93d7d9448b44cc1de0677829164da35e0",
+"/vid/ru-banya.mp4": "46d10a049d2c01a93b7195d6a3b2c4d22d8c724f",
+"/vid/ru-banya.webm": "bd19e0c90d00448cc7f2ebaceece14a27d05a7f5",
+"/vid/ru-banya.webp": "17f7cda5e4dbcf70b31a3b229c8c0fb5d9756fd6",
+"/vid/sorgo-colheita.mp4": "c8b0056e9815d0e0cc94aa57db014ed8d5e38485",
+"/vid/sorgo-colheita.webm": "2f54d25a8e795a52bfe335250ae797adc43cf13c",
+"/vid/sorgo-colheita.webp": "780dd82a90101b8544383d439d082d8f45f5ea00",
+"/vid/templo-japones.mp4": "738b17f22afe26033568672c2342b6686b4fa988",
+"/vid/templo-japones.webm": "d357f02e326741dec7057eca61310eee991463e2",
+"/vid/templo-japones.webp": "30c082a2b0bf876a7dbba60002a5f93af4a0a58e",
+"/vid/tut-fundo-porta.mp4": "01b1a4a37486a2388f51862f0346e11d75acb1a4",
+"/vid/tut-fundo-porta.webm": "3cbd0d9798c013e26b81698e6264d3b46448378b",
+"/vid/tut-fundo-porta.webp": "86023476420d89479d55358409ba35a8cad7a687",
+"/vid/tut-pa.mp4": "a249f74cbdc496ffb75a961eb9117ef18c6514be",
+"/vid/tut-pa.webm": "57e395aa00f50e850b7831a9613ffb0901a622eb",
+"/vid/tut-pa.webp": "4eb609242aedf41e70e88ae5e2431d365ba8aa60",
+"/vid/tut-passadas-curtas.mp4": "628f9e1d6dc1f128cb68d25fdcf229a4dc9f9190",
+"/vid/tut-passadas-curtas.webm": "46f7c52c8996c6a15ab8c3190340cd33b1a8e125",
+"/vid/tut-passadas-curtas.webp": "05c8c9e0de59c72af4cc953a356eb31d0e149fec",
+"/vid/tut-teto.mp4": "24bdca2f0dd94b3ab8351832e22be90458bedfc0",
+"/vid/tut-teto.webm": "db063ceb25f820b20bbfc876742dc19b16b9b4f5",
+"/vid/tut-teto.webp": "9b21344f93479368a6f0841bd365f9007317e9a5",
+"/vid/uso-pet.mp4": "895bd45909d94bba7099c9cfc0b2beb6964ae837",
+"/vid/uso-pet.webm": "9398d6430db0efd061024cd344b55317e8371568",
+"/vid/uso-pet.webp": "287c4a7e7d8bbe522593d1be5e046f698d6983d4",
+"/vid/uso-porcelanato.mp4": "bfd372fe2e7f067993e985f004aa2ebb9db00fd7",
+"/vid/uso-porcelanato.webm": "cb0a6f31e55fd6c8a65e3340a3f55b84aed86ad8",
+"/vid/uso-porcelanato.webp": "8156cbaa23155a6c12f583b3fec69caff15201b2",
+"/vid/uso-quintal.mp4": "10c10fd9936f0ec3b7f51ffdd5f35f424d3343ca",
+"/vid/uso-quintal.webm": "9acbd47d565154a0a8c380c62beec63422b03986",
+"/vid/uso-quintal.webp": "8dff3608b8012fccbb3269a86f2712afb6f2b928",
+"/vid/varrer-apartamento-chique.mp4": "a4dbb4590f96d8127101b01426902d1c95fb528d",
+"/vid/varrer-apartamento-chique.webm": "c38fcb07a04f83d04ad0495bd272e5bedb72af34",
+"/vid/varrer-apartamento-chique.webp": "7ccb526066bc644ade0af13404b543d56bc5f0cc",
+"/vid/varrer-escritorio.mp4": "d76dbd5c75ebdeb91bcaba1a2bb174e9c868d724",
+"/vid/varrer-escritorio.webm": "8b011c79842c74d1a110eb69cef7dd331c663e9a",
+"/vid/varrer-escritorio.webp": "fa78d0eb749fcf8c729e2a2d8293e29670eb4c13",
+"/vid/varrer-gari-rua.mp4": "8cf88fe33ca18d63cdf04b5020dbaa15503cdcc3",
+"/vid/varrer-gari-rua.webm": "c6bb6aa511a0e8186b309adc754cbaa0052324d2",
+"/vid/varrer-gari-rua.webp": "aece0c8d943347862ac96e52fdc98e6d6e76b35f",
+"/vid/varrer-laje-favela.mp4": "a71ab7f7f66e29ea6bf474982eda2b9e72ac8c14",
+"/vid/varrer-laje-favela.webm": "6b27ab0aec8a62976197ede2b4796acb2a1305fb",
+"/vid/varrer-laje-favela.webp": "64b08a646ecb3ca4633fb573d9092b09c320bb32",
+"/vid/varrer-republica-dormitorio.mp4": "31313584aeb5a8db9b04c39f1886d90b236dbc51",
+"/vid/varrer-republica-dormitorio.webm": "135ee5f86d95605ac8ddd6e755f32df8d4e2d3a8",
+"/vid/varrer-republica-dormitorio.webp": "f33475c9297ddaccd81c7e4bf41d6806b769bc65",
+"/vid/varrer-sitio-fazenda.mp4": "1d8201c463e6eb4177b82c3d6d352f63943316e9",
+"/vid/varrer-sitio-fazenda.webm": "65415ae67c3858799ef0cb28d91a8778d39cc59d",
+"/vid/varrer-sitio-fazenda.webp": "fff8a2c0aaa37d8333c4a130affb4a64c8bcc4a9",
+"/vid/varrer-traje-mansao.mp4": "22e21ef5438889fb1d5085bca7a8ef060adbc361",
+"/vid/varrer-traje-mansao.webm": "4b13cdbd6e1c6b268a140999d3bd1ae6b7f535b6",
+"/vid/varrer-traje-mansao.webp": "09745ebefd767ee96268cb46fc2ae82d0d8e7206",
+"/vid/varrer-varanda-idosa.mp4": "701be8c1993a191ce93299156f71ba5d633769af",
+"/vid/varrer-varanda-idosa.webm": "d6a2f318a4a8393fd6d9b886ba94971db0a77f27",
+"/vid/varrer-varanda-idosa.webp": "fac68d8e21000454f349960d02f77fa31d7614f2",
+"/vid/voo-ceu.mp4": "c8bd1a391986e8597c879a8d63ddd327a768eaeb",
+"/vid/voo-ceu.webm": "fe97ecf48e846b6c764e352d8fe0bf340ad776a5",
+"/vid/voo-ceu.webp": "2e4d5f61f3a74223112556795671d417b1cf81df"
+}
+}

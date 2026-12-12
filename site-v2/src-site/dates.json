@@ -1,0 +1,610 @@
+{
+"/": {
+"h": "d83081bb162db7d4",
+"date": "2026-12-05"
+},
+"/anatomia-da-vassoura": {
+"h": "80e88255cc30a2dc",
+"date": "2026-12-02"
+},
+"/brasil-e-o-mundo": {
+"h": "258cd53cb89f555a",
+"date": "2026-11-29"
+},
+"/catalogo": {
+"h": "277fbfff475d6da9",
+"date": "2026-11-29"
+},
+"/catalogo/besom": {
+"h": "9317d02df8767956",
+"date": "2026-12-02"
+},
+"/catalogo/bitjaru": {
+"h": "86094758d90fbd0d",
+"date": "2026-12-02"
+},
+"/catalogo/choi-dot": {
+"h": "5ff69a4a51cbfabd",
+"date": "2026-12-02"
+},
+"/catalogo/edo-hoki": {
+"h": "648288d8b5f0bc4a",
+"date": "2026-12-02"
+},
+"/catalogo/escoba-de-raiz": {
+"h": "1729b199ab2c1b3d",
+"date": "2026-12-02"
+},
+"/catalogo/igbale": {
+"h": "06ca780aa43744e9",
+"date": "2026-12-02"
+},
+"/catalogo/kit-vassoura-pa-e-rodo": {
+"h": "4ddfb2981b225d66",
+"date": "2026-12-02"
+},
+"/catalogo/mop-spray": {
+"h": "5f582e87532f9b0c",
+"date": "2026-12-02"
+},
+"/catalogo/phool-jhaadu": {
+"h": "27f6448df76ae6c6",
+"date": "2026-12-02"
+},
+"/catalogo/rodo": {
+"h": "1ac5950e85f9a7a0",
+"date": "2026-12-02"
+},
+"/catalogo/scopa-di-saggina": {
+"h": "12f5e6c4488b9154",
+"date": "2026-12-02"
+},
+"/catalogo/shuro-hoki": {
+"h": "67766ebd696f9717",
+"date": "2026-12-02"
+},
+"/catalogo/take-boki": {
+"h": "477ba28c06ccfef4",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-das-pradarias": {
+"h": "51e297b545199843",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-bambu": {
+"h": "9811b299494094fc",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-galhos": {
+"h": "92c4294fb0686fa1",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-gari": {
+"h": "84fd1392b378899a",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-nylon": {
+"h": "174ce4a819523e6a",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-palha": {
+"h": "2945a1ff42263f55",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-palma": {
+"h": "d44702322ea1e2c5",
+"date": "2026-12-05"
+},
+"/catalogo/vassoura-de-pelo": {
+"h": "2d711b9d9f3701c5",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-piacava": {
+"h": "4ff6dede525fc74d",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-de-teto": {
+"h": "796e6a18ce54f550",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-emborrachada": {
+"h": "76bf62d4d1f46f0c",
+"date": "2026-12-02"
+},
+"/catalogo/vassoura-shaker": {
+"h": "57ab73af0b7edcfb",
+"date": "2026-12-02"
+},
+"/catalogo/vassourao": {
+"h": "284fed5d0828fbb8",
+"date": "2026-12-02"
+},
+"/catalogo/vassourinha-de-mao": {
+"h": "7f0ec560f1845323",
+"date": "2026-12-02"
+},
+"/catalogo/venik": {
+"h": "6a97e17bf42d1e80",
+"date": "2026-12-02"
+},
+"/catalogo/walis-tambo": {
+"h": "f1afbc566b56fd07",
+"date": "2026-12-02"
+},
+"/catalogo/walis-tingting": {
+"h": "cf05953c4ff07668",
+"date": "2026-12-02"
+},
+"/clinica-da-vassoura": {
+"h": "79d3994a6a4213e5",
+"date": "2026-11-29"
+},
+"/como-a-vassoura-e-feita": {
+"h": "efdaf341d8913ac9",
+"date": "2026-12-02"
+},
+"/concorrentes-da-vassoura": {
+"h": "a787cfc5684fa81b",
+"date": "2026-11-29"
+},
+"/cultura": {
+"h": "62ad8b116f13013e",
+"date": "2026-12-05"
+},
+"/cultura/acontecimentos": {
+"h": "e367d1ed3226a05f",
+"date": "2026-12-05"
+},
+"/cultura/anime": {
+"h": "4d60861ad8365662",
+"date": "2026-12-05"
+},
+"/cultura/arte": {
+"h": "006ad7d83789658f",
+"date": "2026-12-05"
+},
+"/cultura/cinema": {
+"h": "3d08bbd6d0346867",
+"date": "2026-12-05"
+},
+"/cultura/desenhos": {
+"h": "3e4f9fd71b11acb0",
+"date": "2026-12-05"
+},
+"/cultura/famosas": {
+"h": "142c485417ccdc60",
+"date": "2026-12-05"
+},
+"/cultura/folclore": {
+"h": "d75e3760bc33416b",
+"date": "2026-12-05"
+},
+"/cultura/games": {
+"h": "a3d138434f9ad3c3",
+"date": "2026-12-05"
+},
+"/cultura/livros": {
+"h": "43d63001b29994f9",
+"date": "2026-12-05"
+},
+"/cultura/musica": {
+"h": "4d415462adc98205",
+"date": "2026-12-05"
+},
+"/cultura/quadrinhos": {
+"h": "99b862c300664ab2",
+"date": "2026-12-05"
+},
+"/cultura/tv": {
+"h": "7dacda43e876cf2b",
+"date": "2026-12-05"
+},
+"/dados": {
+"h": "99d37b4ea33d4bf5",
+"date": "2026-11-29"
+},
+"/do-big-bang-a-vassoura": {
+"h": "515b256ad749cf5e",
+"date": "2026-11-29"
+},
+"/famosos-e-vassouras": {
+"h": "523ffa85f49fe6fa",
+"date": "2026-11-29"
+},
+"/futuro-da-vassoura": {
+"h": "09ef611072ae0ec1",
+"date": "2026-11-29"
+},
+"/galeria": {
+"h": "63315b5e27c64087",
+"date": "2026-12-09"
+},
+"/glossario": {
+"h": "9938c0bfa867f623",
+"date": "2026-12-02"
+},
+"/guias": {
+"h": "13e1bae2065d8b38",
+"date": "2026-11-29"
+},
+"/guias/cabo-de-vassoura": {
+"h": "f0a8feffb431607c",
+"date": "2026-11-29"
+},
+"/guias/clinica-da-vassoura": {
+"h": "5d4dda641da0d4dc",
+"date": "2026-11-29"
+},
+"/guias/como-escolher-vassoura": {
+"h": "50b0499ca9941121",
+"date": "2026-11-29"
+},
+"/guias/como-guardar-vassoura": {
+"h": "56ba3d68a61494fb",
+"date": "2026-11-29"
+},
+"/guias/como-limpar-vassoura": {
+"h": "7e1ef8c725d43ce4",
+"date": "2026-11-29"
+},
+"/guias/como-recuperar-cerdas": {
+"h": "53c7e2f72abe7e65",
+"date": "2026-11-29"
+},
+"/guias/como-usar-uma-vassoura": {
+"h": "dac532cddce2c823",
+"date": "2026-11-29"
+},
+"/guias/como-varrer-a-casa": {
+"h": "e259b6b453efb4aa",
+"date": "2026-11-29"
+},
+"/guias/kit-vassoura-pa-e-rodo": {
+"h": "c5e6eec8549ffdaf",
+"date": "2026-11-29"
+},
+"/guias/quanto-custa-uma-vassoura": {
+"h": "76e81c0bda878886",
+"date": "2026-11-29"
+},
+"/guias/tipos-de-vassoura": {
+"h": "ee5be41698d1ac47",
+"date": "2026-11-29"
+},
+"/guias/vassoura-atras-da-porta": {
+"h": "f5f406428eaed623",
+"date": "2026-11-29"
+},
+"/guias/vassoura-boa-e-vassoura-ruim": {
+"h": "4491fc85223ccb1b",
+"date": "2026-11-29"
+},
+"/guias/vassoura-de-bruxa": {
+"h": "3f845781db9ba879",
+"date": "2026-11-29"
+},
+"/guias/vassoura-de-cabo-curto-ou-longo": {
+"h": "4b2ca10a188fdf85",
+"date": "2026-11-29"
+},
+"/guias/vassoura-de-curling": {
+"h": "2621511fd62210a9",
+"date": "2026-11-29"
+},
+"/guias/vassoura-de-palha-de-sorgo": {
+"h": "bb938c024308823a",
+"date": "2026-12-05"
+},
+"/guias/vassoura-de-pelo-ou-nylon": {
+"h": "3c353f97b6159f7c",
+"date": "2026-11-29"
+},
+"/guias/vassoura-de-piacava": {
+"h": "a3807b52b2055b52",
+"date": "2026-11-29"
+},
+"/guias/vassoura-emborrachada": {
+"h": "271c10c5bee50998",
+"date": "2026-11-29"
+},
+"/guias/vassoura-magica": {
+"h": "8e8d50ae32e522c6",
+"date": "2026-11-29"
+},
+"/guias/vassoura-mop-rodo-ou-robo": {
+"h": "3b72becb9cc6a11e",
+"date": "2026-11-29"
+},
+"/guias/vassoura-para-pelo-de-pet": {
+"h": "1b1d9c6ed711762a",
+"date": "2026-11-29"
+},
+"/guias/vassoura-para-placa-solar": {
+"h": "49091e461fe79d36",
+"date": "2026-11-29"
+},
+"/guias/vassoura-para-porcelanato": {
+"h": "0ffbd01a38cb883a",
+"date": "2026-11-29"
+},
+"/guias/vassoura-que-nao-levanta-poeira": {
+"h": "7cbd43de7a272e10",
+"date": "2026-11-29"
+},
+"/historia-da-vassoura": {
+"h": "4886363ec67a7d89",
+"date": "2026-12-05"
+},
+"/jogos": {
+"h": "96ca3110754504b7",
+"date": "2026-11-29"
+},
+"/jogos/de-onde-e-essa-vassoura": {
+"h": "983dfd4aaaa363c1",
+"date": "2026-11-29"
+},
+"/jogos/equilibre-a-vassoura": {
+"h": "a2d0d84ab074326c",
+"date": "2026-11-29"
+},
+"/jogos/memoria": {
+"h": "365a2cc79d211a2c",
+"date": "2026-11-29"
+},
+"/jogos/qual-vassoura-voce-seria": {
+"h": "6103bd3f2934871f",
+"date": "2026-11-29"
+},
+"/jogos/varre-poeira": {
+"h": "a92676e0f6f3e1a2",
+"date": "2026-11-29"
+},
+"/jogos/vassoura-3d": {
+"h": "e0b52414efd93b72",
+"date": "2026-11-29"
+},
+"/jogos/vassoura-em-pe": {
+"h": "0beb0b164571a613",
+"date": "2026-11-29"
+},
+"/jogos/vassoura-ideal": {
+"h": "bae52fb3c0a7e139",
+"date": "2026-11-29"
+},
+"/jogos/zoom-da-vassoura": {
+"h": "3bddf652cc8fe8c7",
+"date": "2026-11-29"
+},
+"/laboratorio": {
+"h": "e36ffe9a27ea734a",
+"date": "2026-11-29"
+},
+"/listas": {
+"h": "5c459b05a916c499",
+"date": "2026-11-29"
+},
+"/listas/desenhos-com-vassoura": {
+"h": "41ac9ba40fee4bb1",
+"date": "2026-11-29"
+},
+"/listas/filmes-com-vassoura": {
+"h": "189d49d7e0c01bed",
+"date": "2026-11-29"
+},
+"/listas/jogos-com-vassoura": {
+"h": "d8fc7394c4ef5e20",
+"date": "2026-11-29"
+},
+"/listas/musicas-com-vassoura": {
+"h": "2166e0dd5d5bf188",
+"date": "2026-11-29"
+},
+"/loja": {
+"h": "13dc962cbdbe8d90",
+"date": "2026-11-29"
+},
+"/mais-vendidas": {
+"h": "c02817154e5e0cb9",
+"date": "2026-11-29"
+},
+"/mapa-das-vassouras": {
+"h": "c174964a7bb8344c",
+"date": "2026-11-29"
+},
+"/mercado-de-vassouras": {
+"h": "42db612ff1c58ffb",
+"date": "2026-11-29"
+},
+"/mundo/alemanha": {
+"h": "8d4513d56710cff8",
+"date": "2026-11-29"
+},
+"/mundo/brasil": {
+"h": "6bde5d68660899bc",
+"date": "2026-11-29"
+},
+"/mundo/china": {
+"h": "afc1879ee71fff56",
+"date": "2026-11-29"
+},
+"/mundo/coreia-do-sul": {
+"h": "3c8b8aa9a84d7f0c",
+"date": "2026-11-29"
+},
+"/mundo/estados-unidos": {
+"h": "af99fb2b52b76741",
+"date": "2026-11-29"
+},
+"/mundo/filipinas": {
+"h": "cc0f79ab3a14c737",
+"date": "2026-11-29"
+},
+"/mundo/india": {
+"h": "cc0f8b9193416f94",
+"date": "2026-11-29"
+},
+"/mundo/italia": {
+"h": "18e18758bc456919",
+"date": "2026-12-05"
+},
+"/mundo/japao": {
+"h": "f4b7c89a0055288f",
+"date": "2026-11-29"
+},
+"/mundo/marrocos": {
+"h": "baf328e559054dd7",
+"date": "2026-12-05"
+},
+"/mundo/mexico": {
+"h": "e88f665c72826fac",
+"date": "2026-11-29"
+},
+"/mundo/nigeria": {
+"h": "c6bb7ee06e4c0d8d",
+"date": "2026-11-29"
+},
+"/mundo/reino-unido": {
+"h": "8812f1b9cd872987",
+"date": "2026-11-29"
+},
+"/mundo/russia": {
+"h": "30f66d5c803f5a1c",
+"date": "2026-11-29"
+},
+"/mundo/suecia": {
+"h": "73f18a8c79df186b",
+"date": "2026-11-29"
+},
+"/mundo/vietna": {
+"h": "cd438cc55c317fca",
+"date": "2026-11-29"
+},
+"/musicas-sobre-vassouras": {
+"h": "5cb0121016b8e875",
+"date": "2026-12-05"
+},
+"/o-que-o-brasil-pesquisa": {
+"h": "3cc3ef2043801ce1",
+"date": "2026-11-29"
+},
+"/o-que-o-mundo-pergunta": {
+"h": "92830b22b86c27bb",
+"date": "2026-11-29"
+},
+"/para-marcas": {
+"h": "80d5c3269806c60e",
+"date": "2026-12-02"
+},
+"/patentes-de-vassoura": {
+"h": "913f7710fc993d0f",
+"date": "2026-11-29"
+},
+"/perguntas": {
+"h": "c8607c144c18a9e6",
+"date": "2026-12-02"
+},
+"/privacidade": {
+"h": "94173c3a77eeaf10",
+"date": "2026-12-05"
+},
+"/pros-e-contras-da-vassoura": {
+"h": "5e25fd8fdaa6fa3a",
+"date": "2026-11-29"
+},
+"/quantas-calorias-tem-uma-vassoura": {
+"h": "522ceae87aa0408b",
+"date": "2026-11-29"
+},
+"/quantas-vassouras-existem": {
+"h": "e8888d8b878bb464",
+"date": "2026-11-29"
+},
+"/quem-varre": {
+"h": "85da6c83a8c1d3b8",
+"date": "2026-11-29"
+},
+"/quem-varre-a-grande-muralha": {
+"h": "e50bc7dda08ce873",
+"date": "2026-11-29"
+},
+"/recordes-de-vassoura": {
+"h": "ba702515efb8f80e",
+"date": "2026-11-29"
+},
+"/redes": {
+"h": "94ac8772c5978dc7",
+"date": "2026-12-03"
+},
+"/sobre": {
+"h": "9deff037f65fd524",
+"date": "2026-12-05"
+},
+"/supersticoes-com-vassoura": {
+"h": "360095dd1a1154c9",
+"date": "2026-11-29"
+},
+"/vassoura-e-boas-causas": {
+"h": "f6276d2623810451",
+"date": "2026-12-05"
+},
+"/vassoura-em-outros-idiomas": {
+"h": "cf7fbd7bbbe7693b",
+"date": "2026-11-29"
+},
+"/vassoura-na-cultura": {
+"h": "3a0387efd59e8335",
+"date": "2026-12-05"
+},
+"/vassoura-passo-a-passo": {
+"h": "ff994dab5e9de65b",
+"date": "2026-11-29"
+},
+"/vassouras-de-verdade": {
+"h": "b1b81d1676dbd517",
+"date": "2026-11-29"
+},
+"/vassouras-do-mundo": {
+"h": "de1cab607a301a50",
+"date": "2026-11-29"
+},
+"/vassouras-mais-populares": {
+"h": "77fe43d3f59b0334",
+"date": "2026-11-29"
+},
+"/vassouras-no-cinema": {
+"h": "8961b2ea9821b5a6",
+"date": "2026-12-05"
+},
+"/vassouras-nos-desenhos-animados": {
+"h": "c4da4f7ef48a491f",
+"date": "2026-11-29"
+},
+"/vassouras-nos-livros": {
+"h": "0fe494c9891e3b5f",
+"date": "2026-11-29"
+},
+"/vassouras-nos-quadrinhos": {
+"h": "57f9376c9a46d842",
+"date": "2026-11-29"
+},
+"/vassouras-online": {
+"h": "06cbc0775d95ce83",
+"date": "2026-11-29"
+},
+"/vassouras-voadoras": {
+"h": "4486375d025c5895",
+"date": "2026-11-29"
+},
+"/videos": {
+"h": "b781067795c261b5",
+"date": "2026-11-29"
+},
+"/voz-da-vassoura": {
+"h": "ac2b2d894a603be7",
+"date": "2026-11-29"
+},
+"/zoom": {
+"h": "911e9c44e3c4e583",
+"date": "2026-11-29"
+}
+}

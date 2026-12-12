@@ -1,0 +1,23 @@
+<div class="toy-bar" role="group" aria-label="O que equilibrar">
+  <button class="btn" type="button" data-eq-mode="cima" aria-pressed="true">Cerdas para cima</button>
+  <button class="btn" type="button" data-eq-mode="baixo" aria-pressed="false">Cerdas para baixo</button>
+  <button class="btn" type="button" data-eq-mode="lapis" aria-pressed="false">Lápis</button>
+  <button class="btn btn--ghost" type="button" id="eq-easy" aria-pressed="true">Modo fácil</button>
+  <button class="btn btn--ghost" type="button" id="eq-slow" aria-pressed="false">Câmera lenta</button>
+</div>
+<div class="stage stage--eq" data-sem-chao style="margin:12px 0 22px">
+  <div class="stage__ui" id="eq-hud"></div>
+  <canvas id="eq" width="900" height="560" aria-label="Uma mão equilibrando uma vassoura em pé, dentro de uma área com paredes. A mão segue o dedo ou o mouse para os lados e para cima e para baixo; as setas também movem a mão."></canvas>
+  <div class="stage__msg" id="eq-msg">
+    <p><b>Como jogar:</b> a mão segue o seu dedo ou o mouse, para os lados e para cima e para baixo, até as paredes. Quando a vassoura inclinar, leve a mão para o mesmo lado, como na vida real. Subir a mão depressa faz ela cair mais rápido; descer dá um respiro. O círculo preto e branco marca o centro de massa, e o arco colorido mostra a inclinação. O modo fácil já vem ligado: ele deixa o tempo mais lento e freia o balanço.</p>
+    <p><button class="btn" id="eq-start" type="button">Equilibrar</button></p>
+  </div>
+</div>
+<h2 id="por-que">Por que a vassoura é mais fácil que o lápis</h2>
+<p>Quem cai mais devagar dá mais tempo para a mão corrigir. Uma vara comprida tem mais inércia de rotação e tomba mais devagar que uma curta; com a cabeça pesada lá em cima, a vassoura fica ainda mais lenta. O jogo usa a física de um pêndulo invertido, e o “tempo de queda” no placar é quanto a inclinação leva para ficar 2,7 vezes maior:</p>
+<ul id="eq-tau"></ul>
+<p>Com as cerdas para cima, a vassoura cai cerca de 17% mais devagar que com as cerdas para baixo. O lápis cai três vezes mais rápido que a vassoura, mais rápido que o reflexo humano (de 150 a 200 milissegundos): sem ajuda, ninguém segura um lápis em pé na palma da mão.</p>
+<h2 id="mao">Por que mexer a mão para cima e para baixo muda tudo</h2>
+<p>O que derruba a vassoura é a gravidade puxando o centro de massa para fora da mão. Quando a mão acelera para cima, a vassoura sente uma gravidade maior e tomba mais depressa; quando a mão desce acelerando, a gravidade aparente diminui e sobra tempo para corrigir. O jogo soma a aceleração da mão à gravidade, nos dois eixos.</p>
+<h2 id="facil">O que o modo fácil muda</h2>
+<p>O modo fácil não esconde nada: o placar mostra que ele está ligado. Ele faz o tempo da vassoura correr mais devagar (a 70% com as cerdas para cima, 65% com as cerdas para baixo e 30% no lápis) e acrescenta um amortecedor, como se o ar fosse mais grosso. O vento também chega mais tarde e mais fraco. Os recordes do modo fácil e do normal ficam separados.</p>

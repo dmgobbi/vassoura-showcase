@@ -1,0 +1,15 @@
+<div class="toy-bar" role="group" aria-label="Escolha o dia">
+  <button class="btn" type="button" data-ep-dia="hoje" aria-pressed="true">Hoje</button>
+  <button class="btn" type="button" data-ep-dia="nasa" aria-pressed="false">10/02/2020</button>
+  <button class="btn" type="button" data-ep-dia="bissexto" aria-pressed="false">29 de fevereiro</button>
+  <button class="btn btn--ghost" type="button" id="ep-push">Dar um empurrãozinho</button>
+</div>
+<div class="stage" data-sem-chao style="margin:12px 0 10px">
+  <div class="stage__ui" id="ep-info"></div>
+  <canvas id="ep" width="900" height="560" aria-label="Uma vassoura em pé sobre as cerdas. Arraste o cabo para inclinar e solte."></canvas>
+</div>
+<p class="toy-range"><label for="ep-b">Abertura das cerdas</label> <input id="ep-b" type="range" min="2" max="24" value="12"> <span id="ep-msg" aria-live="polite"></span></p>
+<h2 id="o-boato">O boato</h2>
+<p>Em fevereiro de 2020, vídeos com a hashtag #BroomChallenge diziam que a NASA tinha afirmado que, só naquele dia, a gravidade deixaria uma vassoura ficar em pé sozinha. A NASA nunca disse isso. A vassoura fica em pé em qualquer dia: basta abrir as cerdas numa base larga e deixar o centro de massa, que fica baixo, perto da cabeça, cair dentro dela.</p>
+<h2 id="a-regra">A regra, em uma linha</h2>
+<p>Se a linha vertical que desce do centro de massa cai dentro da base, a vassoura volta a ficar de pé. Se cai fora, ela tomba. O ângulo crítico no placar é o arco-tangente de meia base dividida pela altura do centro de massa: abra as cerdas e ele cresce.</p>

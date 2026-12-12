@@ -1,0 +1,55 @@
+{
+ "_doc": "Programas de afiliado do vassoura.com.br. Os IDs abaixo são exemplos; troque pelos seus. vsite/afiliados.py lê este arquivo; o Worker recebe os links já prontos.",
+ "programs": [
+  {
+   "id": "amazon",
+   "name": "Amazon Associados",
+   "status": "ativo",
+   "hosts": [
+    "amazon.com.br"
+   ],
+   "tag": "seutag-20"
+  },
+  {
+   "id": "mercadolivre",
+   "name": "Mercado Livre Afiliados",
+   "status": "ativo",
+   "hosts": [
+    "mercadolivre.com.br",
+    "mercadolivre.com"
+   ],
+   "matt_word": "seu_usuario",
+   "matt_tool": "00000000",
+   "nota": "Atribuição por matt_word/matt_tool, melhor esforço."
+  },
+  {
+   "id": "magalu",
+   "name": "Magazine Você (Magalu)",
+   "status": "ativo",
+   "hosts": [
+    "magazineluiza.com.br",
+    "magalu.com",
+    "magalu.com.br",
+    "magazinevoce.com.br"
+   ],
+   "store": "sualoja",
+   "nota": "Link vira a vitrine magazinevoce.com.br/<store>/..."
+  }
+ ],
+ "bloqueados": [
+  "pelando.com.br",
+  "gatry.com",
+  "promobit.com.br",
+  "maodeofertas.com.br",
+  "google.com",
+  "googleadservices.com",
+  "bit.ly",
+  "a.co",
+  "amzn.to",
+  "meli.la",
+  "s.shopee.com.br",
+  "awin1.com",
+  "lmdee.com"
+ ],
+ "aviso": "Alguns links para lojas podem levar um código de afiliado. Se você comprar por eles, a loja pode nos pagar uma comissão. Isso não custa nada a mais para você e não muda o preço."
+}

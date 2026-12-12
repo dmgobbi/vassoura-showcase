@@ -1,0 +1,57 @@
+{
+ "contas": [
+  {
+   "rede": "instagram",
+   "nome": "Instagram",
+   "handle": "vassoura.com.br",
+   "url": "https://www.instagram.com/vassoura.com.br/"
+  }
+ ],
+ "posts": [
+  {
+   "id": "005-voo-ceu",
+   "quando": "2026-12-02T21:55-03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/vassoura.com.br/reel/Dgd4fAkgz4k/"
+   },
+   "titulo": "Vassoura no céu: ilustração, vento e o sonho de quem passa o dia na faxina.",
+   "video": true
+  },
+  {
+   "id": "004-hero-cine",
+   "quando": "2026-11-30T13:24-03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/p/DgX0ooQoNzs/"
+   },
+   "titulo": "Vassoura na luz da casa: limpeza quieta, faxina e um canto pra descansar.",
+   "video": false
+  },
+  {
+   "id": "003-tipos-de-casa",
+   "quando": "2026-11-30T09:23-03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/p/DgXZRqZDcaa/"
+   },
+   "titulo": "Tipos de vassoura para a casa: piaçava, nylon, palha e faxina do dia a dia.",
+   "video": false
+  },
+  {
+   "id": "002-atras-da-porta",
+   "quando": "2026-11-29T19:24-03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/p/DgV5O91A1v0/"
+   },
+   "titulo": "Vassoura atrás da porta: simpatia, limpeza e o canto da casa.",
+   "video": false
+  },
+  {
+   "id": "001-hero-amarela",
+   "quando": "2026-11-29T18:40-03:00",
+   "links": {
+    "instagram": "https://www.instagram.com/vassoura.com.br/reel/DgV0Tt0A21C/"
+   },
+   "titulo": "Eu. Fundo amarelo. Cerdas no lugar. O resto é comentário.",
+   "video": true
+  }
+ ]
+}

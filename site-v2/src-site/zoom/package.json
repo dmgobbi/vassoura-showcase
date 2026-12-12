@@ -1,0 +1,10 @@
+{
+  "name": "vassoura-zoom",
+  "private": true,
+  "description": "Engine for /zoom. Bundled with esbuild into static/assets/zoom/ (committed). Run: npm ci && node bundle.mjs",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "three": "0.170.0"
+  }
+}
